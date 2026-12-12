@@ -1,53 +1,108 @@
 const fs = require('fs');
 
-const BASE_URL = 'https://losmejoresuniformesb.com/collections/all/products.json';
+const BASE_URL = 'https://losmejoresuniformesb.com/products.json';
+// Cambia a false si prefieres ocultar por completo los productos sin stock
+const MOSTRAR_AGOTADOS = true;
+
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+async function fetchPage(page, attempt = 1) {
+  const res = await fetch(`${BASE_URL}?limit=250&page=${page}`, {
+    headers: { 'User-Agent': 'Mozilla/5.0' }
+  });
+
+  if (res.status === 429 && attempt <= 4) {
+    console.log(`Límite de velocidad en página ${page}, reintentando...`);
+    await sleep(2000 * attempt);
+    return fetchPage(page, attempt + 1);
+  }
+
+  if (res.status === 400) {
+    console.log(`Tope de paginación alcanzado en página ${page}.`);
+    return [];
+  }
+
+  if (!res.ok) throw new Error(`Error HTTP ${res.status} en página ${page}`);
+  const data = await res.json();
+  return data.products || [];
+}
 
 async function fetchAllProducts() {
-  let allProducts = [];
-  for (let page = 1; page <= 30; page++) {
-    const res = await fetch(`${BASE_URL}?limit=250&page=${page}`, {
-      headers: { 'User-Agent': 'Mozilla/5.0' }
-    });
-    if (!res.ok) throw new Error(`Error HTTP ${res.status} en página ${page}`);
-    const data = await res.json();
-    if (!data.products || data.products.length === 0) break;
-    allProducts = allProducts.concat(data.products);
-    if (data.products.length < 250) break;
+  const byId = new Map();
+
+  for (let page = 1; page <= 100; page++) {
+    const products = await fetchPage(page);
+    console.log(`Página ${page}: ${products.length} productos`);
+    if (products.length === 0) break;
+
+    let added = 0;
+    for (const p of products) {
+      if (!byId.has(p.id)) {
+        byId.set(p.id, p);
+        added++;
+      }
+    }
+    if (added === 0) break;
+
+    await sleep(400);
   }
-  return allProducts;
+
+  return Array.from(byId.values());
 }
 
 async function run() {
   const rawProducts = await fetchAllProducts();
+  let ocultos = 0;
+  let sinFoto = 0;
+  let agotadosOmitidos = 0;
 
-  const cleaned = rawProducts
-    // 1. Quitar productos marcados como (oculto)
-    .filter(p => p.title && !/\(oculto\)/i.test(p.title))
-    .map(p => {
-      // 2. Dejar solo variantes disponibles y SIN precios ni datos del proveedor
-      const availableVariants = (p.variants || [])
-        .filter(v => v.available === true)
-        .map(v => ({
-          label: v.title === 'Default Title' ? 'Única' : v.title,
-          talla: v.option1 || 'Única',
-          color: v.option2 || null
-        }));
+  const cleaned = [];
 
-      const images = (p.images || []).map(img => img.src).filter(Boolean);
-      const rawCategory = (p.product_type || 'Otros').replace(/^\d+\s*-\s*/, '').trim();
+  for (const p of rawProducts) {
+    if (!p.title || /\(oculto\)/i.test(p.title)) {
+      ocultos++;
+      continue;
+    }
 
-      return {
-        id: p.id,
-        title: p.title.replace(/losmejoresuniformesb\.com/gi, '').trim(),
-        category: rawCategory || 'Otros',
-        images,
-        variants: availableVariants
-      };
-    })
-    // 3. Mostrar solo productos que tengan stock y al menos una foto
-    .filter(p => p.variants.length > 0 && p.images.length > 0);
+    const images = (p.images || []).map(img => img.src).filter(Boolean);
+    if (images.length === 0) {
+      sinFoto++;
+      continue;
+    }
 
-  // Evitar commits vacíos si el catálogo no cambió
+    const availableVariants = (p.variants || [])
+      .filter(v => v.available === true)
+      .map(v => ({
+        label: v.title === 'Default Title' ? 'Única' : v.title,
+        talla: v.option1 || 'Única',
+        color: v.option2 || null
+      }));
+
+    let finalVariants = availableVariants;
+
+    if (finalVariants.length === 0) {
+      if (!MOSTRAR_AGOTADOS) {
+        agotadosOmitidos++;
+        continue;
+      }
+      finalVariants = [{ label: 'Consultar disponibilidad', talla: 'Consultar', color: null }];
+    }
+
+    const rawCategory = (p.product_type || 'Otros').replace(/^\d+\s*-\s*/, '').trim();
+
+    cleaned.push({
+      id: p.id,
+      title: p.title.replace(/losmejoresuniformesb\.com/gi, '').trim(),
+      category: rawCategory || 'Otros',
+      images,
+      variants: finalVariants
+    });
+  }
+
+  console.log(
+    `Resumen -> Descargados: ${rawProducts.length} | Ocultos: ${ocultos} | Sin foto: ${sinFoto} | Agotados omitidos: ${agotadosOmitidos} | Publicados: ${cleaned.length}`
+  );
+
   let previous = '';
   if (fs.existsSync('catalogo.json')) {
     try {
@@ -67,7 +122,7 @@ async function run() {
   };
 
   fs.writeFileSync('catalogo.json', JSON.stringify(output, null, 2), 'utf8');
-  console.log(`Catálogo actualizado: ${cleaned.length} productos disponibles.`);
+  console.log(`Catálogo actualizado: ${cleaned.length} productos publicados.`);
 }
 
 run().catch(err => {
