@@ -1,0 +1,4949 @@
+{
+  "updated_at": "2026-12-12T09:55:16.660Z",
+  "total": 209,
+  "products": [
+    {
+      "id": 7771888320606,
+      "title": "CR-039 Aguja para Balon Plateado",
+      "category": "Ropa de Ejercicio",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/517965_4562_17605517966376.jpg?v=1789485608"
+      ],
+      "variants": [
+        {
+          "label": "ST",
+          "talla": "ST",
+          "color": null
+        }
+      ]
+    },
+    {
+      "id": 7631071903838,
+      "title": "CR-060 Media Profesional Nike",
+      "category": "Local Mark",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17726605460361_374373.jpg?v=1776952830",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17726605645405_395699.jpg?v=1776952830",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17726605991675_168027.jpg?v=1776952830",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17726605342729_763937.jpg?v=1776952830",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17726605891335_396175.jpg?v=1776952830",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17726606076960_537664.jpg?v=1776952831",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17726606169665_834270.jpg?v=1776952830"
+      ],
+      "variants": [
+        {
+          "label": "10-12 / AZUL / BLANCO",
+          "talla": "10-12",
+          "color": "AZUL / BLANCO"
+        },
+        {
+          "label": "10-12 / AZUL OSCURO / BLANCO",
+          "talla": "10-12",
+          "color": "AZUL OSCURO / BLANCO"
+        },
+        {
+          "label": "10-12 / BLANCO / AZUL",
+          "talla": "10-12",
+          "color": "BLANCO / AZUL"
+        },
+        {
+          "label": "10-12 / BLANCO / AZUL OSCURO",
+          "talla": "10-12",
+          "color": "BLANCO / AZUL OSCURO"
+        },
+        {
+          "label": "10-12 / BLANCO / NEGRO",
+          "talla": "10-12",
+          "color": "BLANCO / NEGRO"
+        },
+        {
+          "label": "10-12 / BLANCO / ROJO",
+          "talla": "10-12",
+          "color": "BLANCO / ROJO"
+        },
+        {
+          "label": "10-12 / NEGRO / BLANCO",
+          "talla": "10-12",
+          "color": "NEGRO / BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 7631071936606,
+      "title": "CR-061 Media Profesional Adidas",
+      "category": "Local Mark",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17733554851546_397219_fd356df6-a90f-461c-b649-14f489c78557.jpg?v=1776952833",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17732674189307_101920.jpg?v=1776952832",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17732674074927_171491.jpg?v=1776952832",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17732673949734_587833.jpg?v=1776952833",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17732674576412_549173.jpg?v=1776952833",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17732673700402_469251.jpg?v=1776952832",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17732674337715_484697.jpg?v=1776952832"
+      ],
+      "variants": [
+        {
+          "label": "10-12 / AZUL / BLANCO",
+          "talla": "10-12",
+          "color": "AZUL / BLANCO"
+        },
+        {
+          "label": "10-12 / AZUL OSCURO / BLANCO",
+          "talla": "10-12",
+          "color": "AZUL OSCURO / BLANCO"
+        },
+        {
+          "label": "10-12 / BLANCO / AZUL",
+          "talla": "10-12",
+          "color": "BLANCO / AZUL"
+        },
+        {
+          "label": "10-12 / BLANCO / AZUL OSCURO",
+          "talla": "10-12",
+          "color": "BLANCO / AZUL OSCURO"
+        },
+        {
+          "label": "10-12 / BLANCO / NEGRO",
+          "talla": "10-12",
+          "color": "BLANCO / NEGRO"
+        },
+        {
+          "label": "10-12 / BLANCO / ROJO",
+          "talla": "10-12",
+          "color": "BLANCO / ROJO"
+        },
+        {
+          "label": "10-12 / NEGRO / BLANCO",
+          "talla": "10-12",
+          "color": "NEGRO / BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 7633744658526,
+      "title": "CR-067 Pantalon de Licra IMP",
+      "category": "Licras",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CR-067-CR-068NEGROVERDE.png?v=1777930248",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CR-067-CR-068NEGRO.png?v=1777930248"
+      ],
+      "variants": [
+        {
+          "label": "3XL / NEGRO/VERDE",
+          "talla": "3XL",
+          "color": "NEGRO/VERDE"
+        }
+      ]
+    },
+    {
+      "id": 7631072002142,
+      "title": "CR-068 Pantalon Termico IMP 506",
+      "category": "Ropa Crower Imp",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CR-067-CR-068NEGROGRIS.png?v=1777930306",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CR-067-CR-068NEGROVERDE.png?v=1777930248",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CR-067-CR-068NEGRO.png?v=1777930248"
+      ],
+      "variants": [
+        {
+          "label": "S / NEGRO / VERDE",
+          "talla": "S",
+          "color": "NEGRO / VERDE"
+        },
+        {
+          "label": "3XL / NEGRO / VERDE",
+          "talla": "3XL",
+          "color": "NEGRO / VERDE"
+        }
+      ]
+    },
+    {
+      "id": 7629418266718,
+      "title": "CR-079 Sudadera Marcas",
+      "category": "Ropa de Ejercicio",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17665914541725_786087.jpg?v=1776694090"
+      ],
+      "variants": [
+        {
+          "label": "18 / VARIOS",
+          "talla": "18",
+          "color": "VARIOS"
+        },
+        {
+          "label": "26 / VARIOS",
+          "talla": "26",
+          "color": "VARIOS"
+        },
+        {
+          "label": "28 / VARIOS",
+          "talla": "28",
+          "color": "VARIOS"
+        }
+      ]
+    },
+    {
+      "id": 7629418725470,
+      "title": "CR-105 Maletin de Marcas",
+      "category": "Maletines TRT",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CR-105.png?v=1778163180"
+      ],
+      "variants": [
+        {
+          "label": "ST / NEGRO",
+          "talla": "ST",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 7629419020382,
+      "title": "CR-108 Balon Adidas Tango #5",
+      "category": "Balones Mark",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CR-108_96d59c05-6901-434d-9906-b28c55bfebad.png?v=1789493164"
+      ],
+      "variants": [
+        {
+          "label": "ST / BLANCO",
+          "talla": "ST",
+          "color": "BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 7771844444254,
+      "title": "CR-115 Balon de Entrenamiento America #5",
+      "category": "Balones",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17884698648164_835249.jpg?v=1789483764"
+      ],
+      "variants": [
+        {
+          "label": "ST",
+          "talla": "ST",
+          "color": null
+        }
+      ]
+    },
+    {
+      "id": 7771844411486,
+      "title": "CR-117 Balon de Entrenamiento Barcelona #5",
+      "category": "Balones",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17884705733346_249491.jpg?v=1789483758"
+      ],
+      "variants": [
+        {
+          "label": "ST",
+          "talla": "ST",
+          "color": null
+        }
+      ]
+    },
+    {
+      "id": 7771844509790,
+      "title": "CR-128 Balon de Entrenamiento Millonarios #5",
+      "category": "Balones",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CR-128.png?v=1789486445"
+      ],
+      "variants": [
+        {
+          "label": "ST",
+          "talla": "ST",
+          "color": null
+        }
+      ]
+    },
+    {
+      "id": 7771844542558,
+      "title": "CR-131 Balon de Entrenamiento Santa Fe #5",
+      "category": "Balones",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CR-131SANTAFE.png?v=1789486427"
+      ],
+      "variants": [
+        {
+          "label": "ST",
+          "talla": "ST",
+          "color": null
+        }
+      ]
+    },
+    {
+      "id": 7629420560478,
+      "title": "CR-167 Canillera Mini Marcas",
+      "category": "Canilleras TOT",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CR-167.png?v=1777586763"
+      ],
+      "variants": [
+        {
+          "label": "10*7CM / VARIOS",
+          "talla": "10*7CM",
+          "color": "VARIOS"
+        }
+      ]
+    },
+    {
+      "id": 7629420953694,
+      "title": "CR-170 Canillera Orio J Mark Varios Promo",
+      "category": "Canilleras TOT",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17730931457828_616050.jpg?v=1776694111"
+      ],
+      "variants": [
+        {
+          "label": "CM / VARIOS",
+          "talla": "CM",
+          "color": "VARIOS"
+        }
+      ]
+    },
+    {
+      "id": 7629421183070,
+      "title": "CR-174 Canillera Rimo Panal Marcas",
+      "category": "Canilleras TOT",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CR-174.png?v=1777586792"
+      ],
+      "variants": [
+        {
+          "label": "GRANDE / VARIOS",
+          "talla": "GRANDE",
+          "color": "VARIOS"
+        }
+      ]
+    },
+    {
+      "id": 9057347797086,
+      "title": "CR-175 Canillera Rimo Equipos Panal Varios Adulto",
+      "category": "Balones",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17843251435912_994859.jpg?v=1790371854"
+      ],
+      "variants": [
+        {
+          "label": "16.5*9.5 CM",
+          "talla": "16.5*9.5 CM",
+          "color": null
+        }
+      ]
+    },
+    {
+      "id": 7771888156766,
+      "title": "CR-176 Canillera Rimo Jugador Panal Varios Adulto",
+      "category": "Balones",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17770663407904_177906.jpg?v=1789485603"
+      ],
+      "variants": [
+        {
+          "label": "16.5*9.5 CM",
+          "talla": "16.5*9.5 CM",
+          "color": null
+        }
+      ]
+    },
+    {
+      "id": 7629422198878,
+      "title": "CR-215 Media Tobillera Nike",
+      "category": "Medias",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17727213570622_747687.jpg?v=1776694117",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CR-215NEGRA_ccde735a-c99c-441f-925d-afe27d6033aa.png?v=1790005543"
+      ],
+      "variants": [
+        {
+          "label": "10-12 / BLANCO",
+          "talla": "10-12",
+          "color": "BLANCO"
+        },
+        {
+          "label": "10-12 / NEGRO",
+          "talla": "10-12",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 7629423050846,
+      "title": "CR-240 Balon Nike Total 90 #5",
+      "category": "Balones Mark",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17653753585983_756499.jpg?v=1776694122",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CR-240AZUL.png?v=1788819486",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CR-240ROJO.png?v=1788819486"
+      ],
+      "variants": [
+        {
+          "label": "ST / AMARILLO",
+          "talla": "ST",
+          "color": "AMARILLO"
+        },
+        {
+          "label": "ST / AZUL",
+          "talla": "ST",
+          "color": "AZUL"
+        },
+        {
+          "label": "ST / ROJO",
+          "talla": "ST",
+          "color": "ROJO"
+        }
+      ]
+    },
+    {
+      "id": 7719998947422,
+      "title": "CR-242 Balon de Entrenamiento Nacional #5",
+      "category": "Producto terminado",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CR-242NACIONAL.png?v=1788878487"
+      ],
+      "variants": [
+        {
+          "label": "ST",
+          "talla": "ST",
+          "color": null
+        }
+      ]
+    },
+    {
+      "id": 7629423935582,
+      "title": "CR-360 Chaqueta de Millonarios",
+      "category": "Ropa de Ejercicio",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17730728597758_470843.jpg?v=1776694126"
+      ],
+      "variants": [
+        {
+          "label": "S / AZUL",
+          "talla": "S",
+          "color": "AZUL"
+        },
+        {
+          "label": "M / AZUL",
+          "talla": "M",
+          "color": "AZUL"
+        },
+        {
+          "label": "L / AZUL",
+          "talla": "L",
+          "color": "AZUL"
+        },
+        {
+          "label": "XL / AZUL",
+          "talla": "XL",
+          "color": "AZUL"
+        },
+        {
+          "label": "S / BLANCO",
+          "talla": "S",
+          "color": "BLANCO"
+        },
+        {
+          "label": "XL / BLANCO",
+          "talla": "XL",
+          "color": "BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 7629424427102,
+      "title": "CR-361 Chaqueta de Nacional",
+      "category": "Ropa de Ejercicio",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17730727862601_541735.jpg?v=1776694128"
+      ],
+      "variants": [
+        {
+          "label": "M / BLANCO",
+          "talla": "M",
+          "color": "BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 7629425311838,
+      "title": "CR-364 Chaqueta de Santa Fe",
+      "category": "Ropa de Ejercicio",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17733314772777_148831.jpg?v=1776694132"
+      ],
+      "variants": [
+        {
+          "label": "S / ROJO",
+          "talla": "S",
+          "color": "ROJO"
+        }
+      ]
+    },
+    {
+      "id": 7635125796958,
+      "title": "CR-916 Canillera Mercurial Nike Grande",
+      "category": "Canilleras",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/8226.png?v=1777904672",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CR-916BLANCONEGRO.png?v=1777585710",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/8228.png?v=1777904672",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/8227.png?v=1777904672",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/8869.png?v=1777904671",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/8225.png?v=1777904671"
+      ],
+      "variants": [
+        {
+          "label": "ST / BLANCO / NEGRO",
+          "talla": "ST",
+          "color": "BLANCO / NEGRO"
+        },
+        {
+          "label": "ST / AMARILLO / ROJO",
+          "talla": "ST",
+          "color": "AMARILLO / ROJO"
+        },
+        {
+          "label": "ST / AMARILLO / NEGRO",
+          "talla": "ST",
+          "color": "AMARILLO / NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 7631072198750,
+      "title": "CR-917 Canillera Mercurial Nike Pequeño",
+      "category": "Canilleras",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17764400675273_907197.jpg?v=1776952844",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17764396866929_710514.jpg?v=1776952844",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17764397050248_800799.jpg?v=1776952844",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17764397144340_378939.jpg?v=1776952844"
+      ],
+      "variants": [
+        {
+          "label": "ST / AMARILLO",
+          "talla": "ST",
+          "color": "AMARILLO"
+        },
+        {
+          "label": "ST / BLANCO / ROJO",
+          "talla": "ST",
+          "color": "BLANCO / ROJO"
+        },
+        {
+          "label": "ST / NARANJA / VERDE",
+          "talla": "ST",
+          "color": "NARANJA / VERDE"
+        },
+        {
+          "label": "ST / VERDE / AMARILLO",
+          "talla": "ST",
+          "color": "VERDE / AMARILLO"
+        },
+        {
+          "label": "ST / VERDE / BLANCO",
+          "talla": "ST",
+          "color": "VERDE / BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 7629427015774,
+      "title": "CR-919 Canillera Mercurial Nike Pequeño",
+      "category": "Canilleras",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CR-919BLANCONARANJA_13f7e462-8d40-4f25-b990-2d1834cb00f4.png?v=1780087147",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CR-919BLANCO_4be80e12-3060-4edf-aed0-af9512a31d7e.png?v=1780087146",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CR-919NARANJAAZUL_6f2cd821-34e9-470b-885c-dcb1e379b89e.png?v=1780087146",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CR-919NARANJANEGRO_6079700a-a223-4dfc-93f3-111743d7dc74.png?v=1780087146",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CR-919NARANJAAZUL.png?v=1777930548"
+      ],
+      "variants": [
+        {
+          "label": "ST / AZUL",
+          "talla": "ST",
+          "color": "AZUL"
+        },
+        {
+          "label": "ST / BLANCO",
+          "talla": "ST",
+          "color": "BLANCO"
+        },
+        {
+          "label": "ST / NARANJA",
+          "talla": "ST",
+          "color": "NARANJA"
+        },
+        {
+          "label": "ST / NEGRO",
+          "talla": "ST",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 7580262269022,
+      "title": "CRN-001 Balon Trionda Argentina #5",
+      "category": "Balones Mark",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17721284857340_382180.jpg?v=1776694144"
+      ],
+      "variants": [
+        {
+          "label": "ST / BLANCO",
+          "talla": "ST",
+          "color": "BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 7580262236254,
+      "title": "CRN-002 Balon Trionda Alemania #5",
+      "category": "Balones Mark",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17721279968174_747625.jpg?v=1776694145"
+      ],
+      "variants": [
+        {
+          "label": "ST / BLANCO",
+          "talla": "ST",
+          "color": "BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 7631072231518,
+      "title": "CRN-003 Balon Trionda Colombia #5",
+      "category": "Local Mark",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17728333781773_994756.jpg?v=1776952845"
+      ],
+      "variants": [
+        {
+          "label": "#5 / AMARILLO",
+          "talla": "#5",
+          "color": "AMARILLO"
+        }
+      ]
+    },
+    {
+      "id": 7719994785886,
+      "title": "CRN-005 Balon Trionda Portugal #5",
+      "category": "Producto terminado",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRN-005.png?v=1785594370"
+      ],
+      "variants": [
+        {
+          "label": "ST",
+          "talla": "ST",
+          "color": null
+        }
+      ]
+    },
+    {
+      "id": 7719988101214,
+      "title": "CRN-006 Balon Trionda Mundial #2",
+      "category": "Producto terminado",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRN-003CRN-004TRIONDA.png?v=1786554134"
+      ],
+      "variants": [
+        {
+          "label": "ST",
+          "talla": "ST",
+          "color": null
+        }
+      ]
+    },
+    {
+      "id": 7778013085790,
+      "title": "CRN-007 Balon Cristiano Ronaldo #5",
+      "category": "Balones",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRN-006BALONCRISTIANORONALDO.png?v=1791224462"
+      ],
+      "variants": [
+        {
+          "label": "ST",
+          "talla": "ST",
+          "color": null
+        }
+      ]
+    },
+    {
+      "id": 7778012659806,
+      "title": "CRN-008 Balon Luis Diaz #5",
+      "category": "Balones",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRN-006BALONLUISDIAZ.png?v=1791224477"
+      ],
+      "variants": [
+        {
+          "label": "ST",
+          "talla": "ST",
+          "color": null
+        }
+      ]
+    },
+    {
+      "id": 7778011873374,
+      "title": "CRN-009 Balon Haaland #5",
+      "category": "Balones",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRN-006BALONHAALAND.png?v=1791224488"
+      ],
+      "variants": [
+        {
+          "label": "ST",
+          "talla": "ST",
+          "color": null
+        }
+      ]
+    },
+    {
+      "id": 7778011021406,
+      "title": "CRN-010 Balon Messi #5",
+      "category": "Balones",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRN-006BALONMESSI.png?v=1791224499"
+      ],
+      "variants": [
+        {
+          "label": "ST",
+          "talla": "ST",
+          "color": null
+        }
+      ]
+    },
+    {
+      "id": 7784559575134,
+      "title": "CRN-011 Balon James Rodríguez #5",
+      "category": "Balones",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17896578739378_972983.jpg?v=1789998202"
+      ],
+      "variants": [
+        {
+          "label": "ST",
+          "talla": "ST",
+          "color": null
+        }
+      ]
+    },
+    {
+      "id": 7778010595422,
+      "title": "CRN-012 Balon Lamine Yamal #5",
+      "category": "Balones",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRN-006BALONLAMINEYAMAL.png?v=1791224514"
+      ],
+      "variants": [
+        {
+          "label": "ST",
+          "talla": "ST",
+          "color": null
+        }
+      ]
+    },
+    {
+      "id": 15444098056286,
+      "title": "CRN-027 Balon Cuadrado #5",
+      "category": "Balones",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRN-27CUADRADO.png?v=1792105231"
+      ],
+      "variants": [
+        {
+          "label": "ST / AZUL",
+          "talla": "ST",
+          "color": "AZUL"
+        }
+      ]
+    },
+    {
+      "id": 7629415612510,
+      "title": "CRU-032 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-032_66557620-f24b-434b-9b0d-703c3023bcea.png?v=1793393587"
+      ],
+      "variants": [
+        {
+          "label": "24 / BLANCO",
+          "talla": "24",
+          "color": "BLANCO"
+        },
+        {
+          "label": "26 / BLANCO",
+          "talla": "26",
+          "color": "BLANCO"
+        },
+        {
+          "label": "28 / BLANCO",
+          "talla": "28",
+          "color": "BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 7629415645278,
+      "title": "CRU-033 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-033_5f4d2214-51bd-4070-807b-d744604e1e9d.png?v=1793393574"
+      ],
+      "variants": [
+        {
+          "label": "24 / BLANCO",
+          "talla": "24",
+          "color": "BLANCO"
+        },
+        {
+          "label": "26 / BLANCO",
+          "talla": "26",
+          "color": "BLANCO"
+        },
+        {
+          "label": "28 / BLANCO",
+          "talla": "28",
+          "color": "BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 7629415678046,
+      "title": "CRU-034 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-034_2600a232-39da-476c-887d-c70cfebb2852.png?v=1793393534"
+      ],
+      "variants": [
+        {
+          "label": "26 / BLANCO",
+          "talla": "26",
+          "color": "BLANCO"
+        },
+        {
+          "label": "28 / BLANCO",
+          "talla": "28",
+          "color": "BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 7629415710814,
+      "title": "CRU-035 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-035_45dcfa82-cd79-4203-8531-5de68dd52dec.png?v=1793393514"
+      ],
+      "variants": [
+        {
+          "label": "24 / BLANCO",
+          "talla": "24",
+          "color": "BLANCO"
+        },
+        {
+          "label": "26 / BLANCO",
+          "talla": "26",
+          "color": "BLANCO"
+        },
+        {
+          "label": "28 / BLANCO",
+          "talla": "28",
+          "color": "BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 7629415743582,
+      "title": "CRU-036 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-036_0895a140-d435-4514-ab26-711e54bad558.png?v=1793393501"
+      ],
+      "variants": [
+        {
+          "label": "XL / BLANCO",
+          "talla": "XL",
+          "color": "BLANCO"
+        },
+        {
+          "label": "24 / BLANCO",
+          "talla": "24",
+          "color": "BLANCO"
+        },
+        {
+          "label": "26 / BLANCO",
+          "talla": "26",
+          "color": "BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 7629415776350,
+      "title": "CRU-037 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-037_1e48ae90-f5f4-48b1-ab4b-006c545f215b.png?v=1793393385"
+      ],
+      "variants": [
+        {
+          "label": "26 / NEGRO",
+          "talla": "26",
+          "color": "NEGRO"
+        },
+        {
+          "label": "28 / NEGRO",
+          "talla": "28",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 7629415809118,
+      "title": "CRU-038 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-038_ce3ead04-2ffc-46ef-8530-8e869d31fb61.png?v=1793393372"
+      ],
+      "variants": [
+        {
+          "label": "26 / NEGRO",
+          "talla": "26",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 7629415841886,
+      "title": "CRU-039 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-039_8365a3fe-7fbe-40a4-8425-d3e1ee9d251d.png?v=1793393360"
+      ],
+      "variants": [
+        {
+          "label": "24 / BLANCO",
+          "talla": "24",
+          "color": "BLANCO"
+        },
+        {
+          "label": "26 / BLANCO",
+          "talla": "26",
+          "color": "BLANCO"
+        },
+        {
+          "label": "28 / BLANCO",
+          "talla": "28",
+          "color": "BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 7629415874654,
+      "title": "CRU-040 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-040_cfe7ddd0-fe20-41d1-ad40-9e330c04a38d.png?v=1793393348"
+      ],
+      "variants": [
+        {
+          "label": "XL / BLANCO",
+          "talla": "XL",
+          "color": "BLANCO"
+        },
+        {
+          "label": "24 / BLANCO",
+          "talla": "24",
+          "color": "BLANCO"
+        },
+        {
+          "label": "26 / BLANCO",
+          "talla": "26",
+          "color": "BLANCO"
+        },
+        {
+          "label": "28 / BLANCO",
+          "talla": "28",
+          "color": "BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 7629415907422,
+      "title": "CRU-041 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-041_7f37ad77-3630-44fa-bb67-b8e68b0f0003.png?v=1793393335"
+      ],
+      "variants": [
+        {
+          "label": "XL / BLANCO",
+          "talla": "XL",
+          "color": "BLANCO"
+        },
+        {
+          "label": "24 / BLANCO",
+          "talla": "24",
+          "color": "BLANCO"
+        },
+        {
+          "label": "26 / BLANCO",
+          "talla": "26",
+          "color": "BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 7629415940190,
+      "title": "CRU-042 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-042_dc6527c3-55c9-420a-a14a-76f3ead83800.png?v=1793393294"
+      ],
+      "variants": [
+        {
+          "label": "24 / BLANCO",
+          "talla": "24",
+          "color": "BLANCO"
+        },
+        {
+          "label": "26 / BLANCO",
+          "talla": "26",
+          "color": "BLANCO"
+        },
+        {
+          "label": "28 / BLANCO",
+          "talla": "28",
+          "color": "BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 7629415972958,
+      "title": "CRU-043 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-043_b31778ed-e453-41ce-aed4-ddae373acef0.png?v=1793393263"
+      ],
+      "variants": [
+        {
+          "label": "26 / NEGRO",
+          "talla": "26",
+          "color": "NEGRO"
+        },
+        {
+          "label": "28 / NEGRO",
+          "talla": "28",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 7629416005726,
+      "title": "CRU-044 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-044_04e2bebd-f5e9-4b93-9b30-1c4673e59492.png?v=1793393245"
+      ],
+      "variants": [
+        {
+          "label": "24 / NEGRO",
+          "talla": "24",
+          "color": "NEGRO"
+        },
+        {
+          "label": "26 / NEGRO",
+          "talla": "26",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 7629416038494,
+      "title": "CRU-045 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-045_5bf1cc57-b2f2-499c-aee7-11695af108b9.png?v=1793393225"
+      ],
+      "variants": [
+        {
+          "label": "26 / NEGRO",
+          "talla": "26",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 7629416071262,
+      "title": "CRU-046 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-046_cd65f9f4-484e-4180-98fe-a7b500729c35.png?v=1793393199"
+      ],
+      "variants": [
+        {
+          "label": "XL / AZUL",
+          "talla": "XL",
+          "color": "AZUL"
+        },
+        {
+          "label": "24 / AZUL",
+          "talla": "24",
+          "color": "AZUL"
+        },
+        {
+          "label": "28 / AZUL",
+          "talla": "28",
+          "color": "AZUL"
+        }
+      ]
+    },
+    {
+      "id": 7629416104030,
+      "title": "CRU-047 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-047_789cae03-4c2f-46be-9ebf-4d417ec1579c.png?v=1793393176"
+      ],
+      "variants": [
+        {
+          "label": "26 / NEGRO",
+          "talla": "26",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 7629416136798,
+      "title": "CRU-048 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-048_43f200a6-0a24-44cf-bdc0-d9f33bda1fe2.png?v=1796934904"
+      ],
+      "variants": [
+        {
+          "label": "24 / NEGRO",
+          "talla": "24",
+          "color": "NEGRO"
+        },
+        {
+          "label": "26 / NEGRO",
+          "talla": "26",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 7629416169566,
+      "title": "CRU-049 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-049_bbb563fb-1c3b-407b-ad88-8440f4eb9635.png?v=1793393123"
+      ],
+      "variants": [
+        {
+          "label": "24 / NEGRO",
+          "talla": "24",
+          "color": "NEGRO"
+        },
+        {
+          "label": "26 / NEGRO",
+          "talla": "26",
+          "color": "NEGRO"
+        },
+        {
+          "label": "28 / NEGRO",
+          "talla": "28",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 7629416235102,
+      "title": "CRU-051 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-051_bd13e6e1-481f-4ac0-89e7-8a973a019c2b.png?v=1793393101"
+      ],
+      "variants": [
+        {
+          "label": "24 / NEGRO",
+          "talla": "24",
+          "color": "NEGRO"
+        },
+        {
+          "label": "26 / NEGRO",
+          "talla": "26",
+          "color": "NEGRO"
+        },
+        {
+          "label": "28 / NEGRO",
+          "talla": "28",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 7629416267870,
+      "title": "CRU-052 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-052_ac557ea8-5d98-4f56-a237-60e50cac22d1.png?v=1793393082"
+      ],
+      "variants": [
+        {
+          "label": "L / NEGRO",
+          "talla": "L",
+          "color": "NEGRO"
+        },
+        {
+          "label": "XL / NEGRO",
+          "talla": "XL",
+          "color": "NEGRO"
+        },
+        {
+          "label": "24 / NEGRO",
+          "talla": "24",
+          "color": "NEGRO"
+        },
+        {
+          "label": "26 / NEGRO",
+          "talla": "26",
+          "color": "NEGRO"
+        },
+        {
+          "label": "28 / NEGRO",
+          "talla": "28",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 7629416300638,
+      "title": "CRU-053 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-053_f5b38b3b-59fc-4a19-8f66-fd40a70bfcf7.png?v=1793393063"
+      ],
+      "variants": [
+        {
+          "label": "26 / AZUL",
+          "talla": "26",
+          "color": "AZUL"
+        },
+        {
+          "label": "28 / AZUL",
+          "talla": "28",
+          "color": "AZUL"
+        }
+      ]
+    },
+    {
+      "id": 7629416333406,
+      "title": "CRU-054 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-054_c7784a9a-6a32-4d47-a54b-abf5eec9712f.png?v=1793393043"
+      ],
+      "variants": [
+        {
+          "label": "24 / GRIS",
+          "talla": "24",
+          "color": "GRIS"
+        },
+        {
+          "label": "26 / GRIS",
+          "talla": "26",
+          "color": "GRIS"
+        },
+        {
+          "label": "28 / GRIS",
+          "talla": "28",
+          "color": "GRIS"
+        }
+      ]
+    },
+    {
+      "id": 7629416366174,
+      "title": "CRU-055 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-055_7854ef36-aa2a-457d-a8fd-57cee8bd20c0.png?v=1793393023"
+      ],
+      "variants": [
+        {
+          "label": "24 / GRIS",
+          "talla": "24",
+          "color": "GRIS"
+        },
+        {
+          "label": "26 / GRIS",
+          "talla": "26",
+          "color": "GRIS"
+        }
+      ]
+    },
+    {
+      "id": 7629416398942,
+      "title": "CRU-056 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-056_1560baef-d2cc-43a9-b410-62921b924d43.png?v=1793392991"
+      ],
+      "variants": [
+        {
+          "label": "XL / NEGRO",
+          "talla": "XL",
+          "color": "NEGRO"
+        },
+        {
+          "label": "24 / NEGRO",
+          "talla": "24",
+          "color": "NEGRO"
+        },
+        {
+          "label": "26 / NEGRO",
+          "talla": "26",
+          "color": "NEGRO"
+        },
+        {
+          "label": "28 / NEGRO",
+          "talla": "28",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 7629416431710,
+      "title": "CRU-057 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-057_a6cd45b1-36a8-48d4-a442-d8a7c99c2179.png?v=1793392967"
+      ],
+      "variants": [
+        {
+          "label": "24 / NEGRO",
+          "talla": "24",
+          "color": "NEGRO"
+        },
+        {
+          "label": "26 / NEGRO",
+          "talla": "26",
+          "color": "NEGRO"
+        },
+        {
+          "label": "28 / NEGRO",
+          "talla": "28",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 7629416497246,
+      "title": "CRU-059 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-059_474d3ccd-7e62-456c-8352-c74132678ee3.png?v=1793392946"
+      ],
+      "variants": [
+        {
+          "label": "26 / NEGRO",
+          "talla": "26",
+          "color": "NEGRO"
+        },
+        {
+          "label": "28 / NEGRO",
+          "talla": "28",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 7629416562782,
+      "title": "CRU-060 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-060_0c26cd2f-24e0-42e2-b81e-6cbd1d3f7d96.png?v=1793392910"
+      ],
+      "variants": [
+        {
+          "label": "24 / BLANCO",
+          "talla": "24",
+          "color": "BLANCO"
+        },
+        {
+          "label": "26 / BLANCO",
+          "talla": "26",
+          "color": "BLANCO"
+        },
+        {
+          "label": "28 / BLANCO",
+          "talla": "28",
+          "color": "BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 7629416595550,
+      "title": "CRU-061 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-061_1c181c1d-28a5-4d2e-8ea3-5d2aa156a452.png?v=1793392890"
+      ],
+      "variants": [
+        {
+          "label": "26 / NEGRO",
+          "talla": "26",
+          "color": "NEGRO"
+        },
+        {
+          "label": "28 / NEGRO",
+          "talla": "28",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 7629416628318,
+      "title": "CRU-062 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-062_4a4e9205-c168-4699-b42d-561d9c39d686.png?v=1793392837"
+      ],
+      "variants": [
+        {
+          "label": "XL / NEGRO",
+          "talla": "XL",
+          "color": "NEGRO"
+        },
+        {
+          "label": "24 / NEGRO",
+          "talla": "24",
+          "color": "NEGRO"
+        },
+        {
+          "label": "26 / NEGRO",
+          "talla": "26",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 7631134851166,
+      "title": "CRU-063-2 TR Uniforme Personalizable",
+      "category": "Uniforme Crower",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-063-2_bee20c19-ad86-4d9d-8343-2942fa3287fd.png?v=1793392318"
+      ],
+      "variants": [
+        {
+          "label": "24 / NEGRO",
+          "talla": "24",
+          "color": "NEGRO"
+        },
+        {
+          "label": "26 / NEGRO",
+          "talla": "26",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 7629416693854,
+      "title": "CRU-064 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-064_0ef3cead-01da-4c7b-8ca3-c3368ce07a6f.png?v=1793392802"
+      ],
+      "variants": [
+        {
+          "label": "24 / NEGRO",
+          "talla": "24",
+          "color": "NEGRO"
+        },
+        {
+          "label": "26 / NEGRO",
+          "talla": "26",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 7629416726622,
+      "title": "CRU-065 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-065_1f8b77a2-6991-46b0-90cf-ecd33dbae1ba.png?v=1793392776"
+      ],
+      "variants": [
+        {
+          "label": "24 / AZUL",
+          "talla": "24",
+          "color": "AZUL"
+        }
+      ]
+    },
+    {
+      "id": 7771837235294,
+      "title": "CRU-066 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-066_c9e82ae6-79ee-4e88-a612-86aad8f59c3b.png?v=1793392233"
+      ],
+      "variants": [
+        {
+          "label": "L / BLANCO",
+          "talla": "L",
+          "color": "BLANCO"
+        },
+        {
+          "label": "28 / BLANCO",
+          "talla": "28",
+          "color": "BLANCO"
+        },
+        {
+          "label": "26 / BLANCO",
+          "talla": "26",
+          "color": "BLANCO"
+        },
+        {
+          "label": "24 / BLANCO",
+          "talla": "24",
+          "color": "BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 7629416890462,
+      "title": "CRU-069 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/PERSONALIZABLECRU-069.png?v=1777571488"
+      ],
+      "variants": [
+        {
+          "label": "S / BLANCO",
+          "talla": "S",
+          "color": "BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 7629416923230,
+      "title": "CRU-070 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/PERSONALIZABLECRU-070_bfe107c3-e556-4023-97ee-37e94933e7db.png?v=1777571488"
+      ],
+      "variants": [
+        {
+          "label": "M / GRIS OSCURO",
+          "talla": "M",
+          "color": "GRIS OSCURO"
+        }
+      ]
+    },
+    {
+      "id": 7631961718878,
+      "title": "CRU-071 TR Uniforme Personalizable Salmon",
+      "category": "UNIFORME PERSONALIZABLE TELA ROMBO",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/PERSONALIZABLECRU-071.png?v=1777571488"
+      ],
+      "variants": [
+        {
+          "label": "S",
+          "talla": "S",
+          "color": null
+        }
+      ]
+    },
+    {
+      "id": 7631961784414,
+      "title": "CRU-072 TR Uniforme Personalizable Azul",
+      "category": "UNIFORME PERSONALIZABLE TELA ROMBO",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/PERSONALIZABLECRU-072.png?v=1777571487"
+      ],
+      "variants": [
+        {
+          "label": "S",
+          "talla": "S",
+          "color": null
+        }
+      ]
+    },
+    {
+      "id": 7629416955998,
+      "title": "CRU-076 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/PERSONALIZABLECRU-076_1b1eed3b-5b23-4f15-a4f4-d35b7e21555a.png?v=1777571488"
+      ],
+      "variants": [
+        {
+          "label": "M / SALMON",
+          "talla": "M",
+          "color": "SALMON"
+        }
+      ]
+    },
+    {
+      "id": 7629416988766,
+      "title": "CRU-077 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/PERSONALIZABLECRU-077_d3caa978-a2ca-4bcf-a192-0979b0aa7a77.png?v=1777573041"
+      ],
+      "variants": [
+        {
+          "label": "S / VERDE LIMON",
+          "talla": "S",
+          "color": "VERDE LIMON"
+        }
+      ]
+    },
+    {
+      "id": 7629417021534,
+      "title": "CRU-078 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/PERSONALIZABLECRU-078_34298521-8f32-48ec-a432-26a57582223b.png?v=1777573012"
+      ],
+      "variants": [
+        {
+          "label": "XL / AZUL",
+          "talla": "XL",
+          "color": "AZUL"
+        }
+      ]
+    },
+    {
+      "id": 7629417283678,
+      "title": "CRUF-003 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRUF-003_c5255ec4-cee8-4035-9a8a-19cf7516b796.png?v=1793392670"
+      ],
+      "variants": [
+        {
+          "label": "M / BLANCO",
+          "talla": "M",
+          "color": "BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 7629417316446,
+      "title": "CRUF-004 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRUF-004_3adb18a6-918b-48bf-bf77-989d39cb59a1.png?v=1793392598"
+      ],
+      "variants": [
+        {
+          "label": "S / AZUL REY",
+          "talla": "S",
+          "color": "AZUL REY"
+        },
+        {
+          "label": "M / AZUL REY",
+          "talla": "M",
+          "color": "AZUL REY"
+        },
+        {
+          "label": "L / AZUL REY",
+          "talla": "L",
+          "color": "AZUL REY"
+        }
+      ]
+    },
+    {
+      "id": 7629417414750,
+      "title": "CRUF-006 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRUF-006_1b085f4b-d9bf-4d4a-8dcb-66830e9a5e53.png?v=1793392572"
+      ],
+      "variants": [
+        {
+          "label": "L / AZUL REY",
+          "talla": "L",
+          "color": "AZUL REY"
+        }
+      ]
+    },
+    {
+      "id": 7629417447518,
+      "title": "CRUF-008 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRUF-008_6b3bdb91-aa7f-4ed7-84b3-9b07438cac1f.png?v=1793392547"
+      ],
+      "variants": [
+        {
+          "label": "S / BLANCO",
+          "talla": "S",
+          "color": "BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 7629417513054,
+      "title": "CRUF-010 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRUF-010_7f30fe9c-efe7-41d1-a648-df09c325300b.png?v=1793392398"
+      ],
+      "variants": [
+        {
+          "label": "S / AZUL REY",
+          "talla": "S",
+          "color": "AZUL REY"
+        }
+      ]
+    },
+    {
+      "id": 7629417644126,
+      "title": "CRUF-017 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRUF-017_1d8511e7-6968-4bd7-800c-9d42b6caea5d.png?v=1793392378"
+      ],
+      "variants": [
+        {
+          "label": "L / BLANCO",
+          "talla": "L",
+          "color": "BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 7629417676894,
+      "title": "CRUF-018 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRUF-018_5794753f-2c38-4b4e-aad9-8bee75cee428.png?v=1793392353"
+      ],
+      "variants": [
+        {
+          "label": "S / AZUL REY",
+          "talla": "S",
+          "color": "AZUL REY"
+        }
+      ]
+    },
+    {
+      "id": 7629417709662,
+      "title": "CRUF-019 TR Uniforme Personalizable",
+      "category": "Uniforme Personalizable Tela Rombo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRUF-019_3dcc309a-b9e9-4d67-b30d-d9fb76499e14.png?v=1793392336"
+      ],
+      "variants": [
+        {
+          "label": "S / BLANCO",
+          "talla": "S",
+          "color": "BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 7629449101406,
+      "title": "LM-002 Chaqueta de Colombia Azul Linea",
+      "category": "Ropa de Ejercicio",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17730691585804_899678.jpg?v=1776694248"
+      ],
+      "variants": [
+        {
+          "label": "M / AZUL",
+          "talla": "M",
+          "color": "AZUL"
+        },
+        {
+          "label": "L / AZUL",
+          "talla": "L",
+          "color": "AZUL"
+        },
+        {
+          "label": "XL / AZUL",
+          "talla": "XL",
+          "color": "AZUL"
+        }
+      ]
+    },
+    {
+      "id": 7629449822302,
+      "title": "LM-004 Chaqueta de Colombia Negro Linea Azul",
+      "category": "Ropa de Ejercicio",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/LM-004NEGROAZUL.png?v=1777930491"
+      ],
+      "variants": [
+        {
+          "label": "S / AZUL",
+          "talla": "S",
+          "color": "AZUL"
+        }
+      ]
+    },
+    {
+      "id": 7629450215518,
+      "title": "LM-005 Chaqueta de Colombia Rojo Linea Azul",
+      "category": "Ropa de Ejercicio",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/LM-005ROJOAZUL.png?v=1780666760"
+      ],
+      "variants": [
+        {
+          "label": "L / AZUL",
+          "talla": "L",
+          "color": "AZUL"
+        }
+      ]
+    },
+    {
+      "id": 7629451395166,
+      "title": "LM-009 Chaqueta de Colombia Reflectiva",
+      "category": "Ropa de Ejercicio",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/LM-009NEGROREFLECTIVO.png?v=1780666683"
+      ],
+      "variants": [
+        {
+          "label": "M / NEGRO",
+          "talla": "M",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 7637191589982,
+      "title": "MN-002 Tula Guayera Alemania",
+      "category": "Local Mark",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/7414.png?v=1777912413"
+      ],
+      "variants": [
+        {
+          "label": "ST / NEGRO",
+          "talla": "ST",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 7664603103326,
+      "title": "RD-024 Esqueleto Nike",
+      "category": "Ropa de Ejercicio",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-024NEGRO.png?v=1780613589",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-024BLANCO.png?v=1780613589",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-024GRIS.png?v=1780613589",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-024NEGRO_3557b71a-efdf-4555-bdf1-fa79cc6a18af.png?v=1782341176"
+      ],
+      "variants": [
+        {
+          "label": "2XL / NEGRO",
+          "talla": "2XL",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 7664603168862,
+      "title": "RD-025 Esqueleto Adidas",
+      "category": "Ropa de Ejercicio",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-025BLANCO.png?v=1780613530",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-025BLANCO2.png?v=1780613531",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-025NEGRO.png?v=1780613530",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-025NEGRO2.png?v=1780613530",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-025GRIS.png?v=1780613530",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-025GRIS2.png?v=1780613530",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-025NEGRO_e849eb3f-1bfd-4abe-9675-5bb53ba2a101.png?v=1782341149"
+      ],
+      "variants": [
+        {
+          "label": "2XL / NEGRO",
+          "talla": "2XL",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 7664603201630,
+      "title": "RD-026 Esqueleto Adidas",
+      "category": "Ropa de Ejercicio",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-026GRIS.png?v=1780613483",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-026NEGRO.png?v=1780613482",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-026BLANCO.png?v=1780613483",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-026NEGRO_7b1bbc95-d686-4f6e-9196-aff01e5645aa.png?v=1782341130"
+      ],
+      "variants": [
+        {
+          "label": "2XL / NEGRO",
+          "talla": "2XL",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 7664603234398,
+      "title": "RD-027 Camiseta Adidas",
+      "category": "Ropa de Ejercicio",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-027BEIGE_b913e074-be5b-454a-9c64-e5a8e4711960.png?v=1780690292",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-027VERDEMILITAR.png?v=1780613431",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-027NEGRO.png?v=1780613431",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-027_NEGRO.png?v=1782341060"
+      ],
+      "variants": [
+        {
+          "label": "2XL / NEGRO",
+          "talla": "2XL",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 7664603299934,
+      "title": "RD-029 Camiseta Nike",
+      "category": "Ropa de Ejercicio",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-029NEGRO.png?v=1780613301",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-029BLANCO.png?v=1780613301",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-029GRISCLARO.png?v=1780613301",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-029NEGRO_d199fdac-e1b5-4f35-9350-28d2467582ac.png?v=1782341020"
+      ],
+      "variants": [
+        {
+          "label": "2XL / NEGRO",
+          "talla": "2XL",
+          "color": "NEGRO"
+        },
+        {
+          "label": "2XL / GRIS CLARO",
+          "talla": "2XL",
+          "color": "GRIS CLARO"
+        },
+        {
+          "label": "XL / GRIS",
+          "talla": "XL",
+          "color": "GRIS"
+        },
+        {
+          "label": "2XL / GRIS",
+          "talla": "2XL",
+          "color": "GRIS"
+        }
+      ]
+    },
+    {
+      "id": 7664603332702,
+      "title": "RD-030 Camiseta Under Armour",
+      "category": "Ropa de Ejercicio",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-030MENTA.png?v=1780613244",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-030NEGRO.png?v=1780613244",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-030GRIS.png?v=1780613244",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-030NEGRO_289beb9d-ce5f-47ba-931f-69b673ec3c2a.png?v=1782340957"
+      ],
+      "variants": [
+        {
+          "label": "XL / NEGRO",
+          "talla": "XL",
+          "color": "NEGRO"
+        },
+        {
+          "label": "2XL / NEGRO",
+          "talla": "2XL",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 7738135380062,
+      "title": "RD-032 Pantaloneta Under Armour",
+      "category": "Ropa de Ejercicio",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-032NEGRO.png?v=1787849986",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-032GRISCLARO.png?v=1787849987"
+      ],
+      "variants": [
+        {
+          "label": "XL [L] / GRIS OSCURO",
+          "talla": "XL [L]",
+          "color": "GRIS OSCURO"
+        }
+      ]
+    },
+    {
+      "id": 7738135412830,
+      "title": "RD-033 Pantaloneta Nike",
+      "category": "Ropa de Ejercicio",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-033AZUL.png?v=1787938880",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-033GRIS.png?v=1787938880",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-033NEGRO.png?v=1787938880"
+      ],
+      "variants": [
+        {
+          "label": "M [S] / GRIS OSCURO",
+          "talla": "M [S]",
+          "color": "GRIS OSCURO"
+        },
+        {
+          "label": "L [M] / GRIS OSCURO",
+          "talla": "L [M]",
+          "color": "GRIS OSCURO"
+        },
+        {
+          "label": "XL [L] / GRIS OSCURO",
+          "talla": "XL [L]",
+          "color": "GRIS OSCURO"
+        }
+      ]
+    },
+    {
+      "id": 7738135445598,
+      "title": "RD-034 Pantaloneta Nike",
+      "category": "Ropa de Ejercicio",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-034AZULCELESTE.png?v=1787938957",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-034GRISOSCURO.png?v=1787938956",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-034NEGRO.png?v=1787938957"
+      ],
+      "variants": [
+        {
+          "label": "M [S] / AZUL CELESTE",
+          "talla": "M [S]",
+          "color": "AZUL CELESTE"
+        },
+        {
+          "label": "L [M] / AZUL CELESTE",
+          "talla": "L [M]",
+          "color": "AZUL CELESTE"
+        },
+        {
+          "label": "XL [L] / AZUL CELESTE",
+          "talla": "XL [L]",
+          "color": "AZUL CELESTE"
+        }
+      ]
+    },
+    {
+      "id": 7738135478366,
+      "title": "RD-035 Pantaloneta con Licra Nike",
+      "category": "Ropa de Ejercicio",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-035BEIGE_535307c3-cf07-4a10-8791-3aca05519d27.png?v=1787871123",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-035GRIS.png?v=1787871121",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-035NEGRO_286fddf7-daba-4ccd-9ee4-b11f90b6d1c5.png?v=1787871121"
+      ],
+      "variants": [
+        {
+          "label": "M [S] / GRIS OSCURO",
+          "talla": "M [S]",
+          "color": "GRIS OSCURO"
+        },
+        {
+          "label": "L [M] / NEGRO",
+          "talla": "L [M]",
+          "color": "NEGRO"
+        },
+        {
+          "label": "L [M] / GRIS OSCURO",
+          "talla": "L [M]",
+          "color": "GRIS OSCURO"
+        },
+        {
+          "label": "XL [L] / NEGRO",
+          "talla": "XL [L]",
+          "color": "NEGRO"
+        },
+        {
+          "label": "XL [L] / GRIS OSCURO",
+          "talla": "XL [L]",
+          "color": "GRIS OSCURO"
+        },
+        {
+          "label": "2XL [XL] / NEGRO",
+          "talla": "2XL [XL]",
+          "color": "NEGRO"
+        },
+        {
+          "label": "2XL [XL] / GRIS OSCURO",
+          "talla": "2XL [XL]",
+          "color": "GRIS OSCURO"
+        }
+      ]
+    },
+    {
+      "id": 7738135511134,
+      "title": "RD-036 Short Match Point ALO",
+      "category": "Ropa de Ejercicio",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-036NEGRO.png?v=1787674623",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-036AZUL.png?v=1787674624",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-036LILA.png?v=1787674624",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-036VERDE.png?v=1796234186"
+      ],
+      "variants": [
+        {
+          "label": "M [S] / LILA",
+          "talla": "M [S]",
+          "color": "LILA"
+        },
+        {
+          "label": "M [S] / NEGRO",
+          "talla": "M [S]",
+          "color": "NEGRO"
+        },
+        {
+          "label": "L [M] / LILA",
+          "talla": "L [M]",
+          "color": "LILA"
+        },
+        {
+          "label": "L [M] / NEGRO",
+          "talla": "L [M]",
+          "color": "NEGRO"
+        },
+        {
+          "label": "XL [L] / LILA",
+          "talla": "XL [L]",
+          "color": "LILA"
+        },
+        {
+          "label": "XL [L] / NEGRO",
+          "talla": "XL [L]",
+          "color": "NEGRO"
+        },
+        {
+          "label": "2XL [XL] / LILA",
+          "talla": "2XL [XL]",
+          "color": "LILA"
+        },
+        {
+          "label": "2XL [XL] / NEGRO",
+          "talla": "2XL [XL]",
+          "color": "NEGRO"
+        },
+        {
+          "label": "XL [L] / VERDE MENTA",
+          "talla": "XL [L]",
+          "color": "VERDE MENTA"
+        },
+        {
+          "label": "L [M] / VERDE MENTA",
+          "talla": "L [M]",
+          "color": "VERDE MENTA"
+        }
+      ]
+    },
+    {
+      "id": 7738135543902,
+      "title": "RD-037 Short Nike de Dama",
+      "category": "Ropa de Ejercicio",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-037AZUL.png?v=1787674531",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-037LILA.png?v=1787674530",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-037NEGRO.png?v=1787674530",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-037VERDE.png?v=1796234144"
+      ],
+      "variants": [
+        {
+          "label": "M [S] / LILA",
+          "talla": "M [S]",
+          "color": "LILA"
+        },
+        {
+          "label": "M [S] / NEGRO",
+          "talla": "M [S]",
+          "color": "NEGRO"
+        },
+        {
+          "label": "L [M] / LILA",
+          "talla": "L [M]",
+          "color": "LILA"
+        },
+        {
+          "label": "L [M] / NEGRO",
+          "talla": "L [M]",
+          "color": "NEGRO"
+        },
+        {
+          "label": "XL [L] / LILA",
+          "talla": "XL [L]",
+          "color": "LILA"
+        },
+        {
+          "label": "XL [L] / NEGRO",
+          "talla": "XL [L]",
+          "color": "NEGRO"
+        },
+        {
+          "label": "2XL [XL] / LILA",
+          "talla": "2XL [XL]",
+          "color": "LILA"
+        },
+        {
+          "label": "2XL [XL] / NEGRO",
+          "talla": "2XL [XL]",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 7738135609438,
+      "title": "RD-039 Sudadera Nike",
+      "category": "Ropa de Ejercicio",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-039NEGRO.png?v=1787775825",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-039GRISOSCURO.png?v=1787775825",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-039BEIGE.png?v=1787775825"
+      ],
+      "variants": [
+        {
+          "label": "L [M] / NEGRO",
+          "talla": "L [M]",
+          "color": "NEGRO"
+        },
+        {
+          "label": "M [S] / GRIS OSCURO",
+          "talla": "M [S]",
+          "color": "GRIS OSCURO"
+        },
+        {
+          "label": "L [M] / GRIS OSCURO",
+          "talla": "L [M]",
+          "color": "GRIS OSCURO"
+        },
+        {
+          "label": "XL [L] / GRIS OSCURO",
+          "talla": "XL [L]",
+          "color": "GRIS OSCURO"
+        },
+        {
+          "label": "2XL [XL] / GRIS OSCURO",
+          "talla": "2XL [XL]",
+          "color": "GRIS OSCURO"
+        }
+      ]
+    },
+    {
+      "id": 7738135642206,
+      "title": "RD-040 Sudadera Nike",
+      "category": "Ropa de Ejercicio",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-040BEIGE_18fbf9ae-d12d-4788-b4d9-96be0fbe1d5b.png?v=1787869418",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-040NEGRO_d846f7cb-7062-40cd-983f-e9fbbaa37049.png?v=1787869418",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-040GRISOSCURO_49606c83-3055-44d1-9ff4-16c0d256b7a5.png?v=1787869418",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-040GRISCLARO_09286938-fa21-458e-bf6f-831b6050c7c7.png?v=1787869418"
+      ],
+      "variants": [
+        {
+          "label": "M [S] / NEGRO",
+          "talla": "M [S]",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 7738135674974,
+      "title": "RD-041 Sudadera Adidas",
+      "category": "Ropa de Ejercicio",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-041NEGRO.png?v=1787775187",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-041GRISOSCURO.png?v=1787775187",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-041GRISCLARO.png?v=1787775187"
+      ],
+      "variants": [
+        {
+          "label": "L [M] / NEGRO",
+          "talla": "L [M]",
+          "color": "NEGRO"
+        },
+        {
+          "label": "XL [L] / NEGRO",
+          "talla": "XL [L]",
+          "color": "NEGRO"
+        },
+        {
+          "label": "L [M] / GRIS OSCURO",
+          "talla": "L [M]",
+          "color": "GRIS OSCURO"
+        },
+        {
+          "label": "XL [L] / GRIS CLARO",
+          "talla": "XL [L]",
+          "color": "GRIS CLARO"
+        }
+      ]
+    },
+    {
+      "id": 7738135806046,
+      "title": "RD-045 Camiseta Nike",
+      "category": "Ropa de Ejercicio",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-045VERDEAGUA.png?v=1787673697",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-045NEGRO.png?v=1787673697",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-045GRIS.png?v=1787673699",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-045BLANCO.png?v=1787673697"
+      ],
+      "variants": [
+        {
+          "label": "L [S] / NEGRO",
+          "talla": "L [S]",
+          "color": "NEGRO"
+        },
+        {
+          "label": "L [S] / GRIS OSCURO",
+          "talla": "L [S]",
+          "color": "GRIS OSCURO"
+        },
+        {
+          "label": "L [S] / BLANCO",
+          "talla": "L [S]",
+          "color": "BLANCO"
+        },
+        {
+          "label": "XL [M] / NEGRO",
+          "talla": "XL [M]",
+          "color": "NEGRO"
+        },
+        {
+          "label": "XL [M] / GRIS OSCURO",
+          "talla": "XL [M]",
+          "color": "GRIS OSCURO"
+        },
+        {
+          "label": "XL [M] / BLANCO",
+          "talla": "XL [M]",
+          "color": "BLANCO"
+        },
+        {
+          "label": "2XL [L] / NEGRO",
+          "talla": "2XL [L]",
+          "color": "NEGRO"
+        },
+        {
+          "label": "2XL [L] / GRIS OSCURO",
+          "talla": "2XL [L]",
+          "color": "GRIS OSCURO"
+        },
+        {
+          "label": "3XL [XL] / NEGRO",
+          "talla": "3XL [XL]",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 7738135937118,
+      "title": "RD-049 Camiseta Nike",
+      "category": "Ropa de Ejercicio",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-049BLANCO.png?v=1787673243",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-049NEGRO.png?v=1787673243",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-049VERDE.png?v=1796234325",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-049BEIGE.png?v=1796234325"
+      ],
+      "variants": [
+        {
+          "label": "2XL [L] / BLANCO",
+          "talla": "2XL [L]",
+          "color": "BLANCO"
+        },
+        {
+          "label": "XL [M] / NEGRO",
+          "talla": "XL [M]",
+          "color": "NEGRO"
+        },
+        {
+          "label": "2XL [L] / NEGRO",
+          "talla": "2XL [L]",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 7738136002654,
+      "title": "RD-051 Esqueleto Nike",
+      "category": "Ropa de Ejercicio",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-051AZUL.png?v=1787673061",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-051BLANCO.png?v=1787673061",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-051NEGRO.png?v=1787673061"
+      ],
+      "variants": [
+        {
+          "label": "M [S] / BLANCO",
+          "talla": "M [S]",
+          "color": "BLANCO"
+        },
+        {
+          "label": "L [M] / BLANCO",
+          "talla": "L [M]",
+          "color": "BLANCO"
+        },
+        {
+          "label": "XL [L] / BLANCO",
+          "talla": "XL [L]",
+          "color": "BLANCO"
+        },
+        {
+          "label": "XL [L] / NEGRO",
+          "talla": "XL [L]",
+          "color": "NEGRO"
+        },
+        {
+          "label": "2XL [XL] / BLANCO",
+          "talla": "2XL [XL]",
+          "color": "BLANCO"
+        },
+        {
+          "label": "2XL [XL] / NEGRO",
+          "talla": "2XL [XL]",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 7738137083998,
+      "title": "RD-053 Pantaloneta con Licra Nike",
+      "category": "Ropa de Ejercicio",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-053BEIGE.png?v=1787672838",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-053NEGRO.png?v=1787672838"
+      ],
+      "variants": [
+        {
+          "label": "L [M] / BEIGE",
+          "talla": "L [M]",
+          "color": "BEIGE"
+        },
+        {
+          "label": "L [M] / NEGRO",
+          "talla": "L [M]",
+          "color": "NEGRO"
+        },
+        {
+          "label": "XL [L] / BEIGE",
+          "talla": "XL [L]",
+          "color": "BEIGE"
+        },
+        {
+          "label": "XL [L] / NEGRO",
+          "talla": "XL [L]",
+          "color": "NEGRO"
+        },
+        {
+          "label": "2XL [XL] / BEIGE",
+          "talla": "2XL [XL]",
+          "color": "BEIGE"
+        },
+        {
+          "label": "2XL [XL] / NEGRO",
+          "talla": "2XL [XL]",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 7738137149534,
+      "title": "RD-055 Camiseta Nike",
+      "category": "Ropa de Ejercicio",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-055AZUL.png?v=1787672719",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-055NEGRO.png?v=1787672719",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-055GRIS.png?v=1796234244",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-055BLANCO.png?v=1796234244"
+      ],
+      "variants": [
+        {
+          "label": "XL [M] / NEGRO",
+          "talla": "XL [M]",
+          "color": "NEGRO"
+        },
+        {
+          "label": "2XL [L] / AZUL",
+          "talla": "2XL [L]",
+          "color": "AZUL"
+        },
+        {
+          "label": "2XL [L] / NEGRO",
+          "talla": "2XL [L]",
+          "color": "NEGRO"
+        },
+        {
+          "label": "3XL [XL] / NEGRO",
+          "talla": "3XL [XL]",
+          "color": "NEGRO"
+        },
+        {
+          "label": "3XL [XL] / BLANCO",
+          "talla": "3XL [XL]",
+          "color": "BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 7738137935966,
+      "title": "RD-060 Camiseta Nike de Dama",
+      "category": "Ropa de Ejercicio",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-060ROSADO.png?v=1787672539",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-060NEGRO.png?v=1787672539",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-060LILA.png?v=1796235110",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-060AZULCELESTE.png?v=1796235335"
+      ],
+      "variants": [
+        {
+          "label": "L [M] / ROSADO",
+          "talla": "L [M]",
+          "color": "ROSADO"
+        },
+        {
+          "label": "L [M] / NEGRO",
+          "talla": "L [M]",
+          "color": "NEGRO"
+        },
+        {
+          "label": "XL [L] / ROSADO",
+          "talla": "XL [L]",
+          "color": "ROSADO"
+        },
+        {
+          "label": "XL [L] / NEGRO",
+          "talla": "XL [L]",
+          "color": "NEGRO"
+        },
+        {
+          "label": "2XL [XL] / NEGRO",
+          "talla": "2XL [XL]",
+          "color": "NEGRO"
+        },
+        {
+          "label": "XL [L] / AZUL CELESTE",
+          "talla": "XL [L]",
+          "color": "AZUL CELESTE"
+        },
+        {
+          "label": "2XL [XL] / AZUL CELESTE",
+          "talla": "2XL [XL]",
+          "color": "AZUL CELESTE"
+        },
+        {
+          "label": "XL [L] / LILA",
+          "talla": "XL [L]",
+          "color": "LILA"
+        }
+      ]
+    },
+    {
+      "id": 7738137968734,
+      "title": "RD-061 Licra Larga de Compresion Nike",
+      "category": "Ropa de Ejercicio",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-061.png?v=1787672468"
+      ],
+      "variants": [
+        {
+          "label": "XL [L] / NEGRO",
+          "talla": "XL [L]",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 7738138001502,
+      "title": "RD-062 Pantaloneta con Licra Larga Nike",
+      "category": "Ropa de Ejercicio",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CR-062VERDE.png?v=1787849342",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-062GRISOSCURO.png?v=1787851260",
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CR-062NEGRO.png?v=1787849342"
+      ],
+      "variants": [
+        {
+          "label": "M [S] / GRIS OSCURO",
+          "talla": "M [S]",
+          "color": "GRIS OSCURO"
+        },
+        {
+          "label": "M [S] / NEGRO",
+          "talla": "M [S]",
+          "color": "NEGRO"
+        },
+        {
+          "label": "L [M] / VERDE OSCURO",
+          "talla": "L [M]",
+          "color": "VERDE OSCURO"
+        },
+        {
+          "label": "L [M] / GRIS OSCURO",
+          "talla": "L [M]",
+          "color": "GRIS OSCURO"
+        },
+        {
+          "label": "L [M] / NEGRO",
+          "talla": "L [M]",
+          "color": "NEGRO"
+        },
+        {
+          "label": "XL [L] / GRIS OSCURO",
+          "talla": "XL [L]",
+          "color": "GRIS OSCURO"
+        },
+        {
+          "label": "XL [L] / NEGRO",
+          "talla": "XL [L]",
+          "color": "NEGRO"
+        },
+        {
+          "label": "2XL [XL] / GRIS OSCURO",
+          "talla": "2XL [XL]",
+          "color": "GRIS OSCURO"
+        },
+        {
+          "label": "2XL [XL] / NEGRO",
+          "talla": "2XL [XL]",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 7629466402910,
+      "title": "UD-007 TGB Juventus Concepto 2026",
+      "category": "Uniforme Dama Tela Galleta Bordado",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/JUVENTUSCONCEPTO2025.png?v=1788972718"
+      ],
+      "variants": [
+        {
+          "label": "XL / NEGRO",
+          "talla": "XL",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 7629483966558,
+      "title": "UD-224 TLB Corinthians 2008 RETRO",
+      "category": "Uniforme Tela Lisa Bordado",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-_224_CORINTHIANS_2012.png?v=1777569927"
+      ],
+      "variants": [
+        {
+          "label": "S / NEGRO",
+          "talla": "S",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 7629485441118,
+      "title": "UD-231 TLB Celtic 1994 RETRO",
+      "category": "Uniforme Tela Lisa Bordado",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-231_CELTIC_FC_1996.png?v=1777567300"
+      ],
+      "variants": [
+        {
+          "label": "S / NEGRO",
+          "talla": "S",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 7629485768798,
+      "title": "UD-232 TLB Celtic 1996 RETRO",
+      "category": "Uniforme Tela Lisa Bordado",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-232_CELTIC_FC_1997.png?v=1777567294"
+      ],
+      "variants": [
+        {
+          "label": "S / VERDE NEON",
+          "talla": "S",
+          "color": "VERDE NEON"
+        }
+      ]
+    },
+    {
+      "id": 7629502480478,
+      "title": "UD-317 TGB Arsenal Local 2026",
+      "category": "Uniforme Tela Galleta Bordado TG",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-317_ARSENAL_2026.png?v=1777567300"
+      ],
+      "variants": [
+        {
+          "label": "S / ROJO",
+          "talla": "S",
+          "color": "ROJO"
+        }
+      ]
+    },
+    {
+      "id": 7631134916702,
+      "title": "UD-355 TRB Inter de Milán Local 2026 Niño",
+      "category": "Uniforme Duke",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-355INTERDEMILAN2026.png?v=1776953731"
+      ],
+      "variants": [
+        {
+          "label": "18 / AZUL",
+          "talla": "18",
+          "color": "AZUL"
+        },
+        {
+          "label": "20 / AZUL",
+          "talla": "20",
+          "color": "AZUL"
+        },
+        {
+          "label": "26 / AZUL",
+          "talla": "26",
+          "color": "AZUL"
+        },
+        {
+          "label": "28 / AZUL",
+          "talla": "28",
+          "color": "AZUL"
+        }
+      ]
+    },
+    {
+      "id": 7629507330142,
+      "title": "UD-365 TRB Racing Local 2026",
+      "category": "Uniforme Tela Rombo Bordado",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-365_RACING_2026.png?v=1777567301"
+      ],
+      "variants": [
+        {
+          "label": "S / BLANCO",
+          "talla": "S",
+          "color": "BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 7629507493982,
+      "title": "UD-370 TRB Gremio 2000 RETRO",
+      "category": "Uniforme Tela Rombo Bordado",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-370_GREMIO_2000.png?v=1777567298"
+      ],
+      "variants": [
+        {
+          "label": "S / AZUL CELESTE",
+          "talla": "S",
+          "color": "AZUL CELESTE"
+        }
+      ]
+    },
+    {
+      "id": 7629507657822,
+      "title": "UD-375 TRB Inter de Miami III 2026",
+      "category": "Uniforme Tela Rombo Bordado",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-375_INTER_DE_MIAMI_III_2026.png?v=1777567297"
+      ],
+      "variants": [
+        {
+          "label": "M / AZUL CELESTE",
+          "talla": "M",
+          "color": "AZUL CELESTE"
+        }
+      ]
+    },
+    {
+      "id": 7629507952734,
+      "title": "UD-384 TRB Racing Local 2026",
+      "category": "Uniforme Tela Rombo Bordado",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-410_RACING_2026.png?v=1777567302"
+      ],
+      "variants": [
+        {
+          "label": "S / BLANCO",
+          "talla": "S",
+          "color": "BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 7629508542558,
+      "title": "UD-400 TRB Manchester City III 2026",
+      "category": "Uniforme Tela Rombo Bordado",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-400_MANCHESTER_CITY_III_2_2026.png?v=1777567304"
+      ],
+      "variants": [
+        {
+          "label": "S / GRIS",
+          "talla": "S",
+          "color": "GRIS"
+        }
+      ]
+    },
+    {
+      "id": 7629508706398,
+      "title": "UD-405 TRB Benfica Local 2026",
+      "category": "Uniforme Tela Rombo Bordado",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-405_BENFICA_2026.png?v=1777567300"
+      ],
+      "variants": [
+        {
+          "label": "L / ROJO",
+          "talla": "L",
+          "color": "ROJO"
+        }
+      ]
+    },
+    {
+      "id": 7629508870238,
+      "title": "UD-410 TRB Racing Local 2026",
+      "category": "Uniforme Tela Rombo Bordado",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-410_RACING_2026.png?v=1777567302"
+      ],
+      "variants": [
+        {
+          "label": "S / BLANCO",
+          "talla": "S",
+          "color": "BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 7630712733790,
+      "title": "UD-444 TRB Chapecoense Local 2026",
+      "category": "UNIFORME TELA ROMBO BORDADO",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-444CHAPECOENSE2026.png?v=1776873465"
+      ],
+      "variants": [
+        {
+          "label": "S",
+          "talla": "S",
+          "color": null
+        }
+      ]
+    },
+    {
+      "id": 7631502639198,
+      "title": "UD-456 TRB Pantaloneta Chapecoense",
+      "category": "PANTALONETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-456CHAPECOENSE2026PANTALONETAVERDE.png?v=1778014201"
+      ],
+      "variants": [
+        {
+          "label": "S",
+          "talla": "S",
+          "color": null
+        },
+        {
+          "label": "M",
+          "talla": "M",
+          "color": null
+        },
+        {
+          "label": "L",
+          "talla": "L",
+          "color": null
+        },
+        {
+          "label": "XL",
+          "talla": "XL",
+          "color": null
+        }
+      ]
+    },
+    {
+      "id": 7660117393502,
+      "title": "UD-467 TLB Uruguay Visitante 2026",
+      "category": "UNIFORME TELA LISA BORDADO",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-467URUGUAYII2026.png?v=1780155719"
+      ],
+      "variants": [
+        {
+          "label": "L / NEGRO",
+          "talla": "L",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 7721897033822,
+      "title": "UD-493 TRB Palmeiras Local 2027",
+      "category": "UNIFORME TELA ROMBO BORDADO",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/PALMEIRAS2027.png?v=1785794884"
+      ],
+      "variants": [
+        {
+          "label": "L / VERDE",
+          "talla": "L",
+          "color": "VERDE"
+        }
+      ]
+    },
+    {
+      "id": 7721897295966,
+      "title": "UD-500 Bayern Múnich Local 2027",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/BAYERNMUNICH2027CAMISA1.1.png?v=1785782852"
+      ],
+      "variants": [
+        {
+          "label": "S / ROJO",
+          "talla": "S",
+          "color": "ROJO"
+        },
+        {
+          "label": "M / ROJO",
+          "talla": "M",
+          "color": "ROJO"
+        },
+        {
+          "label": "L / ROJO",
+          "talla": "L",
+          "color": "ROJO"
+        },
+        {
+          "label": "XL / ROJO",
+          "talla": "XL",
+          "color": "ROJO"
+        }
+      ]
+    },
+    {
+      "id": 7723788533854,
+      "title": "UD-503 TOT Millonarios Local 2027",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-503CAMISAMILLONARIOS2027CAMISA1.1_d1082516-aa57-4a19-973c-6b03f7b8250e.png?v=1785963560"
+      ],
+      "variants": [
+        {
+          "label": "S / AZUL",
+          "talla": "S",
+          "color": "AZUL"
+        },
+        {
+          "label": "M / AZUL",
+          "talla": "M",
+          "color": "AZUL"
+        },
+        {
+          "label": "L / AZUL",
+          "talla": "L",
+          "color": "AZUL"
+        },
+        {
+          "label": "XL / AZUL",
+          "talla": "XL",
+          "color": "AZUL"
+        },
+        {
+          "label": "2XL / AZUL",
+          "talla": "2XL",
+          "color": "AZUL"
+        }
+      ]
+    },
+    {
+      "id": 7732812087390,
+      "title": "UD-509 TGB Inter de Milán Total 90",
+      "category": "UNIFORME TELA ROMBO BORDADO",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-509INTERDEMILANTOTAL90.png?v=1786543034"
+      ],
+      "variants": [
+        {
+          "label": "L / AZUL OSCURO",
+          "talla": "L",
+          "color": "AZUL OSCURO"
+        }
+      ]
+    },
+    {
+      "id": 7732812447838,
+      "title": "UD-513 TGB Palmeiras Local 2027",
+      "category": "UNIFORME TELA ROMBO BORDADO",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-513PALMEIRAS2027.png?v=1786542948"
+      ],
+      "variants": [
+        {
+          "label": "L / VERDE",
+          "talla": "L",
+          "color": "VERDE"
+        }
+      ]
+    },
+    {
+      "id": 7732812513374,
+      "title": "UD-514 TRB Fluminense Local 2027",
+      "category": "UNIFORME TELA ROMBO BORDADO",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-514FLUMINENSE2027.png?v=1786542932"
+      ],
+      "variants": [
+        {
+          "label": "S / VERDE",
+          "talla": "S",
+          "color": "VERDE"
+        },
+        {
+          "label": "M / VERDE",
+          "talla": "M",
+          "color": "VERDE"
+        }
+      ]
+    },
+    {
+      "id": 7731896778846,
+      "title": "UD-516 TLB Arsenal Local 2027",
+      "category": "UNIFORME TELA LISA BORDADO",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-516ARSENAL2027.png?v=1786459935"
+      ],
+      "variants": [
+        {
+          "label": "L / ROJO",
+          "talla": "L",
+          "color": "ROJO"
+        },
+        {
+          "label": "XL / ROJO",
+          "talla": "XL",
+          "color": "ROJO"
+        }
+      ]
+    },
+    {
+      "id": 7731896811614,
+      "title": "UD-517 TLB Arsenal Visitante 2027",
+      "category": "UNIFORME TELA LISA BORDADO",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-517ARSENALII2027.png?v=1786459920"
+      ],
+      "variants": [
+        {
+          "label": "XL / AZUL OSCURO",
+          "talla": "XL",
+          "color": "AZUL OSCURO"
+        }
+      ]
+    },
+    {
+      "id": 7731896942686,
+      "title": "UD-521 TLB Barcelona Concepto II 2027",
+      "category": "UNIFORME TELA LISA BORDADO",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-521BARCELONACONCEPTO2027_30eae7fd-e76e-4b10-8b55-f7008b03d546.png?v=1794260692"
+      ],
+      "variants": [
+        {
+          "label": "M / ROJO",
+          "talla": "M",
+          "color": "ROJO"
+        },
+        {
+          "label": "L / ROJO",
+          "talla": "L",
+          "color": "ROJO"
+        },
+        {
+          "label": "XL / ROJO",
+          "talla": "XL",
+          "color": "ROJO"
+        }
+      ]
+    },
+    {
+      "id": 7731896975454,
+      "title": "UD-522 TLB Barcelona III 2027",
+      "category": "UNIFORME TELA LISA BORDADO",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-522BARCELONACONCEPTO2027.png?v=1786459831"
+      ],
+      "variants": [
+        {
+          "label": "L / VERDE",
+          "talla": "L",
+          "color": "VERDE"
+        }
+      ]
+    },
+    {
+      "id": 7731897008222,
+      "title": "UD-523 TLB Manchester City Visitante 2027",
+      "category": "UNIFORME TELA LISA BORDADO",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-523MANCHESTERCITYII2027.png?v=1786459802"
+      ],
+      "variants": [
+        {
+          "label": "XL / NEGRO",
+          "talla": "XL",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 7731897204830,
+      "title": "UD-528 TLB Ajax Visitante 2027",
+      "category": "UNIFORME TELA LISA BORDADO",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-528AJAXII2027.png?v=1786459730"
+      ],
+      "variants": [
+        {
+          "label": "XL / NEGRO",
+          "talla": "XL",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 7756047286366,
+      "title": "UD-532 TOT Barcelona Visitante 2027",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-532BARCELONA2027IICAMISA1.1.png?v=1788557812"
+      ],
+      "variants": [
+        {
+          "label": "L / NEGRO",
+          "talla": "L",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 7759419244638,
+      "title": "UD-535 TGB Flamengo Local 2027",
+      "category": "UNIFORME TELA GALLETA BORDADO",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-535FLAMENGO2027.png?v=1788563334"
+      ],
+      "variants": [
+        {
+          "label": "S / ROJO",
+          "talla": "S",
+          "color": "ROJO"
+        }
+      ]
+    },
+    {
+      "id": 7758793146462,
+      "title": "UD-541 TGB Al Nassr Local 2026",
+      "category": "UNIFORME TELA GALLETA BORDADO",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-541ALNASSR2026.png?v=1788563429"
+      ],
+      "variants": [
+        {
+          "label": "S / AMARILLO",
+          "talla": "S",
+          "color": "AMARILLO"
+        }
+      ]
+    },
+    {
+      "id": 7758793211998,
+      "title": "UD-542 TGB Atletico Independiente Local 2026",
+      "category": "UNIFORME TELA GALLETA BORDADO",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-542INDEPENDIENTE2026.png?v=1788563414"
+      ],
+      "variants": [
+        {
+          "label": "S / ROJO",
+          "talla": "S",
+          "color": "ROJO"
+        },
+        {
+          "label": "M / ROJO",
+          "talla": "M",
+          "color": "ROJO"
+        },
+        {
+          "label": "L / ROJO",
+          "talla": "L",
+          "color": "ROJO"
+        }
+      ]
+    },
+    {
+      "id": 7758793375838,
+      "title": "UD-544 TGB Racing Concepto 2027",
+      "category": "UNIFORME TELA GALLETA BORDADO",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-544RACINGCONCEPTO2027.png?v=1788563376"
+      ],
+      "variants": [
+        {
+          "label": "S / AZUL CELESTE",
+          "talla": "S",
+          "color": "AZUL CELESTE"
+        },
+        {
+          "label": "M / AZUL CELESTE",
+          "talla": "M",
+          "color": "AZUL CELESTE"
+        }
+      ]
+    },
+    {
+      "id": 7761075699806,
+      "title": "UD-545 TOT Inter de Miami III 2027",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/INTERDEMIAMIIII2027TIPOPLAYER.png?v=1788899411"
+      ],
+      "variants": [
+        {
+          "label": "S / BLANCO",
+          "talla": "S",
+          "color": "BLANCO"
+        },
+        {
+          "label": "M / BLANCO",
+          "talla": "M",
+          "color": "BLANCO"
+        },
+        {
+          "label": "L / BLANCO",
+          "talla": "L",
+          "color": "BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 7761075798110,
+      "title": "UD-547 TOT Real Madrid Entrenamiento 2027",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/REALMADRIDENTRENAMIENTO2027TIPOPLAYER.png?v=1788899441"
+      ],
+      "variants": [
+        {
+          "label": "S / VERDE MILITAR",
+          "talla": "S",
+          "color": "VERDE MILITAR"
+        },
+        {
+          "label": "M / VERDE MILITAR",
+          "talla": "M",
+          "color": "VERDE MILITAR"
+        },
+        {
+          "label": "L / VERDE MILITAR",
+          "talla": "L",
+          "color": "VERDE MILITAR"
+        },
+        {
+          "label": "XL / VERDE MILITAR",
+          "talla": "XL",
+          "color": "VERDE MILITAR"
+        }
+      ]
+    },
+    {
+      "id": 7774967595102,
+      "title": "UD-551 TOT Noruega Visitante 2026",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-551NORUEGA2026VISITANTETIPOPLAYER.png?v=1796933050"
+      ],
+      "variants": [
+        {
+          "label": "S / NEGRO",
+          "talla": "S",
+          "color": "NEGRO"
+        },
+        {
+          "label": "M / NEGRO",
+          "talla": "M",
+          "color": "NEGRO"
+        },
+        {
+          "label": "L / NEGRO",
+          "talla": "L",
+          "color": "NEGRO"
+        },
+        {
+          "label": "XL / NEGRO",
+          "talla": "XL",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 9056809680990,
+      "title": "UD-553 TOT Barcelona Local 2027 Buzo",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-553BARCELONA2027BUZOTIPOPLAYER.png?v=1790348521"
+      ],
+      "variants": [
+        {
+          "label": "S / ROJO",
+          "talla": "S",
+          "color": "ROJO"
+        },
+        {
+          "label": "2XL / ROJO",
+          "talla": "2XL",
+          "color": "ROJO"
+        }
+      ]
+    },
+    {
+      "id": 9056809779294,
+      "title": "UD-554 TOT Bayern Munchen Local 2027 Buzo",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-554BAYERNMUNICH2027BUZOTIPOPLAYER.png?v=1790348486"
+      ],
+      "variants": [
+        {
+          "label": "S / ROJO",
+          "talla": "S",
+          "color": "ROJO"
+        },
+        {
+          "label": "M / ROJO",
+          "talla": "M",
+          "color": "ROJO"
+        },
+        {
+          "label": "L / ROJO",
+          "talla": "L",
+          "color": "ROJO"
+        },
+        {
+          "label": "XL / ROJO",
+          "talla": "XL",
+          "color": "ROJO"
+        },
+        {
+          "label": "2XL / ROJO",
+          "talla": "2XL",
+          "color": "ROJO"
+        }
+      ]
+    },
+    {
+      "id": 9056809877598,
+      "title": "UD-555 TOT Santos 2012 Buzo RETRO",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-555SANTOS2012BUZOTIPOPLAYER.png?v=1790348469"
+      ],
+      "variants": [
+        {
+          "label": "S / BLANCO",
+          "talla": "S",
+          "color": "BLANCO"
+        },
+        {
+          "label": "M / BLANCO",
+          "talla": "M",
+          "color": "BLANCO"
+        },
+        {
+          "label": "L / BLANCO",
+          "talla": "L",
+          "color": "BLANCO"
+        },
+        {
+          "label": "XL / BLANCO",
+          "talla": "XL",
+          "color": "BLANCO"
+        },
+        {
+          "label": "2XL / BLANCO",
+          "talla": "2XL",
+          "color": "BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 9056810172510,
+      "title": "UD-558 TOT Francia Local 2026 Buzo",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-558FRANCIA2026BUZOTIPOPLAYER.png?v=1790348383"
+      ],
+      "variants": [
+        {
+          "label": "2XL / AZUL OSCURO",
+          "talla": "2XL",
+          "color": "AZUL OSCURO"
+        }
+      ]
+    },
+    {
+      "id": 9056810696798,
+      "title": "UD-563 TOT Real Madrid Louis Vuitton Negro",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-563REALMADRIDLOUISVUITTONNEGROTIPOPLAYER.png?v=1790348239"
+      ],
+      "variants": [
+        {
+          "label": "S / NEGRO",
+          "talla": "S",
+          "color": "NEGRO"
+        },
+        {
+          "label": "M / NEGRO",
+          "talla": "M",
+          "color": "NEGRO"
+        },
+        {
+          "label": "L / NEGRO",
+          "talla": "L",
+          "color": "NEGRO"
+        },
+        {
+          "label": "XL / NEGRO",
+          "talla": "XL",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 9056810729566,
+      "title": "UD-564 TOT Real Madrid Louis Vuitton Verde",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-564REALMADRIDLOUISVUITTONVERDETIPOPLAYER.png?v=1790348217"
+      ],
+      "variants": [
+        {
+          "label": "L / VERDE OSCURO",
+          "talla": "L",
+          "color": "VERDE OSCURO"
+        }
+      ]
+    },
+    {
+      "id": 9056810893406,
+      "title": "UD-566 TOT Real Madrid Pre-partido 2027",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-566REALMADRIDPREPARTIDO2027TIPOPLAYER.png?v=1790348153"
+      ],
+      "variants": [
+        {
+          "label": "S / VERDE",
+          "talla": "S",
+          "color": "VERDE"
+        },
+        {
+          "label": "M / VERDE",
+          "talla": "M",
+          "color": "VERDE"
+        },
+        {
+          "label": "L / VERDE",
+          "talla": "L",
+          "color": "VERDE"
+        },
+        {
+          "label": "XL / VERDE",
+          "talla": "XL",
+          "color": "VERDE"
+        }
+      ]
+    },
+    {
+      "id": 9056810958942,
+      "title": "UD-567 TOT Barcelona IV 2027",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-567BARCELONAIV2027TIPOPLAYER_9eb014b0-0c99-4447-ba91-c68c99ad4d9f.png?v=1790348592"
+      ],
+      "variants": [
+        {
+          "label": "S / VINO TINTO",
+          "talla": "S",
+          "color": "VINO TINTO"
+        }
+      ]
+    },
+    {
+      "id": 9056811057246,
+      "title": "UD-568 TOT PSG Visitante 2027",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-568PSGII2027TIPOPLAYER.png?v=1790348106"
+      ],
+      "variants": [
+        {
+          "label": "M / BLANCO",
+          "talla": "M",
+          "color": "BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 9060431659102,
+      "title": "UD-569 TOT Inter de Miami Local 2027",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/INTERDEMIAMI2027TIPOPLAYER.png?v=1790635786"
+      ],
+      "variants": [
+        {
+          "label": "S / ROSADO",
+          "talla": "S",
+          "color": "ROSADO"
+        },
+        {
+          "label": "M / ROSADO",
+          "talla": "M",
+          "color": "ROSADO"
+        },
+        {
+          "label": "L / ROSADO",
+          "talla": "L",
+          "color": "ROSADO"
+        },
+        {
+          "label": "XL / ROSADO",
+          "talla": "XL",
+          "color": "ROSADO"
+        }
+      ]
+    },
+    {
+      "id": 9060431888478,
+      "title": "UD-570 TOT Boca Juniors III 2027",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/BOCAJUNIORSIII2027TIPOPLAYER.png?v=1790635726"
+      ],
+      "variants": [
+        {
+          "label": "S / BLANCO",
+          "talla": "S",
+          "color": "BLANCO"
+        },
+        {
+          "label": "M / BLANCO",
+          "talla": "M",
+          "color": "BLANCO"
+        },
+        {
+          "label": "L / BLANCO",
+          "talla": "L",
+          "color": "BLANCO"
+        },
+        {
+          "label": "XL / BLANCO",
+          "talla": "XL",
+          "color": "BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 9060432019550,
+      "title": "UD-571 TOT Manchester United Dior",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/MANCHESTERUNITED2026EDICIONDIORTIPOPLAYER.png?v=1790635648"
+      ],
+      "variants": [
+        {
+          "label": "S / ROJO",
+          "talla": "S",
+          "color": "ROJO"
+        },
+        {
+          "label": "M / ROJO",
+          "talla": "M",
+          "color": "ROJO"
+        },
+        {
+          "label": "L / ROJO",
+          "talla": "L",
+          "color": "ROJO"
+        },
+        {
+          "label": "XL / ROJO",
+          "talla": "XL",
+          "color": "ROJO"
+        }
+      ]
+    },
+    {
+      "id": 9060432183390,
+      "title": "UD-572 TOT Barcelona Dior",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/BARCELONA2026EDICIONDIORTIPOPLAYER.png?v=1790635543"
+      ],
+      "variants": [
+        {
+          "label": "S / AZUL OSCURO",
+          "talla": "S",
+          "color": "AZUL OSCURO"
+        },
+        {
+          "label": "M / AZUL OSCURO",
+          "talla": "M",
+          "color": "AZUL OSCURO"
+        },
+        {
+          "label": "L / AZUL OSCURO",
+          "talla": "L",
+          "color": "AZUL OSCURO"
+        },
+        {
+          "label": "XL / AZUL OSCURO",
+          "talla": "XL",
+          "color": "AZUL OSCURO"
+        }
+      ]
+    },
+    {
+      "id": 15397444812894,
+      "title": "UD-573 TOT Alemania Visitante 2026",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-573ALEMANIAII2026TIPOPLAYER.png?v=1790779164"
+      ],
+      "variants": [
+        {
+          "label": "S / AZUL OSCURO",
+          "talla": "S",
+          "color": "AZUL OSCURO"
+        },
+        {
+          "label": "M / AZUL OSCURO",
+          "talla": "M",
+          "color": "AZUL OSCURO"
+        },
+        {
+          "label": "L / AZUL OSCURO",
+          "talla": "L",
+          "color": "AZUL OSCURO"
+        },
+        {
+          "label": "XL / AZUL OSCURO",
+          "talla": "XL",
+          "color": "AZUL OSCURO"
+        }
+      ]
+    },
+    {
+      "id": 15397444878430,
+      "title": "UD-574 TOT Alemania Entrenamiento 2027",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-574ALEMANIAENTRENAMIENTO2027TIPOPLAYER.png?v=1790779142"
+      ],
+      "variants": [
+        {
+          "label": "S / BLANCO",
+          "talla": "S",
+          "color": "BLANCO"
+        },
+        {
+          "label": "M / BLANCO",
+          "talla": "M",
+          "color": "BLANCO"
+        },
+        {
+          "label": "L / BLANCO",
+          "talla": "L",
+          "color": "BLANCO"
+        },
+        {
+          "label": "XL / BLANCO",
+          "talla": "XL",
+          "color": "BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 15397444943966,
+      "title": "UD-575 TOT Holanda Local 2026",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/HOLANDA2026TIPOPLAYER.png?v=1790779016"
+      ],
+      "variants": [
+        {
+          "label": "S / NARANJA",
+          "talla": "S",
+          "color": "NARANJA"
+        },
+        {
+          "label": "M / NARANJA",
+          "talla": "M",
+          "color": "NARANJA"
+        },
+        {
+          "label": "L / NARANJA",
+          "talla": "L",
+          "color": "NARANJA"
+        },
+        {
+          "label": "XL / NARANJA",
+          "talla": "XL",
+          "color": "NARANJA"
+        }
+      ]
+    },
+    {
+      "id": 15397444976734,
+      "title": "UD-576 TOT Manchester United Portero 2027",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-576MANCHESTERUNITEDPORTERO2027TIPOPLAYER.png?v=1790778985"
+      ],
+      "variants": [
+        {
+          "label": "S / NEGRO",
+          "talla": "S",
+          "color": "NEGRO"
+        },
+        {
+          "label": "M / NEGRO",
+          "talla": "M",
+          "color": "NEGRO"
+        },
+        {
+          "label": "L / NEGRO",
+          "talla": "L",
+          "color": "NEGRO"
+        },
+        {
+          "label": "XL / NEGRO",
+          "talla": "XL",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 15397445042270,
+      "title": "UD-577 TOT PSG Dior 2026",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/PSG2026EDICIONDIORTIPOPLAYER.png?v=1790954576"
+      ],
+      "variants": [
+        {
+          "label": "S / AZUL",
+          "talla": "S",
+          "color": "AZUL"
+        },
+        {
+          "label": "M / AZUL",
+          "talla": "M",
+          "color": "AZUL"
+        },
+        {
+          "label": "L / AZUL",
+          "talla": "L",
+          "color": "AZUL"
+        },
+        {
+          "label": "XL / AZUL",
+          "talla": "XL",
+          "color": "AZUL"
+        }
+      ]
+    },
+    {
+      "id": 15397445075038,
+      "title": "UD-578 TOT Arsenal Portero 2027",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/ARSENALPORTERO2027TIPOPLAYER.png?v=1790778784"
+      ],
+      "variants": [
+        {
+          "label": "S / GRIS",
+          "talla": "S",
+          "color": "GRIS"
+        },
+        {
+          "label": "M / GRIS",
+          "talla": "M",
+          "color": "GRIS"
+        },
+        {
+          "label": "L / GRIS",
+          "talla": "L",
+          "color": "GRIS"
+        },
+        {
+          "label": "XL / GRIS",
+          "talla": "XL",
+          "color": "GRIS"
+        }
+      ]
+    },
+    {
+      "id": 15397445107806,
+      "title": "UD-579 TOT Liverpool III 2027",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-579LIVERPOOLIII2027TIPOPLAYER.png?v=1790778750"
+      ],
+      "variants": [
+        {
+          "label": "S / VERDE",
+          "talla": "S",
+          "color": "VERDE"
+        },
+        {
+          "label": "M / VERDE",
+          "talla": "M",
+          "color": "VERDE"
+        },
+        {
+          "label": "L / VERDE",
+          "talla": "L",
+          "color": "VERDE"
+        },
+        {
+          "label": "XL / VERDE",
+          "talla": "XL",
+          "color": "VERDE"
+        }
+      ]
+    },
+    {
+      "id": 15397445140574,
+      "title": "UD-580 TOT Liverpool Visitante 2027",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-580LIVERPOOLII2027TIPOPLAYER.png?v=1790778706"
+      ],
+      "variants": [
+        {
+          "label": "S / BLANCO",
+          "talla": "S",
+          "color": "BLANCO"
+        },
+        {
+          "label": "M / BLANCO",
+          "talla": "M",
+          "color": "BLANCO"
+        },
+        {
+          "label": "L / BLANCO",
+          "talla": "L",
+          "color": "BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 15397445173342,
+      "title": "UD-581 TOT España Visitante 2026",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-581ESPANAII2026TIPOPLAYER.png?v=1790778681"
+      ],
+      "variants": [
+        {
+          "label": "L / BLANCO",
+          "talla": "L",
+          "color": "BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 15397445271646,
+      "title": "UD-583 TOT Portugal III 2026",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-583PORTUGALIII2026TIPOPLAYER.png?v=1790778457"
+      ],
+      "variants": [
+        {
+          "label": "S / BLANCO",
+          "talla": "S",
+          "color": "BLANCO"
+        },
+        {
+          "label": "M / BLANCO",
+          "talla": "M",
+          "color": "BLANCO"
+        },
+        {
+          "label": "L / BLANCO",
+          "talla": "L",
+          "color": "BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 15397445337182,
+      "title": "UD-585 TOT Francia Visitante 2026",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-585FRANCIAII2026TIPOPLAYER.png?v=1790778229"
+      ],
+      "variants": [
+        {
+          "label": "S / VERDE MARINO",
+          "talla": "S",
+          "color": "VERDE MARINO"
+        },
+        {
+          "label": "M / VERDE MARINO",
+          "talla": "M",
+          "color": "VERDE MARINO"
+        },
+        {
+          "label": "L / VERDE MARINO",
+          "talla": "L",
+          "color": "VERDE MARINO"
+        },
+        {
+          "label": "XL / VERDE MARINO",
+          "talla": "XL",
+          "color": "VERDE MARINO"
+        }
+      ]
+    },
+    {
+      "id": 15397445369950,
+      "title": "UD-586 TOT Brasil Visitante 2026",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/BRASILII2026TIPOPLAYER.png?v=1790778115"
+      ],
+      "variants": [
+        {
+          "label": "M / AZUL OSCURO",
+          "talla": "M",
+          "color": "AZUL OSCURO"
+        },
+        {
+          "label": "L / AZUL OSCURO",
+          "talla": "L",
+          "color": "AZUL OSCURO"
+        }
+      ]
+    },
+    {
+      "id": 15397445402718,
+      "title": "UD-587 TOT Brasil Concepto Air Jordan",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-587BRASILCONCEPTOJORDANTIPOPLAYER.png?v=1790778091"
+      ],
+      "variants": [
+        {
+          "label": "S / BLANCO",
+          "talla": "S",
+          "color": "BLANCO"
+        },
+        {
+          "label": "M / BLANCO",
+          "talla": "M",
+          "color": "BLANCO"
+        },
+        {
+          "label": "L / BLANCO",
+          "talla": "L",
+          "color": "BLANCO"
+        },
+        {
+          "label": "XL / BLANCO",
+          "talla": "XL",
+          "color": "BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 15397445435486,
+      "title": "UD-588 TOT Jamaica Local 2026",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-588JAMAICA2026TIPOPLAYER.png?v=1790778007"
+      ],
+      "variants": [
+        {
+          "label": "S / AMARILLO",
+          "talla": "S",
+          "color": "AMARILLO"
+        },
+        {
+          "label": "M / AMARILLO",
+          "talla": "M",
+          "color": "AMARILLO"
+        },
+        {
+          "label": "L / AMARILLO",
+          "talla": "L",
+          "color": "AMARILLO"
+        },
+        {
+          "label": "XL / AMARILLO",
+          "talla": "XL",
+          "color": "AMARILLO"
+        }
+      ]
+    },
+    {
+      "id": 15397445501022,
+      "title": "UD-589 TOT Jamaica Visitante 2026",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-589JAMAICA2026IITIPOPLAYER.png?v=1790777969"
+      ],
+      "variants": [
+        {
+          "label": "S / NEGRO",
+          "talla": "S",
+          "color": "NEGRO"
+        },
+        {
+          "label": "M / NEGRO",
+          "talla": "M",
+          "color": "NEGRO"
+        },
+        {
+          "label": "L / NEGRO",
+          "talla": "L",
+          "color": "NEGRO"
+        },
+        {
+          "label": "XL / NEGRO",
+          "talla": "XL",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 15397445566558,
+      "title": "UD-591 TOT Real Madrid Portero 2027",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-591REALMADRIDPORTERO2027TIPOPLAYER.png?v=1790777537"
+      ],
+      "variants": [
+        {
+          "label": "S / NEGRO",
+          "talla": "S",
+          "color": "NEGRO"
+        },
+        {
+          "label": "M / NEGRO",
+          "talla": "M",
+          "color": "NEGRO"
+        },
+        {
+          "label": "L / NEGRO",
+          "talla": "L",
+          "color": "NEGRO"
+        },
+        {
+          "label": "XL / NEGRO",
+          "talla": "XL",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 15397445599326,
+      "title": "UD-592 TOT PSG Visitante 2027",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/PSGIII2026TIPOPLAYER.png?v=1790777439"
+      ],
+      "variants": [
+        {
+          "label": "S / NEGRO",
+          "talla": "S",
+          "color": "NEGRO"
+        },
+        {
+          "label": "M / NEGRO",
+          "talla": "M",
+          "color": "NEGRO"
+        },
+        {
+          "label": "L / NEGRO",
+          "talla": "L",
+          "color": "NEGRO"
+        },
+        {
+          "label": "XL / NEGRO",
+          "talla": "XL",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 15397445632094,
+      "title": "UD-593 TOT Corinthians Local 2027",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-593CORINTHIANS2027TIPOPLAYER.png?v=1790777372"
+      ],
+      "variants": [
+        {
+          "label": "S / NEGRO",
+          "talla": "S",
+          "color": "NEGRO"
+        },
+        {
+          "label": "M / NEGRO",
+          "talla": "M",
+          "color": "NEGRO"
+        },
+        {
+          "label": "L / NEGRO",
+          "talla": "L",
+          "color": "NEGRO"
+        },
+        {
+          "label": "XL / NEGRO",
+          "talla": "XL",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 15397445664862,
+      "title": "UD-594 TOT Juventus Local 2027",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-594JUVENTUS2027TIPOPLAYER.png?v=1790777389"
+      ],
+      "variants": [
+        {
+          "label": "S / BLANCO",
+          "talla": "S",
+          "color": "BLANCO"
+        },
+        {
+          "label": "M / BLANCO",
+          "talla": "M",
+          "color": "BLANCO"
+        },
+        {
+          "label": "L / BLANCO",
+          "talla": "L",
+          "color": "BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 15443812483166,
+      "title": "UD-615 TOT PSG Dior",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-615PSGDIOR.png?v=1792104981"
+      ],
+      "variants": [
+        {
+          "label": "S / AZUL OSCURO",
+          "talla": "S",
+          "color": "AZUL OSCURO"
+        },
+        {
+          "label": "M / AZUL OSCURO",
+          "talla": "M",
+          "color": "AZUL OSCURO"
+        },
+        {
+          "label": "L / AZUL OSCURO",
+          "talla": "L",
+          "color": "AZUL OSCURO"
+        },
+        {
+          "label": "XL / AZUL OSCURO",
+          "talla": "XL",
+          "color": "AZUL OSCURO"
+        }
+      ]
+    },
+    {
+      "id": 15443812548702,
+      "title": "UD-616 TOT River Plate 125 Años",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-616RIVERPLATE125ANOS.png?v=1792105010"
+      ],
+      "variants": [
+        {
+          "label": "S / BLANCO",
+          "talla": "S",
+          "color": "BLANCO"
+        },
+        {
+          "label": "M / BLANCO",
+          "talla": "M",
+          "color": "BLANCO"
+        },
+        {
+          "label": "L / BLANCO",
+          "talla": "L",
+          "color": "BLANCO"
+        },
+        {
+          "label": "XL / BLANCO",
+          "talla": "XL",
+          "color": "BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 15468844220510,
+      "title": "UD-618 TOT Inter de Milán III 2027",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-618INTERDEMILANIII2027TIPOPLAYER.png?v=1792538545"
+      ],
+      "variants": [
+        {
+          "label": "S / GRIS",
+          "talla": "S",
+          "color": "GRIS"
+        },
+        {
+          "label": "M / GRIS",
+          "talla": "M",
+          "color": "GRIS"
+        },
+        {
+          "label": "L / GRIS",
+          "talla": "L",
+          "color": "GRIS"
+        },
+        {
+          "label": "XL / GRIS",
+          "talla": "XL",
+          "color": "GRIS"
+        }
+      ]
+    },
+    {
+      "id": 15468844286046,
+      "title": "UD-619 TOT PSG Concepto Verde 2027",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-619PSGCONCEPTOVERDE2027TIPOPLAYER.png?v=1792538570"
+      ],
+      "variants": [
+        {
+          "label": "S / VERDE",
+          "talla": "S",
+          "color": "VERDE"
+        },
+        {
+          "label": "M / VERDE",
+          "talla": "M",
+          "color": "VERDE"
+        },
+        {
+          "label": "L / VERDE",
+          "talla": "L",
+          "color": "VERDE"
+        },
+        {
+          "label": "XL / VERDE",
+          "talla": "XL",
+          "color": "VERDE"
+        }
+      ]
+    },
+    {
+      "id": 15468844449886,
+      "title": "UD-620 TOT PSG Concepto Azul 2027",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-620PSGCONCEPTOAZUL2027TIPOPLAYER.png?v=1792538630"
+      ],
+      "variants": [
+        {
+          "label": "S / AZUL",
+          "talla": "S",
+          "color": "AZUL"
+        },
+        {
+          "label": "M / AZUL",
+          "talla": "M",
+          "color": "AZUL"
+        },
+        {
+          "label": "L / AZUL",
+          "talla": "L",
+          "color": "AZUL"
+        },
+        {
+          "label": "XL / AZUL",
+          "talla": "XL",
+          "color": "AZUL"
+        }
+      ]
+    },
+    {
+      "id": 15468844482654,
+      "title": "UD-621 TOT Arsenal Concepto Verde 2027",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-621ARSENALCONCEPTOVERDE2027TIPOPLAYER.png?v=1792538671"
+      ],
+      "variants": [
+        {
+          "label": "S / VERDE",
+          "talla": "S",
+          "color": "VERDE"
+        },
+        {
+          "label": "M / VERDE",
+          "talla": "M",
+          "color": "VERDE"
+        },
+        {
+          "label": "L / VERDE",
+          "talla": "L",
+          "color": "VERDE"
+        },
+        {
+          "label": "XL / VERDE",
+          "talla": "XL",
+          "color": "VERDE"
+        }
+      ]
+    },
+    {
+      "id": 15468844515422,
+      "title": "UD-622 TOT Arsenal Campeon 2026 Edición Especial",
+      "category": "CAMISETAS",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-622ARSENALCAMPEON2026EDICIONESPECIALTIPOPLAYER.png?v=1792538725"
+      ],
+      "variants": [
+        {
+          "label": "S / ROJO",
+          "talla": "S",
+          "color": "ROJO"
+        },
+        {
+          "label": "M / ROJO",
+          "talla": "M",
+          "color": "ROJO"
+        },
+        {
+          "label": "L / ROJO",
+          "talla": "L",
+          "color": "ROJO"
+        },
+        {
+          "label": "XL / ROJO",
+          "talla": "XL",
+          "color": "ROJO"
+        }
+      ]
+    },
+    {
+      "id": 15534353023070,
+      "title": "UD-624 TGB Real Madrid Concepto 2027",
+      "category": "UNIFORME TELA GALLETA BORDADO",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-624REALMADRID2027CONCEPTO.png?v=1795707948"
+      ],
+      "variants": [
+        {
+          "label": "S / MORADO",
+          "talla": "S",
+          "color": "MORADO"
+        },
+        {
+          "label": "M / MORADO",
+          "talla": "M",
+          "color": "MORADO"
+        },
+        {
+          "label": "L / MORADO",
+          "talla": "L",
+          "color": "MORADO"
+        },
+        {
+          "label": "XL / MORADO",
+          "talla": "XL",
+          "color": "MORADO"
+        }
+      ]
+    },
+    {
+      "id": 15534353055838,
+      "title": "UD-625 TGB Real Madrid III 2027",
+      "category": "UNIFORME TELA GALLETA BORDADO",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-625REALMADRIDIII2027.png?v=1795707922"
+      ],
+      "variants": [
+        {
+          "label": "M / ROSADO",
+          "talla": "M",
+          "color": "ROSADO"
+        },
+        {
+          "label": "L / ROSADO",
+          "talla": "L",
+          "color": "ROSADO"
+        },
+        {
+          "label": "XL / ROSADO",
+          "talla": "XL",
+          "color": "ROSADO"
+        }
+      ]
+    },
+    {
+      "id": 15534353088606,
+      "title": "UD-626 TGB Milán Portero 2027",
+      "category": "UNIFORME TELA GALLETA BORDADO",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-626MILAN2027LOCALPORTERO.png?v=1795707898"
+      ],
+      "variants": [
+        {
+          "label": "S / DORADO",
+          "talla": "S",
+          "color": "DORADO"
+        },
+        {
+          "label": "M / DORADO",
+          "talla": "M",
+          "color": "DORADO"
+        },
+        {
+          "label": "L / DORADO",
+          "talla": "L",
+          "color": "DORADO"
+        },
+        {
+          "label": "XL / DORADO",
+          "talla": "XL",
+          "color": "DORADO"
+        }
+      ]
+    },
+    {
+      "id": 15534353121374,
+      "title": "UD-627 TGB Milán III 2027",
+      "category": "UNIFORME TELA GALLETA BORDADO",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-627MILAN2027III.png?v=1795707878"
+      ],
+      "variants": [
+        {
+          "label": "S / NEGRO",
+          "talla": "S",
+          "color": "NEGRO"
+        },
+        {
+          "label": "M / NEGRO",
+          "talla": "M",
+          "color": "NEGRO"
+        },
+        {
+          "label": "L / NEGRO",
+          "talla": "L",
+          "color": "NEGRO"
+        },
+        {
+          "label": "XL / NEGRO",
+          "talla": "XL",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 15534353154142,
+      "title": "UD-628 TGB Milán Visitante 2027",
+      "category": "UNIFORME TELA GALLETA BORDADO",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-628MILANVISITANTE2027.png?v=1795707854"
+      ],
+      "variants": [
+        {
+          "label": "S / BLANCO",
+          "talla": "S",
+          "color": "BLANCO"
+        },
+        {
+          "label": "M / BLANCO",
+          "talla": "M",
+          "color": "BLANCO"
+        },
+        {
+          "label": "L / BLANCO",
+          "talla": "L",
+          "color": "BLANCO"
+        },
+        {
+          "label": "XL / BLANCO",
+          "talla": "XL",
+          "color": "BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 15534353186910,
+      "title": "UD-629 TGB Milán Local 2027",
+      "category": "UNIFORME TELA GALLETA BORDADO",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-629MILANLOCAL2027.png?v=1795707837"
+      ],
+      "variants": [
+        {
+          "label": "M / ROJO",
+          "talla": "M",
+          "color": "ROJO"
+        },
+        {
+          "label": "L / ROJO",
+          "talla": "L",
+          "color": "ROJO"
+        },
+        {
+          "label": "XL / ROJO",
+          "talla": "XL",
+          "color": "ROJO"
+        }
+      ]
+    },
+    {
+      "id": 15534353219678,
+      "title": "UD-630 TGB Borussia Dortmund Local 2027",
+      "category": "UNIFORME TELA GALLETA BORDADO",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-630BORUSSIADORTMUND2027.png?v=1795707811"
+      ],
+      "variants": [
+        {
+          "label": "S / AMARILLO",
+          "talla": "S",
+          "color": "AMARILLO"
+        },
+        {
+          "label": "M / AMARILLO",
+          "talla": "M",
+          "color": "AMARILLO"
+        },
+        {
+          "label": "L / AMARILLO",
+          "talla": "L",
+          "color": "AMARILLO"
+        },
+        {
+          "label": "XL / AMARILLO",
+          "talla": "XL",
+          "color": "AMARILLO"
+        }
+      ]
+    },
+    {
+      "id": 15534353252446,
+      "title": "UD-631 TGB Borussia Dortmund Visitante 2027",
+      "category": "UNIFORME TELA GALLETA BORDADO",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-631BORUSSIADORTMUND2027VISITANTE.png?v=1795707791"
+      ],
+      "variants": [
+        {
+          "label": "S / NEGRO",
+          "talla": "S",
+          "color": "NEGRO"
+        },
+        {
+          "label": "M / NEGRO",
+          "talla": "M",
+          "color": "NEGRO"
+        },
+        {
+          "label": "L / NEGRO",
+          "talla": "L",
+          "color": "NEGRO"
+        },
+        {
+          "label": "XL / NEGRO",
+          "talla": "XL",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 15534353285214,
+      "title": "UD-632 TGB Inter de Milán Local 2027",
+      "category": "UNIFORME TELA GALLETA BORDADO",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-632INTERDEMILANLOCAL2027.png?v=1795707766"
+      ],
+      "variants": [
+        {
+          "label": "S / NEGRO",
+          "talla": "S",
+          "color": "NEGRO"
+        },
+        {
+          "label": "M / NEGRO",
+          "talla": "M",
+          "color": "NEGRO"
+        },
+        {
+          "label": "L / NEGRO",
+          "talla": "L",
+          "color": "NEGRO"
+        },
+        {
+          "label": "XL / NEGRO",
+          "talla": "XL",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 15534353350750,
+      "title": "UD-633 TRB Inter de Milán Visitante 2027",
+      "category": "UNIFORME TELA ROMBO BORDADO",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-633INTERDEMILAN2027VISITANTE.png?v=1795707742"
+      ],
+      "variants": [
+        {
+          "label": "S / BLANCO",
+          "talla": "S",
+          "color": "BLANCO"
+        },
+        {
+          "label": "M / BLANCO",
+          "talla": "M",
+          "color": "BLANCO"
+        },
+        {
+          "label": "L / BLANCO",
+          "talla": "L",
+          "color": "BLANCO"
+        },
+        {
+          "label": "XL / BLANCO",
+          "talla": "XL",
+          "color": "BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 15534353383518,
+      "title": "UD-634 TGB Manchester United Local 2027",
+      "category": "UNIFORME TELA GALLETA BORDADO",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-634MANCHESTERUNITED2027LOCAL.png?v=1795707724"
+      ],
+      "variants": [
+        {
+          "label": "S / ROJO",
+          "talla": "S",
+          "color": "ROJO"
+        },
+        {
+          "label": "M / ROJO",
+          "talla": "M",
+          "color": "ROJO"
+        },
+        {
+          "label": "L / ROJO",
+          "talla": "L",
+          "color": "ROJO"
+        }
+      ]
+    },
+    {
+      "id": 15534353449054,
+      "title": "UD-635 TRB Manchester United Visitante 2027",
+      "category": "UNIFORME TELA ROMBO BORDADO",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-635MANCHESTERUNITED2027VISITANTE.png?v=1795707692"
+      ],
+      "variants": [
+        {
+          "label": "S / AZUL",
+          "talla": "S",
+          "color": "AZUL"
+        },
+        {
+          "label": "M / AZUL",
+          "talla": "M",
+          "color": "AZUL"
+        },
+        {
+          "label": "L / AZUL",
+          "talla": "L",
+          "color": "AZUL"
+        },
+        {
+          "label": "XL / AZUL",
+          "talla": "XL",
+          "color": "AZUL"
+        }
+      ]
+    },
+    {
+      "id": 15534353481822,
+      "title": "UD-636 TRB Tottenham Visitante 2027",
+      "category": "UNIFORME TELA ROMBO BORDADO",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-636TOTTENHAM2027VISITANTE.png?v=1795707624"
+      ],
+      "variants": [
+        {
+          "label": "S / AZUL OSCURO",
+          "talla": "S",
+          "color": "AZUL OSCURO"
+        },
+        {
+          "label": "M / AZUL OSCURO",
+          "talla": "M",
+          "color": "AZUL OSCURO"
+        },
+        {
+          "label": "L / AZUL OSCURO",
+          "talla": "L",
+          "color": "AZUL OSCURO"
+        },
+        {
+          "label": "XL / AZUL OSCURO",
+          "talla": "XL",
+          "color": "AZUL OSCURO"
+        }
+      ]
+    },
+    {
+      "id": 15542190047326,
+      "title": "UD-637 TGB Argentina 2006 Local RETRO",
+      "category": "UNIFORME TELA GALLETA BORDADO",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-637ARGENTINA2006LOCAL.png?v=1795876558"
+      ],
+      "variants": [
+        {
+          "label": "S / AZUL CELESTE",
+          "talla": "S",
+          "color": "AZUL CELESTE"
+        },
+        {
+          "label": "M / AZUL CELESTE",
+          "talla": "M",
+          "color": "AZUL CELESTE"
+        },
+        {
+          "label": "L / AZUL CELESTE",
+          "talla": "L",
+          "color": "AZUL CELESTE"
+        },
+        {
+          "label": "XL / AZUL CELESTE",
+          "talla": "XL",
+          "color": "AZUL CELESTE"
+        }
+      ]
+    },
+    {
+      "id": 15542190276702,
+      "title": "UD-638 TGB Real Madrid 2000 Visitante RETRO",
+      "category": "UNIFORME TELA GALLETA BORDADO",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-638REALMADRID2000VISITANTE.png?v=1795876525"
+      ],
+      "variants": [
+        {
+          "label": "S / NEGRO",
+          "talla": "S",
+          "color": "NEGRO"
+        },
+        {
+          "label": "M / NEGRO",
+          "talla": "M",
+          "color": "NEGRO"
+        },
+        {
+          "label": "L / NEGRO",
+          "talla": "L",
+          "color": "NEGRO"
+        },
+        {
+          "label": "XL / NEGRO",
+          "talla": "XL",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 15542190342238,
+      "title": "UD-639 TGB Boca Juniors 2000 Local RETRO",
+      "category": "UNIFORME TELA GALLETA BORDADO",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-639BOCAJUNIORSLOCAL2000.png?v=1795876503"
+      ],
+      "variants": [
+        {
+          "label": "S / AZUL OSCURO",
+          "talla": "S",
+          "color": "AZUL OSCURO"
+        },
+        {
+          "label": "M / AZUL OSCURO",
+          "talla": "M",
+          "color": "AZUL OSCURO"
+        },
+        {
+          "label": "L / AZUL OSCURO",
+          "talla": "L",
+          "color": "AZUL OSCURO"
+        }
+      ]
+    },
+    {
+      "id": 15542190440542,
+      "title": "UD-640 TGB Francia 1998 Local RETRO",
+      "category": "UNIFORME TELA GALLETA BORDADO",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-640FRANCIA1998LOCAL.png?v=1795876487"
+      ],
+      "variants": [
+        {
+          "label": "S / AZUL",
+          "talla": "S",
+          "color": "AZUL"
+        },
+        {
+          "label": "M / AZUL",
+          "talla": "M",
+          "color": "AZUL"
+        },
+        {
+          "label": "L / AZUL",
+          "talla": "L",
+          "color": "AZUL"
+        },
+        {
+          "label": "XL / AZUL",
+          "talla": "XL",
+          "color": "AZUL"
+        }
+      ]
+    },
+    {
+      "id": 15542190604382,
+      "title": "UD-641 TGB Francia 1998 Visitante RETRO",
+      "category": "UNIFORME TELA GALLETA BORDADO",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-641FRANCIA1998VISITANTE.png?v=1795876462"
+      ],
+      "variants": [
+        {
+          "label": "S / BLANCO",
+          "talla": "S",
+          "color": "BLANCO"
+        },
+        {
+          "label": "M / BLANCO",
+          "talla": "M",
+          "color": "BLANCO"
+        },
+        {
+          "label": "L / BLANCO",
+          "talla": "L",
+          "color": "BLANCO"
+        },
+        {
+          "label": "XL / BLANCO",
+          "talla": "XL",
+          "color": "BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 15542190768222,
+      "title": "UD-642 TGB Milán 2007 Local RETRO",
+      "category": "UNIFORME TELA GALLETA BORDADO",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-642MILAN2007LOCAL.png?v=1795876444"
+      ],
+      "variants": [
+        {
+          "label": "S / NEGRO",
+          "talla": "S",
+          "color": "NEGRO"
+        },
+        {
+          "label": "M / NEGRO",
+          "talla": "M",
+          "color": "NEGRO"
+        },
+        {
+          "label": "L / NEGRO",
+          "talla": "L",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 15542190866526,
+      "title": "UD-643 TGB Milán 2007 Visitante RETRO",
+      "category": "UNIFORME TELA GALLETA BORDADO",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-643MILAN2007VISITANTE.png?v=1795876416"
+      ],
+      "variants": [
+        {
+          "label": "S / BLANCO",
+          "talla": "S",
+          "color": "BLANCO"
+        },
+        {
+          "label": "M / BLANCO",
+          "talla": "M",
+          "color": "BLANCO"
+        },
+        {
+          "label": "L / BLANCO",
+          "talla": "L",
+          "color": "BLANCO"
+        },
+        {
+          "label": "XL / BLANCO",
+          "talla": "XL",
+          "color": "BLANCO"
+        }
+      ]
+    }
+  ]
+}
