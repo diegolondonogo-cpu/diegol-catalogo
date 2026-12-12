@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T16:56:06.937Z",
-  "total": 209,
+  "updated_at": "2026-12-12T18:54:24.750Z",
+  "total": 208,
   "products": [
     {
       "id": 7629424427102,
@@ -3743,21 +3743,6 @@
           "label": "ST / NEGRO",
           "talla": "ST",
           "color": "NEGRO"
-        }
-      ]
-    },
-    {
-      "id": 7629425311838,
-      "title": "CR-364 Chaqueta de Santa Fe",
-      "category": "Ropa de Ejercicio",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17733314772777_148831.jpg?v=1776694132"
-      ],
-      "variants": [
-        {
-          "label": "S / ROJO",
-          "talla": "S",
-          "color": "ROJO"
         }
       ]
     },
