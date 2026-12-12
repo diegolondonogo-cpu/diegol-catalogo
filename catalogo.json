@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T20:13:33.331Z",
+  "updated_at": "2026-12-12T21:36:51.520Z",
   "total": 208,
   "products": [
     {
@@ -1578,11 +1578,6 @@
         {
           "label": "L / NARANJA",
           "talla": "L",
-          "color": "NARANJA"
-        },
-        {
-          "label": "XL / NARANJA",
-          "talla": "XL",
           "color": "NARANJA"
         }
       ]
