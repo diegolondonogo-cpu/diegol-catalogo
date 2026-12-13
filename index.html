@@ -3,185 +3,485 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>DIEGOL Tienda Deportiva | Catálogo</title>
+  <title>DIEGOL Tienda Deportiva | Catálogo Oficial</title>
   <style>
     :root {
-      --bg: #0f0f10;
-      --card: #18181b;
-      --border: #27272a;
-      --text: #f4f4f5;
-      --muted: #a1a1aa;
-      --accent: #ffffff;
-      --wa: #25d366;
+      --bg: #08090c;
+      --surface: #12141a;
+      --surface-2: #1b1e27;
+      --border: #262a36;
+      --text: #f4f6fb;
+      --muted: #9ca3af;
+      --accent: #22c55e;
+      --accent-dark: #15803d;
+      --accent-soft: rgba(34, 197, 94, 0.14);
+      --danger: #ef4444;
     }
+
     * { box-sizing: border-box; margin: 0; padding: 0; }
+
     body {
-      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.4;
+      line-height: 1.45;
+      min-height: 100vh;
     }
-    header {
+
+    /* HERO CON LOGO GRANDE */
+    .hero {
+      position: relative;
+      background:
+        radial-gradient(circle at 50% 0%, rgba(34, 197, 94, 0.22), transparent 62%),
+        linear-gradient(180deg, #10131a 0%, #08090c 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 24px 16px 20px;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .hero-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo-wrap {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+    }
+
+    .logo {
+      height: 118px;
+      max-width: 92vw;
+      width: auto;
+      object-fit: contain;
+      filter: drop-shadow(0 8px 24px rgba(0, 0, 0, 0.65));
+      transition: transform 0.2s ease;
+    }
+
+    @media (min-width: 768px) {
+      .hero { padding: 28px 24px 24px; }
+      .logo { height: 150px; }
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent-soft);
+      border: 1px solid rgba(34, 197, 94, 0.35);
+      color: #86efac;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+      padding: 5px 14px;
+      border-radius: 999px;
+    }
+
+    .hero-sub {
+      color: var(--muted);
+      font-size: 13px;
+      max-width: 560px;
+    }
+
+    /* BARRA PEGAJOSA DE BUSQUEDA Y CARRITO */
+    .sticky-bar {
       position: sticky;
       top: 0;
-      z-index: 20;
-      background: rgba(15, 15, 16, 0.95);
-      backdrop-filter: blur(8px);
+      z-index: 30;
+      background: rgba(8, 9, 12, 0.92);
+      backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border);
       padding: 12px 16px;
     }
-    .header-inner {
-      max-width: 1200px;
+
+    .sticky-inner {
+      max-width: 1240px;
       margin: 0 auto;
       display: flex;
       flex-direction: column;
       gap: 10px;
-      align-items: center;
     }
-    .logo {
-      max-height: 68px;
-      width: auto;
-      object-fit: contain;
-    }
-    .controls {
-      width: 100%;
+
+    .top-controls {
       display: flex;
       gap: 8px;
-      flex-wrap: wrap;
+      align-items: center;
     }
-    input[type="search"], select {
-      background: var(--card);
+
+    .search-box {
+      flex: 1;
+      position: relative;
+    }
+
+    .search-box input {
+      width: 100%;
+      background: var(--surface);
       color: var(--text);
       border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 10px 12px;
+      border-radius: 12px;
+      padding: 11px 14px 11px 38px;
       font-size: 14px;
       outline: none;
+      transition: border-color 0.2s;
     }
-    input[type="search"] { flex: 1; min-width: 180px; }
-    .cats {
-      max-width: 1200px;
-      margin: 12px auto 0;
-      padding: 0 16px;
+
+    .search-box input:focus { border-color: var(--accent); }
+
+    .search-icon {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--muted);
+      pointer-events: none;
+      font-size: 15px;
+    }
+
+    .btn-filter-toggle,
+    .btn-cart-top {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 14px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+      transition: border-color 0.15s, background 0.15s;
+    }
+
+    .btn-filter-toggle:hover,
+    .btn-cart-top:hover { border-color: var(--accent); }
+
+    .btn-cart-top {
+      background: var(--accent);
+      color: #052e16;
+      border-color: var(--accent);
+    }
+
+    .cart-badge {
+      background: #052e16;
+      color: #fff;
+      font-size: 11px;
+      font-weight: 800;
+      min-width: 20px;
+      height: 20px;
+      padding: 0 6px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* CATEGORIAS PRINCIPALES */
+    .cats-bar {
       display: flex;
       gap: 8px;
       overflow-x: auto;
+      padding-bottom: 2px;
       scrollbar-width: none;
     }
-    .cats::-webkit-scrollbar { display: none; }
-    .cat-btn {
-      background: var(--card);
-      color: var(--muted);
+    .cats-bar::-webkit-scrollbar { display: none; }
+
+    .cat-pill {
+      background: var(--surface);
+      color: #d1d5db;
       border: 1px solid var(--border);
       border-radius: 999px;
       padding: 7px 14px;
       font-size: 13px;
+      font-weight: 600;
       white-space: nowrap;
       cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.15s ease;
     }
-    .cat-btn.active {
+
+    .cat-pill span.num {
+      font-size: 11px;
+      background: var(--surface-2);
+      color: var(--muted);
+      padding: 1px 7px;
+      border-radius: 999px;
+    }
+
+    .cat-pill.active {
       background: var(--accent);
-      color: #000;
-      font-weight: 700;
+      color: #052e16;
       border-color: var(--accent);
+      font-weight: 800;
     }
+
+    .cat-pill.active span.num {
+      background: rgba(5, 46, 22, 0.2);
+      color: #052e16;
+    }
+
+    /* PANEL DE FILTROS AVANZADOS */
+    .adv-filters {
+      display: none;
+      grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+      gap: 8px;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+    }
+
+    .adv-filters.open { display: grid; }
+
+    @media (min-width: 900px) {
+      .adv-filters { display: grid; }
+      .btn-filter-toggle { display: none; }
+    }
+
+    .adv-filters select {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 9px 10px;
+      font-size: 13px;
+      outline: none;
+      width: 100%;
+    }
+
+    .adv-filters select:focus { border-color: var(--accent); }
+
+    .btn-clear {
+      background: transparent;
+      color: #fca5a5;
+      border: 1px solid rgba(239, 68, 68, 0.4);
+      border-radius: 10px;
+      padding: 9px 12px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    /* CONTENIDO Y GRILLA */
     main {
-      max-width: 1200px;
-      margin: 16px auto 40px;
+      max-width: 1240px;
+      margin: 18px auto 90px;
       padding: 0 16px;
     }
-    .status {
-      font-size: 13px;
-      color: var(--muted);
-      margin-bottom: 12px;
+
+    .status-row {
       display: flex;
       justify-content: space-between;
+      align-items: center;
       flex-wrap: wrap;
-      gap: 6px;
+      gap: 8px;
+      margin-bottom: 14px;
+      font-size: 13px;
+      color: var(--muted);
     }
+
+    .status-row strong { color: var(--text); }
+
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(165px, 1fr));
-      gap: 14px;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
     }
-    @media (min-width: 768px) {
-      .grid { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+
+    @media (min-width: 640px) {
+      .grid { grid-template-columns: repeat(3, 1fr); gap: 16px; }
     }
+    @media (min-width: 1024px) {
+      .grid { grid-template-columns: repeat(4, 1fr); gap: 18px; }
+    }
+
     .card {
-      background: var(--card);
+      background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 14px;
+      border-radius: 16px;
       overflow: hidden;
-      cursor: pointer;
       display: flex;
       flex-direction: column;
-      transition: transform 0.15s ease, border-color 0.15s ease;
+      cursor: pointer;
+      transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
     }
-    .card:hover { transform: translateY(-2px); border-color: #52525b; }
-    .card img {
+
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(34, 197, 94, 0.55);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+    }
+
+    .card-img-wrap {
+      position: relative;
       width: 100%;
       aspect-ratio: 1 / 1;
-      object-fit: cover;
       background: #fff;
+      overflow: hidden;
     }
-    .card-body { padding: 10px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
-    .card-cat { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.4px; }
-    .card-title { font-size: 14px; font-weight: 600; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-    .sizes { display: flex; flex-wrap: wrap; gap: 4px; margin-top: auto; padding-top: 4px; }
+
+    .card-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover .card-img-wrap img { transform: scale(1.05); }
+
+    .card-tag {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      background: rgba(8, 9, 12, 0.82);
+      color: #fff;
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      padding: 4px 8px;
+      border-radius: 6px;
+      backdrop-filter: blur(4px);
+    }
+
+    .card-linea {
+      position: absolute;
+      bottom: 8px;
+      right: 8px;
+      background: var(--accent);
+      color: #052e16;
+      font-size: 10px;
+      font-weight: 800;
+      padding: 3px 7px;
+      border-radius: 6px;
+    }
+
+    .card-body {
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      flex: 1;
+    }
+
+    .card-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      min-height: 38px;
+    }
+
+    .sizes {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+    }
+
     .chip {
       font-size: 11px;
-      background: #27272a;
-      color: #e4e4e7;
+      font-weight: 600;
+      background: var(--surface-2);
+      color: #e5e7eb;
+      border: 1px solid var(--border);
       padding: 2px 7px;
       border-radius: 6px;
     }
+
+    .card-cta {
+      margin-top: auto;
+      padding-top: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background: var(--surface-2);
+      color: #86efac;
+      border: 1px solid rgba(34, 197, 94, 0.25);
+      border-radius: 10px;
+      padding: 8px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .card:hover .card-cta {
+      background: var(--accent);
+      color: #052e16;
+    }
+
     .load-more {
       display: block;
-      margin: 24px auto 0;
-      padding: 12px 24px;
-      background: var(--accent);
-      color: #000;
+      margin: 28px auto 0;
+      padding: 13px 28px;
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--accent);
+      border-radius: 12px;
+      font-size: 14px;
       font-weight: 700;
-      border: none;
-      border-radius: 10px;
       cursor: pointer;
     }
-    /* Modal */
-    .modal-bg {
+    .load-more:hover { background: var(--accent); color: #052e16; }
+
+    .empty-state {
+      text-align: center;
+      padding: 50px 16px;
+      color: var(--muted);
+    }
+
+    /* MODAL PRODUCTO */
+    .overlay {
       position: fixed;
       inset: 0;
-      background: rgba(0,0,0,0.8);
+      background: rgba(0, 0, 0, 0.8);
+      backdrop-filter: blur(4px);
       display: none;
       align-items: center;
       justify-content: center;
-      padding: 16px;
-      z-index: 50;
+      padding: 14px;
+      z-index: 60;
     }
-    .modal-bg.open { display: flex; }
+    .overlay.open { display: flex; }
+
     .modal {
-      background: var(--card);
+      background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 16px;
-      max-width: 520px;
+      border-radius: 18px;
+      max-width: 540px;
       width: 100%;
       max-height: 92vh;
       overflow-y: auto;
       padding: 16px;
       position: relative;
     }
+
     .close-btn {
       position: absolute;
       top: 12px;
       right: 12px;
-      background: rgba(0,0,0,0.65);
+      background: rgba(8, 9, 12, 0.8);
       color: #fff;
-      border: none;
-      width: 34px;
-      height: 34px;
+      border: 1px solid var(--border);
+      width: 36px;
+      height: 36px;
       border-radius: 50%;
       font-size: 18px;
       cursor: pointer;
+      z-index: 5;
     }
+
     .modal-img {
       width: 100%;
       max-height: 360px;
@@ -189,39 +489,329 @@
       background: #fff;
       border-radius: 12px;
     }
-    .thumbs { display: flex; gap: 8px; margin-top: 8px; overflow-x: auto; }
+
+    .thumbs {
+      display: flex;
+      gap: 8px;
+      margin-top: 8px;
+      overflow-x: auto;
+    }
+
     .thumbs img {
-      width: 56px; height: 56px; object-fit: cover; border-radius: 8px;
-      cursor: pointer; border: 2px solid transparent; background: #fff;
+      width: 58px;
+      height: 58px;
+      object-fit: cover;
+      border-radius: 8px;
+      cursor: pointer;
+      border: 2px solid transparent;
+      background: #fff;
     }
     .thumbs img.active { border-color: var(--accent); }
-    .modal h2 { font-size: 18px; margin: 12px 0 6px; }
-    .variant-list { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 16px; }
+
+    .modal-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 12px;
+    }
+
+    .m-badge {
+      font-size: 11px;
+      font-weight: 700;
+      background: var(--surface-2);
+      color: #86efac;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+
+    .modal h2 { font-size: 19px; margin: 8px 0 6px; }
+
+    .variant-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 10px 0 14px;
+    }
+
     .var-btn {
-      background: #27272a;
-      color: #fff;
-      border: 1px solid #3f3f46;
-      padding: 8px 12px;
-      border-radius: 8px;
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 8px 13px;
+      border-radius: 9px;
       font-size: 13px;
+      font-weight: 600;
       cursor: pointer;
     }
-    .var-btn.selected { background: #fff; color: #000; font-weight: 700; border-color: #fff; }
-    .wa-btn {
+
+    .var-btn.selected {
+      background: var(--accent);
+      color: #052e16;
+      border-color: var(--accent);
+      font-weight: 800;
+    }
+
+    .qty-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 8px 12px;
+      margin-bottom: 14px;
+    }
+
+    .qty-ctrl {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .qty-btn {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: #fff;
+      font-size: 18px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .modal-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .btn-add-cart {
+      width: 100%;
+      background: var(--accent);
+      color: #052e16;
+      border: none;
+      border-radius: 12px;
+      padding: 14px;
+      font-size: 15px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .btn-wa-single {
       display: block;
       width: 100%;
       text-align: center;
       text-decoration: none;
-      background: var(--wa);
-      color: #052e16;
-      font-weight: 800;
-      padding: 13px;
+      background: var(--surface-2);
+      color: #86efac;
+      border: 1px solid rgba(34, 197, 94, 0.4);
       border-radius: 12px;
-      font-size: 15px;
+      padding: 11px;
+      font-size: 13px;
+      font-weight: 700;
     }
+
+    /* PANEL LATERAL CARRITO */
+    .drawer-bg {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.72);
+      backdrop-filter: blur(3px);
+      display: none;
+      justify-content: flex-end;
+      z-index: 70;
+    }
+    .drawer-bg.open { display: flex; }
+
+    .drawer {
+      background: var(--surface);
+      border-left: 1px solid var(--border);
+      width: 100%;
+      max-width: 420px;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .drawer-head {
+      padding: 16px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .drawer-head h3 { font-size: 17px; }
+
+    .drawer-items {
+      flex: 1;
+      overflow-y: auto;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .cart-item {
+      display: flex;
+      gap: 10px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px;
+      align-items: center;
+    }
+
+    .cart-item img {
+      width: 62px;
+      height: 62px;
+      object-fit: cover;
+      border-radius: 8px;
+      background: #fff;
+      flex-shrink: 0;
+    }
+
+    .cart-item-info { flex: 1; min-width: 0; }
+    .cart-item-title {
+      font-size: 13px;
+      font-weight: 700;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .cart-item-var { font-size: 12px; color: #86efac; margin: 2px 0 6px; }
+
+    .cart-item-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .mini-qty { display: flex; align-items: center; gap: 8px; }
+    .mini-qty button {
+      width: 26px;
+      height: 26px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: #fff;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .del-btn {
+      background: transparent;
+      border: none;
+      color: #f87171;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .drawer-foot {
+      padding: 14px 16px 18px;
+      border-top: 1px solid var(--border);
+      background: #0d0f14;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .drawer-foot input {
+      width: 100%;
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 13px;
+      outline: none;
+    }
+
+    .drawer-foot input:focus { border-color: var(--accent); }
+
+    .btn-send-wa {
+      width: 100%;
+      background: var(--accent);
+      color: #052e16;
+      border: none;
+      border-radius: 12px;
+      padding: 14px;
+      font-size: 15px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .btn-empty-cart {
+      background: transparent;
+      color: var(--muted);
+      border: none;
+      font-size: 12px;
+      cursor: pointer;
+      text-decoration: underline;
+    }
+
+    /* BOTONES FLOTANTES */
+    .fab-wa {
+      position: fixed;
+      bottom: 18px;
+      left: 16px;
+      z-index: 45;
+      background: #16a34a;
+      color: #fff;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 13px;
+      padding: 11px 16px;
+      border-radius: 999px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
+    }
+
+    .fab-cart {
+      position: fixed;
+      bottom: 18px;
+      right: 16px;
+      z-index: 45;
+      background: #fff;
+      color: #09090b;
+      border: none;
+      font-weight: 800;
+      font-size: 14px;
+      padding: 12px 18px;
+      border-radius: 999px;
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.55);
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      gap: 8px;
+    }
+    .fab-cart.show { display: inline-flex; }
+
+    /* TOAST */
+    .toast {
+      position: fixed;
+      bottom: 74px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: #052e16;
+      border: 1px solid var(--accent);
+      color: #dcfce7;
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.25s ease;
+      z-index: 80;
+      white-space: nowrap;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
     footer {
       text-align: center;
-      padding: 24px 16px;
+      padding: 24px 16px 80px;
       color: var(--muted);
       font-size: 12px;
       border-top: 1px solid var(--border);
@@ -229,68 +819,201 @@
   </style>
 </head>
 <body>
-  <header>
-    <div class="header-inner">
-      <img src="Gemini_Generated_Image.png" alt="DIEGOL Tienda Deportiva" class="logo" />
-      <div class="controls">
-        <input id="search" type="search" placeholder="Buscar equipo, camiseta, balón, código..." />
+
+  <!-- ENCABEZADO HERO CON LOGO GRANDE -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="logo-wrap">
+        <img src="Gemini_Generated_Image.png" alt="DIEGOL Tienda Deportiva" class="logo" />
+      </div>
+      <div class="hero-badge">⚽ Catálogo Deportivo Actualizado</div>
+      <p class="hero-sub">Elige tus prendas, tallas y balones favoritos, agrégalos al carrito y envía tu pedido directo a nuestro WhatsApp.</p>
+    </div>
+  </section>
+
+  <!-- BARRA DE BÚSQUEDA, CATEGORÍAS Y FILTROS -->
+  <div class="sticky-bar">
+    <div class="sticky-inner">
+      <div class="top-controls">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input id="search" type="search" placeholder="Buscar equipo, uniforme, camiseta, balón, jugador..." />
+        </div>
+        <button class="btn-filter-toggle" id="toggleFilters">⚙️ Filtros</button>
+        <button class="btn-cart-top" id="openCartTop">
+          🛒 Carrito <span class="cart-badge" id="cartCountTop">0</span>
+        </button>
+      </div>
+
+      <div class="cats-bar" id="catBar"></div>
+
+      <div class="adv-filters" id="advFilters">
+        <select id="collectionFilter">
+          <option value="">Todas las colecciones</option>
+        </select>
+        <select id="lineaFilter">
+          <option value="">Línea / Público (Todos)</option>
+          <option value="Versión Jugador">Versión Jugador (Player)</option>
+          <option value="Retro">Edición Retro</option>
+          <option value="Niño / Infantil">Niño / Infantil</option>
+          <option value="Dama / Mujer">Dama / Mujer</option>
+        </select>
         <select id="sizeFilter">
           <option value="">Todas las tallas</option>
         </select>
+        <select id="colorFilter">
+          <option value="">Todos los colores</option>
+        </select>
+        <select id="sortFilter">
+          <option value="newest">Orden: Más nuevos</option>
+          <option value="az">Nombre: A - Z</option>
+          <option value="za">Nombre: Z - A</option>
+        </select>
+        <button class="btn-clear" id="clearFilters" style="display:none;">Limpiar filtros</button>
       </div>
     </div>
-  </header>
+  </div>
 
-  <div class="cats" id="catBar"></div>
-
+  <!-- CATÁLOGO -->
   <main>
-    <div class="status">
+    <div class="status-row">
       <span id="countText">Cargando catálogo...</span>
       <span id="updatedText"></span>
     </div>
     <div class="grid" id="grid"></div>
+    <div class="empty-state" id="emptyState" style="display:none;">
+      No encontramos productos con esos filtros. Prueba limpiando los filtros o buscando otra palabra.
+    </div>
     <button class="load-more" id="loadMore" style="display:none;">Ver más productos</button>
   </main>
 
-  <div class="modal-bg" id="modalBg">
+  <!-- MODAL DETALLE DE PRODUCTO -->
+  <div class="overlay" id="modalBg">
     <div class="modal">
       <button class="close-btn" id="closeModal">✕</button>
       <img class="modal-img" id="modalImg" src="" alt="" />
       <div class="thumbs" id="modalThumbs"></div>
+      <div class="modal-badges" id="modalBadges"></div>
       <h2 id="modalTitle"></h2>
-      <p style="font-size:13px;color:var(--muted);">Selecciona talla / opción disponible:</p>
+      <p style="font-size:13px;color:var(--muted);">1. Elige tu talla / opción disponible:</p>
       <div class="variant-list" id="modalVariants"></div>
-      <a class="wa-btn" id="waLink" target="_blank" rel="noopener">Consultar y pedir por WhatsApp</a>
+
+      <div class="qty-row">
+        <span style="font-size:13px;font-weight:600;">2. Cantidad:</span>
+        <div class="qty-ctrl">
+          <button class="qty-btn" id="modalQtyMinus">−</button>
+          <strong id="modalQtyVal">1</strong>
+          <button class="qty-btn" id="modalQtyPlus">+</button>
+        </div>
+      </div>
+
+      <div class="modal-actions">
+        <button class="btn-add-cart" id="addToCartBtn">🛒 Agregar al carrito</button>
+        <a class="btn-wa-single" id="waSingleLink" target="_blank" rel="noopener">💬 Pedir solo este producto por WhatsApp</a>
+      </div>
     </div>
   </div>
 
-  <footer>DIEGOL Tienda Deportiva · Inventario actualizado automáticamente</footer>
+  <!-- PANEL LATERAL DEL CARRITO -->
+  <div class="drawer-bg" id="cartBg">
+    <div class="drawer">
+      <div class="drawer-head">
+        <h3>🛒 Tu pedido (<span id="cartCountDrawer">0</span>)</h3>
+        <button class="close-btn" id="closeCart" style="position:static;">✕</button>
+      </div>
+      <div class="drawer-items" id="cartItems"></div>
+      <div class="drawer-foot">
+        <input id="clientName" type="text" placeholder="Tu nombre (opcional)" />
+        <input id="clientNote" type="text" placeholder="Ciudad o nota: ej. estampado, color..." />
+        <button class="btn-send-wa" id="sendCartWa">Enviar pedido completo por WhatsApp</button>
+        <button class="btn-empty-cart" id="emptyCartBtn">Vaciar carrito</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- BOTONES FLOTANTES -->
+  <a class="fab-wa" id="fabWa" target="_blank" rel="noopener">💬 WhatsApp</a>
+  <button class="fab-cart" id="fabCart">🛒 Ver pedido (<span id="cartCountFab">0</span>)</button>
+  <div class="toast" id="toast">✅ Agregado al carrito</div>
+
+  <footer>DIEGOL Tienda Deportiva · Catálogo sincronizado automáticamente</footer>
 
   <script>
-    // CAMBIA ESTE NÚMERO POR TU WHATSAPP (con código de país, sin + ni espacios)
-    const WHATSAPP_NUMERO = "573001234567";
+    // =========================================================
+    // CAMBIA ESTE NÚMERO POR TU WHATSAPP REAL (12 dígitos, sin +)
+    // =========================================================
+    const WHATSAPP_NUMERO = "573146235289";
+
+    const CATEGORY_ORDER = [
+      "Todas",
+      "Uniformes",
+      "Camisetas",
+      "Balones",
+      "Chaquetas y Buzos",
+      "Pantalonetas",
+      "Guayos y Calzado",
+      "Guantes y Arquero",
+      "Medias y Protección",
+      "Accesorios"
+    ];
+
+    const SIZE_RANK = ["XS", "S", "M", "L", "XL", "XXL", "2XL", "3XL", "4XL", "ST", "ADULTO", "UNICA", "ÚNICA"];
 
     let allProducts = [];
+    let allCollections = [];
     let filtered = [];
     let activeCategory = "Todas";
     let visibleCount = 24;
     let currentProduct = null;
     let selectedVariant = "";
+    let modalQty = 1;
+    let cart = [];
 
-    const grid = document.getElementById("grid");
-    const catBar = document.getElementById("catBar");
-    const searchInput = document.getElementById("search");
-    const sizeFilter = document.getElementById("sizeFilter");
-    const countText = document.getElementById("countText");
-    const updatedText = document.getElementById("updatedText");
-    const loadMoreBtn = document.getElementById("loadMore");
+    try {
+      cart = JSON.parse(localStorage.getItem("diegol_cart_v1") || "[]");
+    } catch { cart = []; }
+
+    const $ = id => document.getElementById(id);
+
+    const grid = $("grid");
+    const catBar = $("catBar");
+    const searchInput = $("search");
+    const collectionFilter = $("collectionFilter");
+    const lineaFilter = $("lineaFilter");
+    const sizeFilter = $("sizeFilter");
+    const colorFilter = $("colorFilter");
+    const sortFilter = $("sortFilter");
+    const clearFiltersBtn = $("clearFilters");
+    const countText = $("countText");
+    const updatedText = $("updatedText");
+    const loadMoreBtn = $("loadMore");
+    const emptyState = $("emptyState");
+
+    $("fabWa").href = `https://wa.me/${WHATSAPP_NUMERO}?text=${encodeURIComponent("Hola DIEGOL Tienda Deportiva, tengo una consulta sobre el catálogo.")}`;
+
+    const norm = s => (s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&")
+        .replace(/</g, "<")
+        .replace(/>/g, ">")
+        .replace(/"/g, """);
+    }
+
+    function getProductCategories(p) {
+      if (Array.isArray(p.categories) && p.categories.length) return p.categories;
+      return [p.category || "Otros"];
+    }
 
     async function init() {
+      updateCartUI();
       try {
         const res = await fetch("catalogo.json?t=" + Date.now());
-        if (!res.ok) throw new Error("Aún no se ha generado catalogo.json");
+        if (!res.ok) throw new Error("Catálogo no disponible aún");
         const data = await res.json();
         allProducts = data.products || [];
+        allCollections = data.collections || [];
 
         if (data.updated_at) {
           const d = new Date(data.updated_at);
@@ -298,22 +1021,42 @@
         }
 
         buildCategories();
-        buildSizes();
+        buildSelectFilters();
         applyFilters();
       } catch (e) {
-        countText.textContent = "Catálogo en sincronización. Ejecuta la Action en GitHub por primera vez.";
+        countText.textContent = "Catálogo en actualización. Recarga en un minuto.";
       }
     }
 
     function buildCategories() {
-      const cats = ["Todas", ...new Set(allProducts.map(p => p.category))].sort((a, b) => a === "Todas" ? -1 : a.localeCompare(b));
-      catBar.innerHTML = cats.map(c =>
-        `<button class="cat-btn ${c === activeCategory ? 'active' : ''}" data-cat="${c}">${c}</button>`
-      ).join("");
-      catBar.querySelectorAll(".cat-btn").forEach(btn => {
+      const counts = new Map();
+      counts.set("Todas", allProducts.length);
+
+      for (const p of allProducts) {
+        for (const c of getProductCategories(p)) {
+          counts.set(c, (counts.get(c) || 0) + 1);
+        }
+      }
+
+      const cats = Array.from(counts.keys()).sort((a, b) => {
+        const ia = CATEGORY_ORDER.indexOf(a);
+        const ib = CATEGORY_ORDER.indexOf(b);
+        if (ia !== -1 && ib !== -1) return ia - ib;
+        if (ia !== -1) return -1;
+        if (ib !== -1) return 1;
+        return a.localeCompare(b, "es");
+      });
+
+      catBar.innerHTML = cats.map(c => `
+        <button class="cat-pill ${c === activeCategory ? "active" : ""}" data-cat="${escapeHtml(c)}">
+          ${escapeHtml(c)} <span class="num">${counts.get(c)}</span>
+        </button>
+      `).join("");
+
+      catBar.querySelectorAll(".cat-pill").forEach(btn => {
         btn.onclick = () => {
           activeCategory = btn.dataset.cat;
-          catBar.querySelectorAll(".cat-btn").forEach(b => b.classList.remove("active"));
+          catBar.querySelectorAll(".cat-pill").forEach(b => b.classList.remove("active"));
           btn.classList.add("active");
           visibleCount = 24;
           applyFilters();
@@ -321,38 +1064,102 @@
       });
     }
 
-    function buildSizes() {
-      const sizes = [...new Set(allProducts.flatMap(p => p.variants.map(v => v.talla)))].filter(Boolean).sort();
+    function buildSelectFilters() {
+      // Colecciones originales
+      if (allCollections.length > 0) {
+        collectionFilter.style.display = "";
+        collectionFilter.innerHTML = `<option value="">Colección original (Todas)</option>` +
+          allCollections.map(c => `<option value="${escapeHtml(c)}">${escapeHtml(c)}</option>`).join("");
+      } else {
+        collectionFilter.style.display = "none";
+      }
+
+      // Tallas ordenadas
+      const sizes = [...new Set(allProducts.flatMap(p => (p.variants || []).map(v => v.talla)).filter(Boolean))];
+      sizes.sort((a, b) => {
+        const ua = a.toUpperCase();
+        const ub = b.toUpperCase();
+        const ia = SIZE_RANK.indexOf(ua);
+        const ib = SIZE_RANK.indexOf(ub);
+        if (ia !== -1 && ib !== -1) return ia - ib;
+        if (ia !== -1) return -1;
+        if (ib !== -1) return 1;
+        const na = parseFloat(a), nb = parseFloat(b);
+        if (!isNaN(na) && !isNaN(nb)) return na - nb;
+        return a.localeCompare(b, "es");
+      });
       sizeFilter.innerHTML = `<option value="">Todas las tallas</option>` +
-        sizes.map(s => `<option value="${s}">Talla ${s}</option>`).join("");
+        sizes.map(s => `<option value="${escapeHtml(s)}">Talla ${escapeHtml(s)}</option>`).join("");
+
+      // Colores
+      const colors = [...new Set(allProducts.flatMap(p => p.colors || []))].sort((a, b) => a.localeCompare(b, "es"));
+      if (colors.length > 0) {
+        colorFilter.style.display = "";
+        colorFilter.innerHTML = `<option value="">Todos los colores</option>` +
+          colors.map(c => `<option value="${escapeHtml(c)}">${escapeHtml(c)}</option>`).join("");
+      } else {
+        colorFilter.style.display = "none";
+      }
     }
 
     function applyFilters() {
-      const q = searchInput.value.trim().toLowerCase();
+      const q = norm(searchInput.value.trim());
+      const col = collectionFilter.value;
+      const lin = lineaFilter.value;
       const sz = sizeFilter.value;
+      const clr = colorFilter.value;
+      const srt = sortFilter.value;
+
+      const hasAnyFilter = activeCategory !== "Todas" || q || col || lin || sz || clr;
+      clearFiltersBtn.style.display = hasAnyFilter ? "block" : "none";
 
       filtered = allProducts.filter(p => {
-        const matchCat = activeCategory === "Todas" || p.category === activeCategory;
-        const matchQ = !q || p.title.toLowerCase().includes(q) || p.category.toLowerCase().includes(q);
-        const matchSz = !sz || p.variants.some(v => v.talla === sz);
-        return matchCat && matchQ && matchSz;
+        const cats = getProductCategories(p);
+        if (activeCategory !== "Todas" && !cats.includes(activeCategory)) return false;
+        if (col && !(p.collections || []).includes(col)) return false;
+        if (lin && !(p.lineas || []).includes(lin)) return false;
+        if (sz && !(p.variants || []).some(v => v.talla === sz)) return false;
+        if (clr && !(p.colors || []).includes(clr)) return false;
+        if (q) {
+          const hay = norm(`${p.title} ${cats.join(" ")} ${(p.collections || []).join(" ")} ${p.tags || ""}`);
+          if (!q.split(/\s+/).every(word => hay.includes(word))) return false;
+        }
+        return true;
       });
 
-      countText.textContent = `${filtered.length} productos disponibles`;
+      if (srt === "newest") {
+        filtered.sort((a, b) => (b.created_at || "").localeCompare(a.created_at || ""));
+      } else if (srt === "az") {
+        filtered.sort((a, b) => a.title.localeCompare(b.title, "es"));
+      } else if (srt === "za") {
+        filtered.sort((a, b) => b.title.localeCompare(a.title, "es"));
+      }
+
+      countText.innerHTML = `Mostrando <strong>${filtered.length}</strong> productos`;
+      emptyState.style.display = filtered.length === 0 ? "block" : "none";
       renderGrid();
     }
 
     function renderGrid() {
       const slice = filtered.slice(0, visibleCount);
       grid.innerHTML = slice.map(p => {
-        const uniqueSizes = [...new Set(p.variants.map(v => v.talla))].slice(0, 6);
+        const uniqueSizes = [...new Set((p.variants || []).map(v => v.talla))].slice(0, 5);
+        const mainCat = getProductCategories(p)[0];
+        const badgeLinea = (p.lineas && p.lineas[0]) ? `<span class="card-linea">${escapeHtml(p.lineas[0])}</span>` : "";
+
         return `
-          <article class="card" onclick="openModal(${p.id})">
-            <img src="${p.images[0]}" alt="${p.title}" loading="lazy" />
+          <article class="card" data-id="${p.id}">
+            <div class="card-img-wrap">
+              <img src="${escapeHtml(p.images[0])}" alt="${escapeHtml(p.title)}" loading="lazy" />
+              <span class="card-tag">${escapeHtml(mainCat)}</span>
+              ${badgeLinea}
+            </div>
             <div class="card-body">
-              <span class="card-cat">${p.category}</span>
-              <h3 class="card-title">${p.title}</h3>
-              <div class="sizes">${uniqueSizes.map(s => `<span class="chip">${s}</span>`).join("")}</div>
+              <h3 class="card-title">${escapeHtml(p.title)}</h3>
+              <div class="sizes">
+                ${uniqueSizes.map(s => `<span class="chip">${escapeHtml(s)}</span>`).join("")}
+              </div>
+              <div class="card-cta">Ver tallas y agregar</div>
             </div>
           </article>
         `;
@@ -361,51 +1168,230 @@
       loadMoreBtn.style.display = filtered.length > visibleCount ? "block" : "none";
     }
 
-    window.openModal = function(id) {
+    grid.addEventListener("click", e => {
+      const card = e.target.closest(".card");
+      if (!card) return;
+      openModal(Number(card.dataset.id));
+    });
+
+    function openModal(id) {
       currentProduct = allProducts.find(p => p.id === id);
       if (!currentProduct) return;
 
-      document.getElementById("modalImg").src = currentProduct.images[0];
-      document.getElementById("modalTitle").textContent = currentProduct.title;
+      modalQty = 1;
+      $("modalQtyVal").textContent = "1";
+      $("modalImg").src = currentProduct.images[0];
+      $("modalTitle").textContent = currentProduct.title;
 
-      const thumbs = document.getElementById("modalThumbs");
+      const badges = [
+        ...getProductCategories(currentProduct),
+        ...(currentProduct.lineas || [])
+      ];
+      $("modalBadges").innerHTML = badges.map(b => `<span class="m-badge">${escapeHtml(b)}</span>`).join("");
+
+      const thumbs = $("modalThumbs");
       thumbs.innerHTML = currentProduct.images.length > 1
-        ? currentProduct.images.map((src, i) => `<img src="${src}" class="${i===0?'active':''}" onclick="selectImg(this, '${src}')" />`).join("")
+        ? currentProduct.images.map((src, i) =>
+            `<img src="${escapeHtml(src)}" data-src="${escapeHtml(src)}" class="${i === 0 ? "active" : ""}" />`
+          ).join("")
         : "";
 
-      selectedVariant = currentProduct.variants[0].label;
-      const varBox = document.getElementById("modalVariants");
-      varBox.innerHTML = currentProduct.variants.map((v, i) =>
-        `<button class="var-btn ${i===0?'selected':''}" onclick="selectVar(this, '${v.label.replace(/'/g, "\\'")}')">${v.label}</button>`
+      const variants = currentProduct.variants || [{ label: "Única" }];
+      selectedVariant = variants[0].label;
+
+      $("modalVariants").innerHTML = variants.map((v, i) =>
+        `<button class="var-btn ${i === 0 ? "selected" : ""}" data-idx="${i}">${escapeHtml(v.label)}</button>`
       ).join("");
 
-      updateWhatsApp();
-      document.getElementById("modalBg").classList.add("open");
-    };
-
-    window.selectImg = function(el, src) {
-      document.getElementById("modalImg").src = src;
-      document.querySelectorAll("#modalThumbs img").forEach(i => i.classList.remove("active"));
-      el.classList.add("active");
-    };
-
-    window.selectVar = function(el, label) {
-      selectedVariant = label;
-      document.querySelectorAll(".var-btn").forEach(b => b.classList.remove("selected"));
-      el.classList.add("selected");
-      updateWhatsApp();
-    };
-
-    function updateWhatsApp() {
-      const msg = `Hola DIEGOL, me interesa este producto:\n*${currentProduct.title}*\nOpción/Talla: ${selectedVariant}\n¿Me confirmas precio y disponibilidad?`;
-      document.getElementById("waLink").href = `https://wa.me/${+573146235289}?text=${encodeURIComponent(msg)}`;
+      updateSingleWaLink();
+      $("modalBg").classList.add("open");
     }
 
-    document.getElementById("closeModal").onclick = () => document.getElementById("modalBg").classList.remove("open");
-    document.getElementById("modalBg").onclick = e => { if (e.target.id === "modalBg") e.target.classList.remove("open"); };
+    $("modalThumbs").addEventListener("click", e => {
+      const img = e.target.closest("img");
+      if (!img) return;
+      $("modalImg").src = img.dataset.src;
+      $("modalThumbs").querySelectorAll("img").forEach(i => i.classList.remove("active"));
+      img.classList.add("active");
+    });
+
+    $("modalVariants").addEventListener("click", e => {
+      const btn = e.target.closest(".var-btn");
+      if (!btn || !currentProduct) return;
+      const v = currentProduct.variants[Number(btn.dataset.idx)];
+      if (!v) return;
+      selectedVariant = v.label;
+      $("modalVariants").querySelectorAll(".var-btn").forEach(b => b.classList.remove("selected"));
+      btn.classList.add("selected");
+      updateSingleWaLink();
+    });
+
+    $("modalQtyMinus").onclick = () => {
+      if (modalQty > 1) modalQty--;
+      $("modalQtyVal").textContent = modalQty;
+      updateSingleWaLink();
+    };
+
+    $("modalQtyPlus").onclick = () => {
+      modalQty++;
+      $("modalQtyVal").textContent = modalQty;
+      updateSingleWaLink();
+    };
+
+    function updateSingleWaLink() {
+      if (!currentProduct) return;
+      const msg = `Hola DIEGOL Tienda Deportiva ⚽, me interesa este producto:\n*${currentProduct.title}*\n• Talla/Opción: ${selectedVariant}\n• Cantidad: ${modalQty}\n¿Me confirmas precio y disponibilidad?`;
+      $("waSingleLink").href = `https://wa.me/${WHATSAPP_NUMERO}?text=${encodeURIComponent(msg)}`;
+    }
+
+    // CARRITO
+    function saveCart() {
+      localStorage.setItem("diegol_cart_v1", JSON.stringify(cart));
+      updateCartUI();
+    }
+
+    function showToast(text) {
+      const t = $("toast");
+      t.textContent = text;
+      t.classList.add("show");
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => t.classList.remove("show"), 2000);
+    }
+
+    $("addToCartBtn").onclick = () => {
+      if (!currentProduct) return;
+      const key = `${currentProduct.id}__${selectedVariant}`;
+      const existing = cart.find(item => item.key === key);
+      if (existing) {
+        existing.qty += modalQty;
+      } else {
+        cart.push({
+          key,
+          id: currentProduct.id,
+          title: currentProduct.title,
+          variant: selectedVariant,
+          image: currentProduct.images[0],
+          qty: modalQty
+        });
+      }
+      saveCart();
+      $("modalBg").classList.remove("open");
+      showToast(`✅ Agregado al carrito (${modalQty})`);
+    };
+
+    function updateCartUI() {
+      const totalItems = cart.reduce((acc, i) => acc + i.qty, 0);
+      $("cartCountTop").textContent = totalItems;
+      $("cartCountDrawer").textContent = totalItems;
+      $("cartCountFab").textContent = totalItems;
+      $("fabCart").classList.toggle("show", totalItems > 0);
+
+      const box = $("cartItems");
+      if (cart.length === 0) {
+        box.innerHTML = `<div class="empty-state">Tu carrito está vacío.<br/>Elige productos del catálogo y agrégalos aquí para pedir todo en un solo mensaje.</div>`;
+        return;
+      }
+
+      box.innerHTML = cart.map((item, idx) => `
+        <div class="cart-item" data-idx="${idx}">
+          <img src="${escapeHtml(item.image)}" alt="" />
+          <div class="cart-item-info">
+            <div class="cart-item-title">${escapeHtml(item.title)}</div>
+            <div class="cart-item-var">Opción: ${escapeHtml(item.variant)}</div>
+            <div class="cart-item-actions">
+              <div class="mini-qty">
+                <button data-act="minus">−</button>
+                <strong>${item.qty}</strong>
+                <button data-act="plus">+</button>
+              </div>
+              <button class="del-btn" data-act="del">Quitar</button>
+            </div>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    $("cartItems").addEventListener("click", e => {
+      const btn = e.target.closest("button[data-act]");
+      if (!btn) return;
+      const idx = Number(btn.closest(".cart-item").dataset.idx);
+      const act = btn.dataset.act;
+      if (act === "plus") cart[idx].qty++;
+      if (act === "minus") {
+        cart[idx].qty--;
+        if (cart[idx].qty <= 0) cart.splice(idx, 1);
+      }
+      if (act === "del") cart.splice(idx, 1);
+      saveCart();
+    });
+
+    $("emptyCartBtn").onclick = () => {
+      if (cart.length === 0) return;
+      cart = [];
+      saveCart();
+    };
+
+    $("sendCartWa").onclick = () => {
+      if (cart.length === 0) {
+        showToast("Agrega al menos un producto primero");
+        return;
+      }
+      const totalItems = cart.reduce((acc, i) => acc + i.qty, 0);
+      const lines = [
+        "Hola DIEGOL Tienda Deportiva ⚽, quiero cotizar/pedir estos productos:",
+        ""
+      ];
+      cart.forEach((item, i) => {
+        lines.push(`${i + 1}. *${item.title}*`);
+        lines.push(`   • Talla/Opción: ${item.variant}`);
+        lines.push(`   • Cantidad: ${item.qty}`);
+        lines.push("");
+      });
+      lines.push(`*Total de artículos:* ${totalItems}`);
+
+      const cname = $("clientName").value.trim();
+      const cnote = $("clientNote").value.trim();
+      if (cname) lines.push(`*Cliente:* ${cname}`);
+      if (cnote) lines.push(`*Nota / Ciudad:* ${cnote}`);
+      lines.push("");
+      lines.push("¿Me confirmas precios y disponibilidad?");
+
+      const url = `https://wa.me/${WHATSAPP_NUMERO}?text=${encodeURIComponent(lines.join("\n"))}`;
+      window.open(url, "_blank", "noopener");
+    };
+
+    // EVENTOS GENERALES
+    $("closeModal").onclick = () => $("modalBg").classList.remove("open");
+    $("modalBg").onclick = e => { if (e.target.id === "modalBg") $("modalBg").classList.remove("open"); };
+
+    $("openCartTop").onclick = () => $("cartBg").classList.add("open");
+    $("fabCart").onclick = () => $("cartBg").classList.add("open");
+    $("closeCart").onclick = () => $("cartBg").classList.remove("open");
+    $("cartBg").onclick = e => { if (e.target.id === "cartBg") $("cartBg").classList.remove("open"); };
+
+    $("toggleFilters").onclick = () => $("advFilters").classList.toggle("open");
+
     loadMoreBtn.onclick = () => { visibleCount += 24; renderGrid(); };
-    searchInput.oninput = () => { visibleCount = 24; applyFilters(); };
-    sizeFilter.onchange = () => { visibleCount = 24; applyFilters(); };
+
+    [searchInput, collectionFilter, lineaFilter, sizeFilter, colorFilter, sortFilter].forEach(el => {
+      el.addEventListener(el === searchInput ? "input" : "change", () => {
+        visibleCount = 24;
+        applyFilters();
+      });
+    });
+
+    clearFiltersBtn.onclick = () => {
+      activeCategory = "Todas";
+      searchInput.value = "";
+      collectionFilter.value = "";
+      lineaFilter.value = "";
+      sizeFilter.value = "";
+      colorFilter.value = "";
+      sortFilter.value = "newest";
+      visibleCount = 24;
+      buildCategories();
+      applyFilters();
+    };
 
     init();
   </script>
