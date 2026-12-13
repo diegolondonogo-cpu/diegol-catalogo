@@ -1,11 +1,43 @@
 {
-  "updated_at": "2026-12-12T21:36:51.520Z",
+  "updated_at": "2026-12-13T16:51:17.413Z",
   "total": 208,
+  "collections": [
+    "Balones",
+    "Camisas 1.1",
+    "Canilleras",
+    "Los Mejores Uniformes B",
+    "Medias",
+    "Promoción Azul",
+    "Promoción Roja",
+    "Promoción Verde",
+    "Promociones",
+    "Retros",
+    "Ropa Deportiva",
+    "Selecciones",
+    "Tulas & Morrales",
+    "Uniformes Duke",
+    "Uniformes Niño",
+    "Uniformes Personalizados"
+  ],
   "products": [
     {
       "id": 7629424427102,
       "title": "CR-361 Chaqueta de Nacional",
-      "category": "Ropa de Ejercicio",
+      "category": "Chaquetas y Buzos",
+      "categories": [
+        "Chaquetas y Buzos"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Ropa Deportiva"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Blanco"
+      ],
+      "tags": "BOGOTA CHAQUETA CR-361 DE NACIONAL BLANCO DE NACIONAL NEGRO LOCAL MARK M NUEVOS ROPA ROPA DE EJERCICIO",
+      "created_at": "2026-04-20T09:08:46-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17730727862601_541735.jpg?v=1776694128"
       ],
@@ -20,7 +52,20 @@
     {
       "id": 7774967595102,
       "title": "UD-551 TOT Noruega Visitante 2026",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro"
+      ],
+      "tags": "BOGOTA L M MEDELLIN NEGRO NORUEGA S TOT TOT – TELA ORIGINAL UD UD-551 XL",
+      "created_at": "2026-09-17T10:14:47-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-551NORUEGA2026VISITANTETIPOPLAYER.png?v=1796933050"
       ],
@@ -51,6 +96,20 @@
       "id": 7778011021406,
       "title": "CRN-010 Balon Messi #5",
       "category": "Balones",
+      "categories": [
+        "Balones"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Balones"
+      ],
+      "lineas": [],
+      "colors": [
+        "Azul",
+        "Celeste"
+      ],
+      "tags": "#5 AZUL BALON BOGOTA CELESTE CRN-010 MESSI NUEVOS ST UNIFORME",
+      "created_at": "2026-09-18T18:04:26-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRN-006BALONMESSI.png?v=1791224499"
       ],
@@ -66,6 +125,19 @@
       "id": 7778013085790,
       "title": "CRN-007 Balon Cristiano Ronaldo #5",
       "category": "Balones",
+      "categories": [
+        "Balones"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Balones"
+      ],
+      "lineas": [],
+      "colors": [
+        "Blanco"
+      ],
+      "tags": "#5 BALON BLANCO BOGOTA CRISTIANO CRN-007 NUEVOS RONALDO ST UNIFORME",
+      "created_at": "2026-09-18T18:04:44-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRN-006BALONCRISTIANORONALDO.png?v=1791224462"
       ],
@@ -80,7 +152,21 @@
     {
       "id": 7738135478366,
       "title": "RD-035 Pantaloneta con Licra Nike",
-      "category": "Ropa de Ejercicio",
+      "category": "Pantalonetas",
+      "categories": [
+        "Pantalonetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Ropa Deportiva"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Gris"
+      ],
+      "tags": "1105 [TR S] BOGOTA CON LICRA M M [S] MEDELLIN NEGRO NIKE PANTALONETA PANTALONETA CON LICRA NIKE RD RD-035 ROPA ROPA DE EJERCICIO",
+      "created_at": "2026-08-17T09:08:33-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-035BEIGE_535307c3-cf07-4a10-8791-3aca05519d27.png?v=1787871123",
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-035GRIS.png?v=1787871121",
@@ -127,7 +213,22 @@
     {
       "id": 7738135937118,
       "title": "RD-049 Camiseta Nike",
-      "category": "Ropa de Ejercicio",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Ropa Deportiva"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Blanco",
+        "Beige"
+      ],
+      "tags": "326 [TR S] BEIGE BOGOTA CAMISETA CAMISETA NIKE M MEDELLIN NIKE RD RD-049 ROPA DE EJERCICIO ROPA DUKE",
+      "created_at": "2026-08-17T09:09:02-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-049BLANCO.png?v=1787673243",
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-049NEGRO.png?v=1787673243",
@@ -155,7 +256,27 @@
     {
       "id": 7738137935966,
       "title": "RD-060 Camiseta Nike de Dama",
-      "category": "Ropa de Ejercicio",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Ropa Deportiva"
+      ],
+      "lineas": [
+        "Dama / Mujer"
+      ],
+      "colors": [
+        "Negro",
+        "Blanco",
+        "Azul",
+        "Celeste",
+        "Rosado",
+        "Morado"
+      ],
+      "tags": "8811 [TR S] BLANCO BOGOTA CAMISETA CAMISETA DAMA NIKE DAMA M MEDELLIN NIKE RD RD-060 ROPA DE EJERCICIO ROPA DUKE",
+      "created_at": "2026-08-17T09:09:23-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-060ROSADO.png?v=1787672539",
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-060NEGRO.png?v=1787672539",
@@ -208,7 +329,22 @@
     {
       "id": 7738137149534,
       "title": "RD-055 Camiseta Nike",
-      "category": "Ropa de Ejercicio",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Ropa Deportiva"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Blanco",
+        "Azul"
+      ],
+      "tags": "8029 [TR S] BLANCO BOGOTA CAMISETA CAMISETA NIKE M MEDELLIN NIKE RD RD-055 ROPA DE EJERCICIO ROPA DUKE",
+      "created_at": "2026-08-17T09:09:13-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-055AZUL.png?v=1787672719",
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-055NEGRO.png?v=1787672719",
@@ -246,7 +382,21 @@
     {
       "id": 7738137083998,
       "title": "RD-053 Pantaloneta con Licra Nike",
-      "category": "Ropa de Ejercicio",
+      "category": "Pantalonetas",
+      "categories": [
+        "Pantalonetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Ropa Deportiva"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Beige"
+      ],
+      "tags": "2508 [S] BOGOTA CON LICRA M M [S] MEDELLIN NEGRO NIKE PANTALONETA PANTALONETA CON LICRA NIKE RD RD-053 ROPA ROPA DE EJERCICIO",
+      "created_at": "2026-08-17T09:09:09-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-053BEIGE.png?v=1787672838",
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-053NEGRO.png?v=1787672838"
@@ -282,7 +432,21 @@
     {
       "id": 7738135674974,
       "title": "RD-041 Sudadera Adidas",
-      "category": "Ropa de Ejercicio",
+      "category": "Chaquetas y Buzos",
+      "categories": [
+        "Chaquetas y Buzos"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Ropa Deportiva"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Gris"
+      ],
+      "tags": "805 [S] ADIDAS BOGOTA M M [S] MEDELLIN NEGRO RD RD-041 ROPA ROPA DE EJERCICIO ROPA DUKE SUDADERA SUDADERA ADIDAS",
+      "created_at": "2026-08-17T09:08:47-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-041NEGRO.png?v=1787775187",
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-041GRISOSCURO.png?v=1787775187",
@@ -314,7 +478,24 @@
     {
       "id": 7738135511134,
       "title": "RD-036 Short Match Point ALO",
-      "category": "Ropa de Ejercicio",
+      "category": "Pantalonetas",
+      "categories": [
+        "Pantalonetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Ropa Deportiva"
+      ],
+      "lineas": [
+        "Versión Jugador"
+      ],
+      "colors": [
+        "Negro",
+        "Verde",
+        "Morado"
+      ],
+      "tags": "912A [TR S] ALO BOGOTA M MATCH MATCH POINT SHORT ALO MEDELLIN POINT RD RD-036 ROPA DE EJERCICIO ROPA DUKE SHORT VERDE MENTA",
+      "created_at": "2026-08-17T09:08:35-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-036NEGRO.png?v=1787674623",
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-036AZUL.png?v=1787674624",
@@ -377,7 +558,21 @@
     {
       "id": 7738136002654,
       "title": "RD-051 Esqueleto Nike",
-      "category": "Ropa de Ejercicio",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Ropa Deportiva"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Blanco"
+      ],
+      "tags": "BOGOTA ESQUELETO ESQUELETO NIKE M M [S] MEDELLIN NEGRO NIKE RD RD-051 ROPA ROPA DE EJERCICIO ROPA DUKE T02 [S]",
+      "created_at": "2026-08-17T09:09:05-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-051AZUL.png?v=1787673061",
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-051BLANCO.png?v=1787673061",
@@ -419,7 +614,24 @@
     {
       "id": 7738135543902,
       "title": "RD-037 Short Nike de Dama",
-      "category": "Ropa de Ejercicio",
+      "category": "Pantalonetas",
+      "categories": [
+        "Pantalonetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Ropa Deportiva"
+      ],
+      "lineas": [
+        "Dama / Mujer"
+      ],
+      "colors": [
+        "Negro",
+        "Verde",
+        "Morado"
+      ],
+      "tags": "912N [TR S] BOGOTA DAMA M MEDELLIN NIKE RD RD-037 ROPA DE EJERCICIO ROPA DUKE SHORT SHORT DAMA NIKE VERDE MENTA",
+      "created_at": "2026-08-17T09:08:38-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-037AZUL.png?v=1787674531",
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-037LILA.png?v=1787674530",
@@ -472,7 +684,22 @@
     {
       "id": 7738135806046,
       "title": "RD-045 Camiseta Nike",
-      "category": "Ropa de Ejercicio",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Ropa Deportiva"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Blanco",
+        "Gris"
+      ],
+      "tags": "623 [TR XS] BOGOTA CAMISETA CAMISETA NIKE M MEDELLIN NEGRO NIKE RD RD-045 ROPA DE EJERCICIO ROPA DUKE",
+      "created_at": "2026-08-17T09:08:54-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-045VERDEAGUA.png?v=1787673697",
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-045NEGRO.png?v=1787673697",
@@ -530,7 +757,25 @@
     {
       "id": 15542190866526,
       "title": "UD-643 TGB Milán 2007 Visitante RETRO",
-      "category": "UNIFORME TELA GALLETA BORDADO",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes",
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke",
+        "Retros"
+      ],
+      "lineas": [
+        "Retro"
+      ],
+      "colors": [
+        "Blanco",
+        "Naranja"
+      ],
+      "tags": "BLANCO BOGOTA L M MEDELLIN MILAN MILAN RETRO PROMO 25K NARANJA RETRO S TGB TGB – TELA GALLETA BORDADO UD UD-643 UNIFORME DUKE",
+      "created_at": "2026-11-28T08:19:04-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-643MILAN2007VISITANTE.png?v=1795876416"
       ],
@@ -560,7 +805,25 @@
     {
       "id": 15542190768222,
       "title": "UD-642 TGB Milán 2007 Local RETRO",
-      "category": "UNIFORME TELA GALLETA BORDADO",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes",
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke",
+        "Retros"
+      ],
+      "lineas": [
+        "Retro"
+      ],
+      "colors": [
+        "Negro",
+        "Naranja"
+      ],
+      "tags": "BOGOTA L M MEDELLIN MILAN MILAN RETRO NEGRO PROMO 25K NARANJA RETRO S TGB TGB – TELA GALLETA BORDADO UD UD-642 UNIFORME DUKE",
+      "created_at": "2026-11-28T08:19:02-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-642MILAN2007LOCAL.png?v=1795876444"
       ],
@@ -585,7 +848,25 @@
     {
       "id": 15542190440542,
       "title": "UD-640 TGB Francia 1998 Local RETRO",
-      "category": "UNIFORME TELA GALLETA BORDADO",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes",
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke",
+        "Retros"
+      ],
+      "lineas": [
+        "Retro"
+      ],
+      "colors": [
+        "Azul",
+        "Naranja"
+      ],
+      "tags": "AZUL BOGOTA FRANCIA L M MEDELLIN PROMO 25K NARANJA RETRO S TGB TGB – TELA GALLETA BORDADO UD UD-640 UNIFORME DUKE UNIFORME TELA GALLETA BORDADO",
+      "created_at": "2026-11-28T08:18:59-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-640FRANCIA1998LOCAL.png?v=1795876487"
       ],
@@ -615,7 +896,25 @@
     {
       "id": 15542190342238,
       "title": "UD-639 TGB Boca Juniors 2000 Local RETRO",
-      "category": "UNIFORME TELA GALLETA BORDADO",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes",
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke",
+        "Retros"
+      ],
+      "lineas": [
+        "Retro"
+      ],
+      "colors": [
+        "Azul",
+        "Naranja"
+      ],
+      "tags": "AZUL OSCURO BOCA BOGOTA L M MEDELLIN PROMO 25K NARANJA RETRO S TGB TGB – TELA GALLETA BORDADO UD UD-639 UNIFORME DUKE UNIFORME TELA GALLETA BORDADO",
+      "created_at": "2026-11-28T08:18:57-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-639BOCAJUNIORSLOCAL2000.png?v=1795876503"
       ],
@@ -640,7 +939,25 @@
     {
       "id": 15542190604382,
       "title": "UD-641 TGB Francia 1998 Visitante RETRO",
-      "category": "UNIFORME TELA GALLETA BORDADO",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes",
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke",
+        "Retros"
+      ],
+      "lineas": [
+        "Retro"
+      ],
+      "colors": [
+        "Blanco",
+        "Naranja"
+      ],
+      "tags": "BLANCO BOGOTA FRANCIA L M MEDELLIN PROMO 25K NARANJA RETRO S TGB TGB – TELA GALLETA BORDADO UD UD-641 UNIFORME DUKE UNIFORME TELA GALLETA BORDADO",
+      "created_at": "2026-11-28T08:19:00-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-641FRANCIA1998VISITANTE.png?v=1795876462"
       ],
@@ -670,7 +987,25 @@
     {
       "id": 15542190276702,
       "title": "UD-638 TGB Real Madrid 2000 Visitante RETRO",
-      "category": "UNIFORME TELA GALLETA BORDADO",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes",
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke",
+        "Retros"
+      ],
+      "lineas": [
+        "Retro"
+      ],
+      "colors": [
+        "Negro",
+        "Naranja"
+      ],
+      "tags": "BOGOTA L M MADRID MEDELLIN NEGRO PROMO 25K NARANJA REAL REAL MADRID RETRO S TGB TGB – TELA GALLETA BORDADO UD UD-638",
+      "created_at": "2026-11-28T08:18:56-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-638REALMADRID2000VISITANTE.png?v=1795876525"
       ],
@@ -700,7 +1035,26 @@
     {
       "id": 15542190047326,
       "title": "UD-637 TGB Argentina 2006 Local RETRO",
-      "category": "UNIFORME TELA GALLETA BORDADO",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes",
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke",
+        "Retros"
+      ],
+      "lineas": [
+        "Retro"
+      ],
+      "colors": [
+        "Azul",
+        "Celeste",
+        "Naranja"
+      ],
+      "tags": "ARGENTINA AZUL CELESTE BOGOTA L M MEDELLIN PROMO 25K NARANJA RETRO S TGB TGB – TELA GALLETA BORDADO UD UD-637 UNIFORME DUKE UNIFORME TELA GALLETA BORDADO",
+      "created_at": "2026-11-28T08:18:54-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-637ARGENTINA2006LOCAL.png?v=1795876558"
       ],
@@ -730,7 +1084,22 @@
     {
       "id": 15534353481822,
       "title": "UD-636 TRB Tottenham Visitante 2027",
-      "category": "UNIFORME TELA ROMBO BORDADO",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes",
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke"
+      ],
+      "lineas": [],
+      "colors": [
+        "Azul",
+        "Naranja"
+      ],
+      "tags": "AZUL OSCURO BOGOTA L M MEDELLIN PROMO 25K NARANJA S TOTTENHAM TR – TELA ROMBO TRB TRB – TELA ROMBO BORDADO UD UD-636 UNIFORME DUKE UNIFORME TELA ROMBO BORDADO",
+      "created_at": "2026-11-25T14:01:42-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-636TOTTENHAM2027VISITANTE.png?v=1795707624"
       ],
@@ -760,7 +1129,21 @@
     {
       "id": 15534353121374,
       "title": "UD-627 TGB Milán III 2027",
-      "category": "UNIFORME TELA GALLETA BORDADO",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Naranja"
+      ],
+      "tags": "BOGOTA L M MEDELLIN MILAN NEGRO PROMO 25K NARANJA S TGB TGB – TELA GALLETA BORDADO UD UD-627 UNIFORME DUKE UNIFORME TELA GALLETA BORDADO XL",
+      "created_at": "2026-11-25T14:01:28-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-627MILAN2027III.png?v=1795707878"
       ],
@@ -790,7 +1173,21 @@
     {
       "id": 15534353055838,
       "title": "UD-625 TGB Real Madrid III 2027",
-      "category": "UNIFORME TELA GALLETA BORDADO",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke"
+      ],
+      "lineas": [],
+      "colors": [
+        "Rosado",
+        "Naranja"
+      ],
+      "tags": "BOGOTA L M MADRID MEDELLIN PROMO 25K NARANJA REAL REAL MADRID ROSADO TGB TGB – TELA GALLETA BORDADO UD UD-625 UNIFORME DUKE UNIFORME TELA GALLETA BORDADO",
+      "created_at": "2026-11-25T14:01:25-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-625REALMADRIDIII2027.png?v=1795707922"
       ],
@@ -815,7 +1212,22 @@
     {
       "id": 15534353186910,
       "title": "UD-629 TGB Milán Local 2027",
-      "category": "UNIFORME TELA GALLETA BORDADO",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes",
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke"
+      ],
+      "lineas": [],
+      "colors": [
+        "Rojo",
+        "Naranja"
+      ],
+      "tags": "BOGOTA L M MEDELLIN MILAN PROMO 25K NARANJA ROJO TGB TGB – TELA GALLETA BORDADO UD UD-629 UNIFORME DUKE UNIFORME TELA GALLETA BORDADO XL",
+      "created_at": "2026-11-25T14:01:31-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-629MILANLOCAL2027.png?v=1795707837"
       ],
@@ -840,7 +1252,22 @@
     {
       "id": 15534353088606,
       "title": "UD-626 TGB Milán Portero 2027",
-      "category": "UNIFORME TELA GALLETA BORDADO",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes",
+        "Guantes y Arquero"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke"
+      ],
+      "lineas": [],
+      "colors": [
+        "Naranja",
+        "Dorado"
+      ],
+      "tags": "BOGOTA DORADO L M MEDELLIN MILAN PROMO 25K NARANJA S TGB TGB – TELA GALLETA BORDADO UD UD-626 UNIFORME DUKE UNIFORME TELA GALLETA BORDADO XL",
+      "created_at": "2026-11-25T14:01:26-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-626MILAN2027LOCALPORTERO.png?v=1795707898"
       ],
@@ -870,7 +1297,22 @@
     {
       "id": 15534353449054,
       "title": "UD-635 TRB Manchester United Visitante 2027",
-      "category": "UNIFORME TELA ROMBO BORDADO",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes",
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke"
+      ],
+      "lineas": [],
+      "colors": [
+        "Azul",
+        "Naranja"
+      ],
+      "tags": "AZUL BOGOTA L M MANCHESTER MANCHESTER UNITED MEDELLIN PROMO 25K NARANJA S TGB TRB TRB – TELA ROMBO BORDADO UD UD-635 UNIFORME DUKE",
+      "created_at": "2026-11-25T14:01:40-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-635MANCHESTERUNITED2027VISITANTE.png?v=1795707692"
       ],
@@ -900,7 +1342,22 @@
     {
       "id": 15534353383518,
       "title": "UD-634 TGB Manchester United Local 2027",
-      "category": "UNIFORME TELA GALLETA BORDADO",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes",
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke"
+      ],
+      "lineas": [],
+      "colors": [
+        "Rojo",
+        "Naranja"
+      ],
+      "tags": "BOGOTA L M MANCHESTER MANCHESTER UNITED MEDELLIN PROMO 25K NARANJA ROJO S TGB TGB – TELA GALLETA BORDADO UD UD-634 UNIFORME DUKE UNIFORME TELA GALLETA BORDADO",
+      "created_at": "2026-11-25T14:01:38-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-634MANCHESTERUNITED2027LOCAL.png?v=1795707724"
       ],
@@ -925,7 +1382,22 @@
     {
       "id": 15534353350750,
       "title": "UD-633 TRB Inter de Milán Visitante 2027",
-      "category": "UNIFORME TELA ROMBO BORDADO",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes",
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke"
+      ],
+      "lineas": [],
+      "colors": [
+        "Blanco",
+        "Naranja"
+      ],
+      "tags": "BLANCO BOGOTA INTER L M MEDELLIN PROMO 25K NARANJA S TR – TELA ROMBO TRB TRB – TELA ROMBO BORDADO UD UD-633 UNIFORME DUKE XL",
+      "created_at": "2026-11-25T14:01:37-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-633INTERDEMILAN2027VISITANTE.png?v=1795707742"
       ],
@@ -955,7 +1427,22 @@
     {
       "id": 15534353285214,
       "title": "UD-632 TGB Inter de Milán Local 2027",
-      "category": "UNIFORME TELA GALLETA BORDADO",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes",
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Naranja"
+      ],
+      "tags": "BOGOTA INTER L M MEDELLIN NEGRO PROMO 25K NARANJA S TGB TGB – TELA GALLETA BORDADO UD UD-632 UNIFORME DUKE UNIFORME TELA GALLETA BORDADO XL",
+      "created_at": "2026-11-25T14:01:36-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-632INTERDEMILANLOCAL2027.png?v=1795707766"
       ],
@@ -985,7 +1472,22 @@
     {
       "id": 15534353252446,
       "title": "UD-631 TGB Borussia Dortmund Visitante 2027",
-      "category": "UNIFORME TELA GALLETA BORDADO",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes",
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Naranja"
+      ],
+      "tags": "BOGOTA BORUSSIA L M MEDELLIN NEGRO PROMO 25K NARANJA S TGB TGB – TELA GALLETA BORDADO UD UD-631 UNIFORME DUKE UNIFORME TELA GALLETA BORDADO XL",
+      "created_at": "2026-11-25T14:01:34-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-631BORUSSIADORTMUND2027VISITANTE.png?v=1795707791"
       ],
@@ -1015,7 +1517,22 @@
     {
       "id": 15534353219678,
       "title": "UD-630 TGB Borussia Dortmund Local 2027",
-      "category": "UNIFORME TELA GALLETA BORDADO",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes",
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke"
+      ],
+      "lineas": [],
+      "colors": [
+        "Amarillo",
+        "Naranja"
+      ],
+      "tags": "AMARILLO BOGOTA BORUSSIA L M MEDELLIN PROMO 25K NARANJA S TGB TGB – TELA GALLETA BORDADO UD UD-630 UNIFORME DUKE UNIFORME TELA GALLETA BORDADO XL",
+      "created_at": "2026-11-25T14:01:32-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-630BORUSSIADORTMUND2027.png?v=1795707811"
       ],
@@ -1045,7 +1562,22 @@
     {
       "id": 15534353154142,
       "title": "UD-628 TGB Milán Visitante 2027",
-      "category": "UNIFORME TELA GALLETA BORDADO",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes",
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke"
+      ],
+      "lineas": [],
+      "colors": [
+        "Blanco",
+        "Naranja"
+      ],
+      "tags": "BLANCO BOGOTA L M MEDELLIN MILAN PROMO 25K NARANJA S TGB TGB – TELA GALLETA BORDADO UD UD-628 UNIFORME DUKE UNIFORME TELA GALLETA BORDADO XL",
+      "created_at": "2026-11-25T14:01:29-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-628MILANVISITANTE2027.png?v=1795707854"
       ],
@@ -1075,7 +1607,21 @@
     {
       "id": 15534353023070,
       "title": "UD-624 TGB Real Madrid Concepto 2027",
-      "category": "UNIFORME TELA GALLETA BORDADO",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke"
+      ],
+      "lineas": [],
+      "colors": [
+        "Morado",
+        "Naranja"
+      ],
+      "tags": "BOGOTA L M MADRID MEDELLIN MORADO PROMO 25K NARANJA REAL REAL MADRID S TGB TGB – TELA GALLETA BORDADO UD UD-624 UNIFORME DUKE",
+      "created_at": "2026-11-25T14:01:23-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-624REALMADRID2027CONCEPTO.png?v=1795707948"
       ],
@@ -1105,7 +1651,20 @@
     {
       "id": 9060431888478,
       "title": "UD-570 TOT Boca Juniors III 2027",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [
+        "Blanco"
+      ],
+      "tags": "BLANCO BOCA BOGOTA CAMISETAS CAMISETAS-1-1 L M MEDELLIN S TOT TOT – TELA ORIGINAL UD UD-570 XL",
+      "created_at": "2026-09-28T15:59:52-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/BOCAJUNIORSIII2027TIPOPLAYER.png?v=1790635726"
       ],
@@ -1135,7 +1694,22 @@
     {
       "id": 7629417513054,
       "title": "CRUF-010 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Uniformes Personalizados",
+        "Promoción Azul"
+      ],
+      "lineas": [],
+      "colors": [
+        "Azul"
+      ],
+      "tags": "BOGOTA CROWER CRUF-010 NUEVOS PERSONALIZABLE PERSONALIZABLE AZUL REY PROMO PROMO 15K AZUL PROMO_15K_AZUL S TR UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE UNIFORME PERSONALIZABLE TELA ROMBO",
+      "created_at": "2026-04-20T09:01:22-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRUF-010_7f30fe9c-efe7-41d1-a648-df09c325300b.png?v=1793392398"
       ],
@@ -1150,7 +1724,22 @@
     {
       "id": 7629416955998,
       "title": "CRU-076 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Uniformes Personalizados",
+        "Promoción Verde"
+      ],
+      "lineas": [],
+      "colors": [
+        "Verde"
+      ],
+      "tags": "BOGOTA CROWER CRU-076 M NUEVOS PERSONALIZABLE PERSONALIZABLE SALMON PROMO 22K VERDE TR UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE UNIFORME PERSONALIZABLE TELA ROMBO UNIFORMES",
+      "created_at": "2026-04-20T09:00:55-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/PERSONALIZABLECRU-076_1b1eed3b-5b23-4f15-a4f4-d35b7e21555a.png?v=1777571488"
       ],
@@ -1165,7 +1754,21 @@
     {
       "id": 15468844286046,
       "title": "UD-619 TOT PSG Concepto Verde 2027",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [
+        "Verde"
+      ],
+      "tags": "BOGOTA CAMISETAS CAMISETAS-1-1 GERMAIN L M MEDELLIN PARIS PARIS SAINT GERMAIN S SAINT TOT TOT – TELA ORIGINAL UD UD-619",
+      "created_at": "2026-10-20T13:33:33-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-619PSGCONCEPTOVERDE2027TIPOPLAYER.png?v=1792538570"
       ],
@@ -1195,7 +1798,21 @@
     {
       "id": 15468844220510,
       "title": "UD-618 TOT Inter de Milán III 2027",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [
+        "Gris"
+      ],
+      "tags": "BOGOTA CAMISETAS CAMISETAS-1-1 GRIS INTER L M MEDELLIN S TOT TOT – TELA ORIGINAL UD UD-618 UNIFORME DUKE XL",
+      "created_at": "2026-10-20T13:33:31-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-618INTERDEMILANIII2027TIPOPLAYER.png?v=1792538545"
       ],
@@ -1226,6 +1843,19 @@
       "id": 15444098056286,
       "title": "CRN-027 Balon Cuadrado #5",
       "category": "Balones",
+      "categories": [
+        "Balones"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Balones"
+      ],
+      "lineas": [],
+      "colors": [
+        "Azul"
+      ],
+      "tags": "#5 AZUL BALON BALON CUADRADO BALONES BOGOTA CRN CRN-027 CUADRADO LOCAL MARK MEDELLIN ST",
+      "created_at": "2026-10-15T15:44:54-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRN-27CUADRADO.png?v=1792105231"
       ],
@@ -1240,7 +1870,20 @@
     {
       "id": 15397445632094,
       "title": "UD-593 TOT Corinthians Local 2027",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro"
+      ],
+      "tags": "BOGOTA CAMISETAS CAMISETAS-1-1 CORINTHIANS L M MEDELLIN NEGRO S TOT TOT – TELA ORIGINAL UD UD-593 XL",
+      "created_at": "2026-09-29T17:05:42-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-593CORINTHIANS2027TIPOPLAYER.png?v=1790777372"
       ],
@@ -1270,7 +1913,20 @@
     {
       "id": 15397445501022,
       "title": "UD-589 TOT Jamaica Visitante 2026",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro"
+      ],
+      "tags": "BOGOTA CAMISETAS CAMISETAS-1-1 JAMAICA L M MEDELLIN NEGRO S TOT TOT – TELA ORIGINAL UD UD-589 XL",
+      "created_at": "2026-09-29T17:05:34-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-589JAMAICA2026IITIPOPLAYER.png?v=1790777969"
       ],
@@ -1300,7 +1956,20 @@
     {
       "id": 15397445435486,
       "title": "UD-588 TOT Jamaica Local 2026",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [
+        "Amarillo"
+      ],
+      "tags": "AMARILLO BOGOTA CAMISETAS CAMISETAS-1-1 JAMAICA L M MEDELLIN S TOT TOT – TELA ORIGINAL UD UD-588 XL",
+      "created_at": "2026-09-29T17:05:32-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-588JAMAICA2026TIPOPLAYER.png?v=1790778007"
       ],
@@ -1330,7 +1999,20 @@
     {
       "id": 15397445402718,
       "title": "UD-587 TOT Brasil Concepto Air Jordan",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [
+        "Blanco"
+      ],
+      "tags": "BLANCO BOGOTA BRASIL CAMISETAS CAMISETAS-1-1 L M MEDELLIN S TOT TOT – TELA ORIGINAL UD UD-587 XL",
+      "created_at": "2026-09-29T17:05:31-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-587BRASILCONCEPTOJORDANTIPOPLAYER.png?v=1790778091"
       ],
@@ -1360,7 +2042,20 @@
     {
       "id": 15397445369950,
       "title": "UD-586 TOT Brasil Visitante 2026",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [
+        "Azul"
+      ],
+      "tags": "AZUL OSCURO BOGOTA BRASIL CAMISETAS CAMISETAS-1-1 L M MEDELLIN TOT TOT – TELA ORIGINAL UD UD-586",
+      "created_at": "2026-09-29T17:05:29-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/BRASILII2026TIPOPLAYER.png?v=1790778115"
       ],
@@ -1380,7 +2075,21 @@
     {
       "id": 15397445337182,
       "title": "UD-585 TOT Francia Visitante 2026",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [
+        "Azul",
+        "Verde"
+      ],
+      "tags": "BOGOTA CAMISETAS CAMISETAS-1-1 FRANCIA L M MEDELLIN S TOT TOT – TELA ORIGINAL UD UD-585 VERDE MARINO XL",
+      "created_at": "2026-09-29T17:05:28-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-585FRANCIAII2026TIPOPLAYER.png?v=1790778229"
       ],
@@ -1410,7 +2119,20 @@
     {
       "id": 15397445271646,
       "title": "UD-583 TOT Portugal III 2026",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [
+        "Blanco"
+      ],
+      "tags": "BLANCO BOGOTA CAMISETAS CAMISETAS-1-1 L M MEDELLIN PORTUGAL S TOT TOT – TELA ORIGINAL UD UD-583",
+      "created_at": "2026-09-29T17:05:24-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-583PORTUGALIII2026TIPOPLAYER.png?v=1790778457"
       ],
@@ -1435,7 +2157,20 @@
     {
       "id": 15397445173342,
       "title": "UD-581 TOT España Visitante 2026",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [
+        "Blanco"
+      ],
+      "tags": "BLANCO BOGOTA CAMISETAS CAMISETAS-1-1 ESPAÑA L MEDELLIN TOT TOT – TELA ORIGINAL UD UD-581",
+      "created_at": "2026-09-29T17:05:21-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-581ESPANAII2026TIPOPLAYER.png?v=1790778681"
       ],
@@ -1450,7 +2185,20 @@
     {
       "id": 15397445664862,
       "title": "UD-594 TOT Juventus Local 2027",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [
+        "Blanco"
+      ],
+      "tags": "BLANCO BOGOTA CAMISETAS CAMISETAS-1-1 JUVENTUS L M MEDELLIN S TOT TOT – TELA ORIGINAL UD UD-594 XL",
+      "created_at": "2026-09-29T17:05:44-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-594JUVENTUS2027TIPOPLAYER.png?v=1790777389"
       ],
@@ -1475,7 +2223,20 @@
     {
       "id": 15397445140574,
       "title": "UD-580 TOT Liverpool Visitante 2027",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [
+        "Blanco"
+      ],
+      "tags": "BLANCO BOGOTA CAMISETAS CAMISETAS-1-1 L LIVERPOOL M MEDELLIN S TOT TOT – TELA ORIGINAL UD UD-580",
+      "created_at": "2026-09-29T17:05:19-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-580LIVERPOOLII2027TIPOPLAYER.png?v=1790778706"
       ],
@@ -1500,7 +2261,20 @@
     {
       "id": 15397445107806,
       "title": "UD-579 TOT Liverpool III 2027",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [
+        "Verde"
+      ],
+      "tags": "BOGOTA CAMISETAS CAMISETAS-1-1 L LIVERPOOL M MEDELLIN S TOT TOT – TELA ORIGINAL UD UD-579 VERDE XL",
+      "created_at": "2026-09-29T17:05:17-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-579LIVERPOOLIII2027TIPOPLAYER.png?v=1790778750"
       ],
@@ -1530,7 +2304,21 @@
     {
       "id": 15397444976734,
       "title": "UD-576 TOT Manchester United Portero 2027",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas",
+        "Guantes y Arquero"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro"
+      ],
+      "tags": "BOGOTA CAMISETAS CAMISETAS-1-1 L M MANCHESTER MANCHESTER UNITED MEDELLIN NEGRO S TOT TOT – TELA ORIGINAL UD UD-576 UNITED",
+      "created_at": "2026-09-29T17:05:12-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-576MANCHESTERUNITEDPORTERO2027TIPOPLAYER.png?v=1790778985"
       ],
@@ -1560,7 +2348,20 @@
     {
       "id": 15397444943966,
       "title": "UD-575 TOT Holanda Local 2026",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [
+        "Naranja"
+      ],
+      "tags": "BOGOTA CAMISETAS CAMISETAS-1-1 HOLANDA L M MEDELLIN NARANJA S TOT TOT – TELA ORIGINAL UD UD-575",
+      "created_at": "2026-09-29T17:05:11-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/HOLANDA2026TIPOPLAYER.png?v=1790779016"
       ],
@@ -1585,7 +2386,20 @@
     {
       "id": 15397444878430,
       "title": "UD-574 TOT Alemania Entrenamiento 2027",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [
+        "Blanco"
+      ],
+      "tags": "ALEMANIA BLANCO BOGOTA CAMISETAS CAMISETAS-1-1 L M MEDELLIN S TOT TOT – TELA ORIGINAL UD UD-574 XL",
+      "created_at": "2026-09-29T17:05:09-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-574ALEMANIAENTRENAMIENTO2027TIPOPLAYER.png?v=1790779142"
       ],
@@ -1615,7 +2429,20 @@
     {
       "id": 15397444812894,
       "title": "UD-573 TOT Alemania Visitante 2026",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [
+        "Azul"
+      ],
+      "tags": "ALEMANIA AZUL OSCURO BOGOTA CAMISETAS CAMISETAS-1-1 L M MEDELLIN S TOT TOT – TELA ORIGINAL UD UD-573 XL",
+      "created_at": "2026-09-29T17:05:07-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-573ALEMANIAII2026TIPOPLAYER.png?v=1790779164"
       ],
@@ -1645,7 +2472,20 @@
     {
       "id": 9060432183390,
       "title": "UD-572 TOT Barcelona Dior",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [
+        "Azul"
+      ],
+      "tags": "AZUL OSCURO BARCELONA BOGOTA CAMISETAS CAMISETAS-1-1 L M MEDELLIN S TOT TOT – TELA ORIGINAL UD UD-572 XL",
+      "created_at": "2026-09-28T15:59:55-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/BARCELONA2026EDICIONDIORTIPOPLAYER.png?v=1790635543"
       ],
@@ -1675,7 +2515,20 @@
     {
       "id": 9060432019550,
       "title": "UD-571 TOT Manchester United Dior",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [
+        "Rojo"
+      ],
+      "tags": "BOGOTA CAMISETAS CAMISETAS-1-1 L M MANCHESTER MANCHESTER UNITED MEDELLIN ROJO S TOT TOT – TELA ORIGINAL UD UD-571 UNITED",
+      "created_at": "2026-09-28T15:59:53-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/MANCHESTERUNITED2026EDICIONDIORTIPOPLAYER.png?v=1790635648"
       ],
@@ -1705,7 +2558,20 @@
     {
       "id": 9060431659102,
       "title": "UD-569 TOT Inter de Miami Local 2027",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [
+        "Rosado"
+      ],
+      "tags": "BOGOTA CAMISETAS CAMISETAS-1-1 L M MEDELLIN MIAMI ROSADO S TOT TOT – TELA ORIGINAL UD UD-569 XL",
+      "created_at": "2026-09-28T15:59:50-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/INTERDEMIAMI2027TIPOPLAYER.png?v=1790635786"
       ],
@@ -1736,6 +2602,18 @@
       "id": 9057347797086,
       "title": "CR-175 Canillera Rimo Equipos Panal Varios Adulto",
       "category": "Balones",
+      "categories": [
+        "Balones",
+        "Medias y Protección"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Canilleras"
+      ],
+      "lineas": [],
+      "colors": [],
+      "tags": "16.5*9.5 CM ADULTO BOGOTA CANILLERA CANILLERAS CR-175 EQUIPOS NUEVOS PANAL PROMOCIONES RIMO UNIFORME VARIOS",
+      "created_at": "2026-09-25T16:30:54-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17843251435912_994859.jpg?v=1790371854"
       ],
@@ -1750,7 +2628,20 @@
     {
       "id": 9056811057246,
       "title": "UD-568 TOT PSG Visitante 2027",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [
+        "Blanco"
+      ],
+      "tags": "BLANCO BOGOTA CAMISETAS CAMISETAS-1-1 GERMAIN L M MEDELLIN PARIS PARIS SAINT GERMAIN S SAINT TOT TOT – TELA ORIGINAL UD",
+      "created_at": "2026-09-25T09:17:56-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-568PSGII2027TIPOPLAYER.png?v=1790348106"
       ],
@@ -1765,7 +2656,18 @@
     {
       "id": 9056810958942,
       "title": "UD-567 TOT Barcelona IV 2027",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [],
+      "tags": "BARCELONA BOGOTA CAMISETAS CAMISETAS-1-1 MEDELLIN S TOT TOT – TELA ORIGINAL UD UD-567 VINO TINTO",
+      "created_at": "2026-09-25T09:17:54-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-567BARCELONAIV2027TIPOPLAYER_9eb014b0-0c99-4447-ba91-c68c99ad4d9f.png?v=1790348592"
       ],
@@ -1780,7 +2682,20 @@
     {
       "id": 9056810893406,
       "title": "UD-566 TOT Real Madrid Pre-partido 2027",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [
+        "Verde"
+      ],
+      "tags": "BOGOTA CAMISETAS CAMISETAS-1-1 L M MADRID MEDELLIN REAL REAL MADRID S TOT TOT – TELA ORIGINAL UD UD-566 VERDE",
+      "created_at": "2026-09-25T09:17:52-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-566REALMADRIDPREPARTIDO2027TIPOPLAYER.png?v=1790348153"
       ],
@@ -1810,7 +2725,20 @@
     {
       "id": 9056810729566,
       "title": "UD-564 TOT Real Madrid Louis Vuitton Verde",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [
+        "Verde"
+      ],
+      "tags": "BOGOTA CAMISETAS CAMISETAS-1-1 L LV MADRID MEDELLIN REAL REAL MADRID TOT TOT – TELA ORIGINAL UD UD-564 VERDE OSCURO",
+      "created_at": "2026-09-25T09:17:49-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-564REALMADRIDLOUISVUITTONVERDETIPOPLAYER.png?v=1790348217"
       ],
@@ -1825,7 +2753,21 @@
     {
       "id": 15468844482654,
       "title": "UD-621 TOT Arsenal Concepto Verde 2027",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [
+        "Verde"
+      ],
+      "tags": "ARSENAL BOGOTA CAMISETAS CAMISETAS-1-1 L M MEDELLIN S TOT TOT – TELA ORIGINAL UD UD-621 UNIFORME DUKE VERDE XL",
+      "created_at": "2026-10-20T13:33:37-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-621ARSENALCONCEPTOVERDE2027TIPOPLAYER.png?v=1792538671"
       ],
@@ -1855,7 +2797,20 @@
     {
       "id": 15397445042270,
       "title": "UD-577 TOT PSG Dior 2026",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [
+        "Azul"
+      ],
+      "tags": "AZUL BOGOTA CAMISETAS CAMISETAS-1-1 GERMAIN L M MEDELLIN PARIS PARIS SAINT GERMAIN S SAINT TOT TOT – TELA ORIGINAL UD",
+      "created_at": "2026-09-29T17:05:14-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/PSG2026EDICIONDIORTIPOPLAYER.png?v=1790954576"
       ],
@@ -1885,7 +2840,21 @@
     {
       "id": 9056810172510,
       "title": "UD-558 TOT Francia Local 2026 Buzo",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas",
+        "Chaquetas y Buzos"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [
+        "Azul"
+      ],
+      "tags": "AZUL OSCURO BOGOTA CAMISETAS CAMISETAS-1-1 FRANCIA MEDELLIN TOT TOT – TELA ORIGINAL UD UD-558",
+      "created_at": "2026-09-25T09:17:37-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-558FRANCIA2026BUZOTIPOPLAYER.png?v=1790348383"
       ],
@@ -1900,7 +2869,23 @@
     {
       "id": 9056809877598,
       "title": "UD-555 TOT Santos 2012 Buzo RETRO",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas",
+        "Chaquetas y Buzos"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Camisas 1.1"
+      ],
+      "lineas": [
+        "Retro"
+      ],
+      "colors": [
+        "Blanco"
+      ],
+      "tags": "BLANCO BOGOTA CAMISETAS CAMISETAS-1-1 L M MEDELLIN S SANTOS TOT TOT – TELA ORIGINAL UD UD-555 XL",
+      "created_at": "2026-09-25T09:17:31-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-555SANTOS2012BUZOTIPOPLAYER.png?v=1790348469"
       ],
@@ -1935,7 +2920,21 @@
     {
       "id": 9056809779294,
       "title": "UD-554 TOT Bayern Munchen Local 2027 Buzo",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas",
+        "Chaquetas y Buzos"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [
+        "Rojo"
+      ],
+      "tags": "BAYERN BAYERN MUNCHEN BOGOTA CAMISETAS CAMISETAS-1-1 L M MEDELLIN MUNCHEN ROJO S TOT TOT – TELA ORIGINAL UD UD-554",
+      "created_at": "2026-09-25T09:17:29-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-554BAYERNMUNICH2027BUZOTIPOPLAYER.png?v=1790348486"
       ],
@@ -1970,7 +2969,21 @@
     {
       "id": 9056809680990,
       "title": "UD-553 TOT Barcelona Local 2027 Buzo",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas",
+        "Chaquetas y Buzos"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [
+        "Rojo"
+      ],
+      "tags": "BARCELONA BOGOTA CAMISETAS CAMISETAS-1-1 MEDELLIN ROJO TOT TOT – TELA ORIGINAL UD UD-553",
+      "created_at": "2026-09-25T09:17:27-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-553BARCELONA2027BUZOTIPOPLAYER.png?v=1790348521"
       ],
@@ -1986,6 +2999,19 @@
       "id": 7784559575134,
       "title": "CRN-011 Balon James Rodríguez #5",
       "category": "Balones",
+      "categories": [
+        "Balones"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Balones"
+      ],
+      "lineas": [],
+      "colors": [
+        "Verde"
+      ],
+      "tags": "#5 BALON BOGOTA CRN-011 JAMES NUEVOS ST UNIFORME VERDE",
+      "created_at": "2026-09-21T08:43:19-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17896578739378_972983.jpg?v=1789998202"
       ],
@@ -2001,6 +3027,19 @@
       "id": 7778012659806,
       "title": "CRN-008 Balon Luis Diaz #5",
       "category": "Balones",
+      "categories": [
+        "Balones"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Balones"
+      ],
+      "lineas": [],
+      "colors": [
+        "Rojo"
+      ],
+      "tags": "#5 BALON BOGOTA CRN-008 DIAZ LUIS NUEVOS ROJO ST UNIFORME",
+      "created_at": "2026-09-18T18:04:38-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRN-006BALONLUISDIAZ.png?v=1791224477"
       ],
@@ -2016,6 +3055,20 @@
       "id": 7778011873374,
       "title": "CRN-009 Balon Haaland #5",
       "category": "Balones",
+      "categories": [
+        "Balones"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Balones"
+      ],
+      "lineas": [],
+      "colors": [
+        "Azul",
+        "Celeste"
+      ],
+      "tags": "#5 AZUL BALON BOGOTA CELESTE CRN-009 HAALAND NUEVOS ST UNIFORME",
+      "created_at": "2026-09-18T18:04:32-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRN-006BALONHAALAND.png?v=1791224488"
       ],
@@ -2031,6 +3084,19 @@
       "id": 7778010595422,
       "title": "CRN-012 Balon Lamine Yamal #5",
       "category": "Balones",
+      "categories": [
+        "Balones"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Balones"
+      ],
+      "lineas": [],
+      "colors": [
+        "Rojo"
+      ],
+      "tags": "#5 BALON BOGOTA CRN-012 LAMINE NUEVOS ROJO ST UNIFORME YAMAL",
+      "created_at": "2026-09-18T18:04:20-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRN-006BALONLAMINEYAMAL.png?v=1791224514"
       ],
@@ -2045,7 +3111,18 @@
     {
       "id": 7771888320606,
       "title": "CR-039 Aguja para Balon Plateado",
-      "category": "Ropa de Ejercicio",
+      "category": "Balones",
+      "categories": [
+        "Balones"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Balones"
+      ],
+      "lineas": [],
+      "colors": [],
+      "tags": "AGUJA BALON BOGOTA CR-039 NUEVOS PARA PLATEADO PROMOCIONES ST UNIFORME",
+      "created_at": "2026-09-15T10:20:08-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/517965_4562_17605517966376.jpg?v=1789485608"
       ],
@@ -2061,6 +3138,20 @@
       "id": 7771888156766,
       "title": "CR-176 Canillera Rimo Jugador Panal Varios Adulto",
       "category": "Balones",
+      "categories": [
+        "Balones",
+        "Medias y Protección"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Canilleras"
+      ],
+      "lineas": [
+        "Versión Jugador"
+      ],
+      "colors": [],
+      "tags": "16.5*9.5 CM ADULTO BOGOTA CANILLERA CR-176 JUGADOR NUEVOS PANAL PROMOCIONES RIMO UNIFORME VARIOS",
+      "created_at": "2026-09-15T10:20:03-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17770663407904_177906.jpg?v=1789485603"
       ],
@@ -2075,7 +3166,20 @@
     {
       "id": 9056810696798,
       "title": "UD-563 TOT Real Madrid Louis Vuitton Negro",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro"
+      ],
+      "tags": "BOGOTA CAMISETAS CAMISETAS-1-1 L LV M MADRID MEDELLIN NEGRO REAL REAL MADRID S TOT TOT – TELA ORIGINAL UD",
+      "created_at": "2026-09-25T09:17:47-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-563REALMADRIDLOUISVUITTONNEGROTIPOPLAYER.png?v=1790348239"
       ],
@@ -2106,6 +3210,19 @@
       "id": 7771844542558,
       "title": "CR-131 Balon de Entrenamiento Santa Fe #5",
       "category": "Balones",
+      "categories": [
+        "Balones"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Balones"
+      ],
+      "lineas": [],
+      "colors": [
+        "Blanco"
+      ],
+      "tags": "#5 BALON BALONES BLANCO BOGOTA CR-131 DE ENTRENAMIENTO FE NUEVOS SANTA ST UNIFORME",
+      "created_at": "2026-09-15T09:49:36-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CR-131SANTAFE.png?v=1789486427"
       ],
@@ -2121,6 +3238,19 @@
       "id": 7771844509790,
       "title": "CR-128 Balon de Entrenamiento Millonarios #5",
       "category": "Balones",
+      "categories": [
+        "Balones"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Balones"
+      ],
+      "lineas": [],
+      "colors": [
+        "Blanco"
+      ],
+      "tags": "#5 BALON BALONES BLANCO BOGOTA CR-128 DE MILLONARIOS NUEVOS ST UNIFORME",
+      "created_at": "2026-09-15T09:49:30-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CR-128.png?v=1789486445"
       ],
@@ -2136,6 +3266,19 @@
       "id": 7771844444254,
       "title": "CR-115 Balon de Entrenamiento America #5",
       "category": "Balones",
+      "categories": [
+        "Balones"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Balones"
+      ],
+      "lineas": [],
+      "colors": [
+        "Blanco"
+      ],
+      "tags": "#5 AMERICA BALON BALONES BLANCO BOGOTA CR-115 DE ENTRENAMIENTO NUEVOS ST UNIFORME",
+      "created_at": "2026-09-15T09:49:24-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17884698648164_835249.jpg?v=1789483764"
       ],
@@ -2150,7 +3293,21 @@
     {
       "id": 15468844515422,
       "title": "UD-622 TOT Arsenal Campeon 2026 Edición Especial",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [
+        "Rojo"
+      ],
+      "tags": "ARSENAL BOGOTA CAMISETAS CAMISETAS-1-1 L M MEDELLIN ROJO S TOT TOT – TELA ORIGINAL UD UD-622 UNIFORME DUKE XL",
+      "created_at": "2026-10-20T13:33:39-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-622ARSENALCAMPEON2026EDICIONESPECIALTIPOPLAYER.png?v=1792538725"
       ],
@@ -2181,6 +3338,19 @@
       "id": 7771844411486,
       "title": "CR-117 Balon de Entrenamiento Barcelona #5",
       "category": "Balones",
+      "categories": [
+        "Balones"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Balones"
+      ],
+      "lineas": [],
+      "colors": [
+        "Blanco"
+      ],
+      "tags": "#5 BALON BALONES BARCELONA BLANCO BOGOTA CR-117 DE ENTRENAMIENTO NUEVOS ST UNIFORME",
+      "created_at": "2026-09-15T09:49:18-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17884705733346_249491.jpg?v=1789483758"
       ],
@@ -2195,7 +3365,21 @@
     {
       "id": 15468844449886,
       "title": "UD-620 TOT PSG Concepto Azul 2027",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [
+        "Azul"
+      ],
+      "tags": "AZUL BOGOTA CAMISETAS CAMISETAS-1-1 GERMAIN L M MEDELLIN PARIS PARIS SAINT GERMAIN S SAINT TOT TOT – TELA ORIGINAL UD",
+      "created_at": "2026-10-20T13:33:35-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-620PSGCONCEPTOAZUL2027TIPOPLAYER.png?v=1792538630"
       ],
@@ -2225,7 +3409,21 @@
     {
       "id": 15397445075038,
       "title": "UD-578 TOT Arsenal Portero 2027",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas",
+        "Guantes y Arquero"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [
+        "Gris"
+      ],
+      "tags": "ARSENAL BOGOTA CAMISETAS CAMISETAS-1-1 GRIS L M MEDELLIN S TOT TOT – TELA ORIGINAL UD UD-578 XL",
+      "created_at": "2026-09-29T17:05:16-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/ARSENALPORTERO2027TIPOPLAYER.png?v=1790778784"
       ],
@@ -2255,7 +3453,22 @@
     {
       "id": 7759419244638,
       "title": "UD-535 TGB Flamengo Local 2027",
-      "category": "UNIFORME TELA GALLETA BORDADO",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes",
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke"
+      ],
+      "lineas": [],
+      "colors": [
+        "Rojo",
+        "Naranja"
+      ],
+      "tags": "BOGOTA FLAMENGO M MEDELLIN PROMO 25K NARANJA ROJO S TGB TGB – TELA GALLETA BORDADO UD UD-535 UNIFORME DUKE UNIFORME TELA GALLETA BORDADO UNIFORMES DUKE",
+      "created_at": "2026-09-04T16:36:35-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-535FLAMENGO2027.png?v=1788563334"
       ],
@@ -2270,7 +3483,22 @@
     {
       "id": 7758793375838,
       "title": "UD-544 TGB Racing Concepto 2027",
-      "category": "UNIFORME TELA GALLETA BORDADO",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke"
+      ],
+      "lineas": [],
+      "colors": [
+        "Azul",
+        "Celeste",
+        "Naranja"
+      ],
+      "tags": "AZUL CELESTE BOGOTA M MEDELLIN PROMO 25K NARANJA RACING S TGB – TELA GALLETA BORDADO UD UD-544 UNIFORME DUKE UNIFORME TELA GALLETA BORDADO UNIFORMES DUKE",
+      "created_at": "2026-09-03T11:19:43-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-544RACINGCONCEPTO2027.png?v=1788563376"
       ],
@@ -2290,7 +3518,22 @@
     {
       "id": 7758793211998,
       "title": "UD-542 TGB Atletico Independiente Local 2026",
-      "category": "UNIFORME TELA GALLETA BORDADO",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes",
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke"
+      ],
+      "lineas": [],
+      "colors": [
+        "Rojo",
+        "Naranja"
+      ],
+      "tags": "ATLETICO ATLETICO INDEPENDIENTE BOGOTA INDEPENDIENTE L M MEDELLIN PROMO 25K NARANJA ROJO S TGB – TELA GALLETA BORDADO UD UD-542 UNIFORME DUKE UNIFORME TELA GALLETA BORDADO",
+      "created_at": "2026-09-03T11:19:40-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-542INDEPENDIENTE2026.png?v=1788563414"
       ],
@@ -2315,7 +3558,20 @@
     {
       "id": 15397445599326,
       "title": "UD-592 TOT PSG Visitante 2027",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro"
+      ],
+      "tags": "BOGOTA CAMISETAS CAMISETAS-1-1 GERMAIN L M MEDELLIN NEGRO PARIS PARIS SAINT GERMAIN S SAINT TOT TOT – TELA ORIGINAL UD",
+      "created_at": "2026-09-29T17:05:40-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/PSGIII2026TIPOPLAYER.png?v=1790777439"
       ],
@@ -2345,7 +3601,22 @@
     {
       "id": 7758793146462,
       "title": "UD-541 TGB Al Nassr Local 2026",
-      "category": "UNIFORME TELA GALLETA BORDADO",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes",
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke"
+      ],
+      "lineas": [],
+      "colors": [
+        "Amarillo",
+        "Naranja"
+      ],
+      "tags": "AL AL NASSR AMARILLO BOGOTA MEDELLIN NASSR PROMO 25K NARANJA S TGB – TELA GALLETA BORDADO TRB UD UD-541 UNIFORME DUKE UNIFORME TELA GALLETA BORDADO UNIFORMES DUKE",
+      "created_at": "2026-09-03T11:19:38-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-541ALNASSR2026.png?v=1788563429"
       ],
@@ -2360,7 +3631,20 @@
     {
       "id": 7756047286366,
       "title": "UD-532 TOT Barcelona Visitante 2027",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro"
+      ],
+      "tags": "BARCELONA BOGOTA CAMISETAS CAMISETAS-1-1 L MEDELLIN NEGRO TOT TOT – TELA ORIGINAL UD UD-532",
+      "created_at": "2026-09-01T12:39:01-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-532BARCELONA2027IICAMISA1.1.png?v=1788557812"
       ],
@@ -2375,7 +3659,22 @@
     {
       "id": 7738138001502,
       "title": "RD-062 Pantaloneta con Licra Larga Nike",
-      "category": "Ropa de Ejercicio",
+      "category": "Pantalonetas",
+      "categories": [
+        "Pantalonetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Ropa Deportiva"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Verde",
+        "Gris"
+      ],
+      "tags": "229 [S] BOGOTA CON LARGA LICRA M M [S] MEDELLIN NEGRO NIKE PANTALONETA PANTALONETA CON LICRA LARGA NIKE RD RD-062 ROPA",
+      "created_at": "2026-08-17T09:09:26-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CR-062VERDE.png?v=1787849342",
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-062GRISOSCURO.png?v=1787851260",
@@ -2427,7 +3726,20 @@
     {
       "id": 7738137968734,
       "title": "RD-061 Licra Larga de Compresion Nike",
-      "category": "Ropa de Ejercicio",
+      "category": "Pantalonetas",
+      "categories": [
+        "Pantalonetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Ropa Deportiva"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro"
+      ],
+      "tags": "219 [S] BOGOTA COMPRESION DE LARGA LICRA LICRA LARGA DE COMPRESION NIKE M M [S] MEDELLIN NEGRO NIKE RD RD-061 ROPA",
+      "created_at": "2026-08-17T09:09:25-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-061.png?v=1787672468"
       ],
@@ -2442,7 +3754,22 @@
     {
       "id": 7738135445598,
       "title": "RD-034 Pantaloneta Nike",
-      "category": "Ropa de Ejercicio",
+      "category": "Pantalonetas",
+      "categories": [
+        "Pantalonetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Ropa Deportiva"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Azul",
+        "Celeste"
+      ],
+      "tags": "1103 [TR S] BOGOTA M M [S] MEDELLIN NEGRO NIKE PANTALONETA PANTALONETA NIKE RD RD-034 ROPA ROPA DE EJERCICIO ROPA DUKE",
+      "created_at": "2026-08-17T09:08:31-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-034AZULCELESTE.png?v=1787938957",
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-034GRISOSCURO.png?v=1787938956",
@@ -2469,7 +3796,21 @@
     {
       "id": 7738135412830,
       "title": "RD-033 Pantaloneta Nike",
-      "category": "Ropa de Ejercicio",
+      "category": "Pantalonetas",
+      "categories": [
+        "Pantalonetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Ropa Deportiva"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Gris"
+      ],
+      "tags": "1 [TR S] BOGOTA M M [S] MEDELLIN NEGRO NIKE PANTALONETA PANTALONETA NIKE RD RD-033 ROPA ROPA DE EJERCICIO ROPA DUKE",
+      "created_at": "2026-08-17T09:08:29-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-033AZUL.png?v=1787938880",
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-033GRIS.png?v=1787938880",
@@ -2496,7 +3837,21 @@
     {
       "id": 7738135380062,
       "title": "RD-032 Pantaloneta Under Armour",
-      "category": "Ropa de Ejercicio",
+      "category": "Pantalonetas",
+      "categories": [
+        "Pantalonetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Ropa Deportiva"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Gris"
+      ],
+      "tags": "2 [TR S] ARMOUR BOGOTA M M [S] MEDELLIN NEGRO PANTALONETA PANTALONETA UNDER ARMOUR RD RD-032 ROPA ROPA DE EJERCICIO ROPA DUKE UNDER",
+      "created_at": "2026-08-17T09:08:28-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-032NEGRO.png?v=1787849986",
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-032GRISCLARO.png?v=1787849987"
@@ -2512,7 +3867,22 @@
     {
       "id": 7732812513374,
       "title": "UD-514 TRB Fluminense Local 2027",
-      "category": "UNIFORME TELA ROMBO BORDADO",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes",
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke"
+      ],
+      "lineas": [],
+      "colors": [
+        "Verde",
+        "Naranja"
+      ],
+      "tags": "BOGOTA M PROMO 25K NARANJA S UD-514 UNIFORME DUKE VERDE",
+      "created_at": "2026-08-11T17:06:51-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-514FLUMINENSE2027.png?v=1786542932"
       ],
@@ -2532,7 +3902,22 @@
     {
       "id": 7732812447838,
       "title": "UD-513 TGB Palmeiras Local 2027",
-      "category": "UNIFORME TELA ROMBO BORDADO",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes",
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke"
+      ],
+      "lineas": [],
+      "colors": [
+        "Verde",
+        "Naranja"
+      ],
+      "tags": "BOGOTA L PROMO 25K NARANJA UD-513 UNIFORME DUKE VERDE",
+      "created_at": "2026-08-11T17:06:49-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-513PALMEIRAS2027.png?v=1786542948"
       ],
@@ -2547,7 +3932,21 @@
     {
       "id": 7732812087390,
       "title": "UD-509 TGB Inter de Milán Total 90",
-      "category": "UNIFORME TELA ROMBO BORDADO",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke"
+      ],
+      "lineas": [],
+      "colors": [
+        "Azul",
+        "Naranja"
+      ],
+      "tags": "AZUL OSCURO BOGOTA INTER L PROMO 25K NARANJA UD-509 UNIFORME DUKE",
+      "created_at": "2026-08-11T17:06:34-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-509INTERDEMILANTOTAL90.png?v=1786543034"
       ],
@@ -2562,7 +3961,24 @@
     {
       "id": 7731897204830,
       "title": "UD-528 TLB Ajax Visitante 2027",
-      "category": "UNIFORME TELA LISA BORDADO",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes",
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke",
+        "Promociones",
+        "Promoción Verde"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Verde"
+      ],
+      "tags": "AJAX BOGOTA MEDELLIN NEGRO PROMO 22K VERDE TLB TLB – TELA LISA BORDADO UD UD-528 UNIFORME DUKE UNIFORME TELA LISA BORDADO XL",
+      "created_at": "2026-08-10T18:45:39-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-528AJAXII2027.png?v=1786459730"
       ],
@@ -2577,7 +3993,24 @@
     {
       "id": 7731897008222,
       "title": "UD-523 TLB Manchester City Visitante 2027",
-      "category": "UNIFORME TELA LISA BORDADO",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes",
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke",
+        "Promociones",
+        "Promoción Verde"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Verde"
+      ],
+      "tags": "BOGOTA CITY MANCHESTER MANCHESTER CITY MEDELLIN NEGRO PROMO 22K VERDE TLB TLB – TELA LISA BORDADO UD UD-523 UNIFORME DUKE UNIFORME TELA LISA BORDADO XL",
+      "created_at": "2026-08-10T18:45:32-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-523MANCHESTERCITYII2027.png?v=1786459802"
       ],
@@ -2592,7 +4025,22 @@
     {
       "id": 7731896975454,
       "title": "UD-522 TLB Barcelona III 2027",
-      "category": "UNIFORME TELA LISA BORDADO",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke",
+        "Promociones",
+        "Promoción Verde"
+      ],
+      "lineas": [],
+      "colors": [
+        "Verde"
+      ],
+      "tags": "BARCELONA BOGOTA L MEDELLIN PROMO 22K VERDE TLB TLB – TELA LISA BORDADO UD UD-522 UNIFORME DUKE UNIFORME TELA LISA BORDADO VERDE",
+      "created_at": "2026-08-10T18:45:30-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-522BARCELONACONCEPTO2027.png?v=1786459831"
       ],
@@ -2607,7 +4055,24 @@
     {
       "id": 7731896811614,
       "title": "UD-517 TLB Arsenal Visitante 2027",
-      "category": "UNIFORME TELA LISA BORDADO",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes",
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke",
+        "Promociones",
+        "Promoción Verde"
+      ],
+      "lineas": [],
+      "colors": [
+        "Azul",
+        "Verde"
+      ],
+      "tags": "ARSENAL AZUL OSCURO BOGOTA MEDELLIN PROMO 22K VERDE TLB TLB – TELA LISA BORDADO UD UD-517 UNIFORME DUKE UNIFORME TELA LISA BORDADO XL",
+      "created_at": "2026-08-10T18:45:22-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-517ARSENALII2027.png?v=1786459920"
       ],
@@ -2622,7 +4087,20 @@
     {
       "id": 7761075699806,
       "title": "UD-545 TOT Inter de Miami III 2027",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [
+        "Blanco"
+      ],
+      "tags": "BLANCO BOGOTA CAMISETAS CAMISETAS-1-1 L M MEDELLIN MIAMI S TOB TOB – TELA ORIGINAL BORDADO UD UD-545",
+      "created_at": "2026-09-07T19:25:40-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/INTERDEMIAMIIII2027TIPOPLAYER.png?v=1788899411"
       ],
@@ -2647,7 +4125,24 @@
     {
       "id": 7731896778846,
       "title": "UD-516 TLB Arsenal Local 2027",
-      "category": "UNIFORME TELA LISA BORDADO",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes",
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke",
+        "Promociones",
+        "Promoción Verde"
+      ],
+      "lineas": [],
+      "colors": [
+        "Rojo",
+        "Verde"
+      ],
+      "tags": "ARSENAL BOGOTA L MEDELLIN PROMO 22K VERDE ROJO TLB TLB – TELA LISA BORDADO UD UD-516 UNIFORME DUKE UNIFORME TELA LISA BORDADO XL",
+      "created_at": "2026-08-10T18:45:21-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-516ARSENAL2027.png?v=1786459935"
       ],
@@ -2667,7 +4162,22 @@
     {
       "id": 7721897033822,
       "title": "UD-493 TRB Palmeiras Local 2027",
-      "category": "UNIFORME TELA ROMBO BORDADO",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes",
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke"
+      ],
+      "lineas": [],
+      "colors": [
+        "Verde",
+        "Naranja"
+      ],
+      "tags": "BOGOTA L MEDELLIN PALMEIRAS PROMO 25K NARANJA TRB TRB – TELA ROMBO BORDADO UD UD-493 UNIFORME DUKE UNIFORME TELA ROMBO BORDADO VERDE",
+      "created_at": "2026-08-03T09:49:10-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/PALMEIRAS2027.png?v=1785794884"
       ],
@@ -2682,7 +4192,18 @@
     {
       "id": 7719998947422,
       "title": "CR-242 Balon de Entrenamiento Nacional #5",
-      "category": "Producto terminado",
+      "category": "Balones",
+      "categories": [
+        "Balones"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Balones"
+      ],
+      "lineas": [],
+      "colors": [],
+      "tags": "BALONES BOGOTA ST",
+      "created_at": "2026-07-31T14:51:37-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CR-242NACIONAL.png?v=1788878487"
       ],
@@ -2697,7 +4218,18 @@
     {
       "id": 7719994785886,
       "title": "CRN-005 Balon Trionda Portugal #5",
-      "category": "Producto terminado",
+      "category": "Balones",
+      "categories": [
+        "Balones"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Balones"
+      ],
+      "lineas": [],
+      "colors": [],
+      "tags": "BALONES BOGOTA ST",
+      "created_at": "2026-07-31T14:47:59-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRN-005.png?v=1785594370"
       ],
@@ -2712,7 +4244,18 @@
     {
       "id": 7719988101214,
       "title": "CRN-006 Balon Trionda Mundial #2",
-      "category": "Producto terminado",
+      "category": "Balones",
+      "categories": [
+        "Balones"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Balones"
+      ],
+      "lineas": [],
+      "colors": [],
+      "tags": "BALONES BOGOTA ST",
+      "created_at": "2026-07-31T14:41:08-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRN-003CRN-004TRIONDA.png?v=1786554134"
       ],
@@ -2727,7 +4270,20 @@
     {
       "id": 7664603332702,
       "title": "RD-030 Camiseta Under Armour",
-      "category": "Ropa de Ejercicio",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Ropa Deportiva"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro"
+      ],
+      "tags": "860 TR M ARMOUR BOGOTA CAMISETA CAMISETA UNDER ARMOUR MEDELLIN NEGRO RD RD-030 ROPA ROPA DE EJERCICIO ROPA DUKE UNDER XL",
+      "created_at": "2026-06-03T12:48:20-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-030MENTA.png?v=1780613244",
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-030NEGRO.png?v=1780613244",
@@ -2750,7 +4306,23 @@
     {
       "id": 7771837235294,
       "title": "CRU-066 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Uniformes Personalizados",
+        "Promoción Azul"
+      ],
+      "lineas": [],
+      "colors": [
+        "Blanco",
+        "Azul"
+      ],
+      "tags": "BLANCO BOGOTA CRU-066 L NUEVOS PERSONALIZABLE PROMO 15K AZUL TR UNIFORME UNIFORME PERSONALIZABLE",
+      "created_at": "2026-09-15T09:19:03-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-066_c9e82ae6-79ee-4e88-a612-86aad8f59c3b.png?v=1793392233"
       ],
@@ -2780,7 +4352,21 @@
     {
       "id": 7664603299934,
       "title": "RD-029 Camiseta Nike",
-      "category": "Ropa de Ejercicio",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Ropa Deportiva"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Gris"
+      ],
+      "tags": "859 TR M BOGOTA CAMISETA CAMISETA NIKE MEDELLIN NEGRO NIKE RD RD-029 ROPA ROPA DE EJERCICIO ROPA DUKE",
+      "created_at": "2026-06-03T12:48:19-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-029NEGRO.png?v=1780613301",
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-029BLANCO.png?v=1780613301",
@@ -2813,7 +4399,20 @@
     {
       "id": 7664603234398,
       "title": "RD-027 Camiseta Adidas",
-      "category": "Ropa de Ejercicio",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Ropa Deportiva"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro"
+      ],
+      "tags": "857 TR M ADIDAS BOGOTA CAMISETA CAMISETA ADIDAS MEDELLIN NEGRO RD RD-027 ROPA ROPA DE EJERCICIO ROPA DUKE",
+      "created_at": "2026-06-03T12:48:16-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-027BEIGE_b913e074-be5b-454a-9c64-e5a8e4711960.png?v=1780690292",
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-027VERDEMILITAR.png?v=1780613431",
@@ -2831,7 +4430,20 @@
     {
       "id": 7664603201630,
       "title": "RD-026 Esqueleto Adidas",
-      "category": "Ropa de Ejercicio",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Ropa Deportiva"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro"
+      ],
+      "tags": "856 TR M ADIDAS BOGOTA ESQUELETO ESQUELETO ADIDAS MEDELLIN NEGRO RD RD-026 ROPA ROPA DE EJERCICIO ROPA DUKE",
+      "created_at": "2026-06-03T12:48:14-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-026GRIS.png?v=1780613483",
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-026NEGRO.png?v=1780613482",
@@ -2849,7 +4461,21 @@
     {
       "id": 15397445566558,
       "title": "UD-591 TOT Real Madrid Portero 2027",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas",
+        "Guantes y Arquero"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro"
+      ],
+      "tags": "BOGOTA CAMISETAS CAMISETAS-1-1 L M MADRID MEDELLIN NEGRO REAL REAL MADRID S TOT TOT – TELA ORIGINAL UD UD-591",
+      "created_at": "2026-09-29T17:05:39-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-591REALMADRIDPORTERO2027TIPOPLAYER.png?v=1790777537"
       ],
@@ -2879,7 +4505,20 @@
     {
       "id": 7664603103326,
       "title": "RD-024 Esqueleto Nike",
-      "category": "Ropa de Ejercicio",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Ropa Deportiva"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro"
+      ],
+      "tags": "854 TR M BOGOTA ESQUELETO ESQUELETO NIKE MEDELLIN NEGRO NIKE RD RD-024 ROPA ROPA DE EJERCICIO ROPA DUKE",
+      "created_at": "2026-06-03T12:48:11-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-024NEGRO.png?v=1780613589",
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-024BLANCO.png?v=1780613589",
@@ -2897,7 +4536,21 @@
     {
       "id": 7660117393502,
       "title": "UD-467 TLB Uruguay Visitante 2026",
-      "category": "UNIFORME TELA LISA BORDADO",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes",
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro"
+      ],
+      "tags": "BOGOTA L MEDELLIN NEGRO TLB TLB – TELA LISA BORDADO UD UD-467 UNIFORME DUKE UNIFORME TELA LISA BORDADO URUGUAY",
+      "created_at": "2026-05-29T13:12:40-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-467URUGUAYII2026.png?v=1780155719"
       ],
@@ -2912,7 +4565,20 @@
     {
       "id": 7637191589982,
       "title": "MN-002 Tula Guayera Alemania",
-      "category": "Local Mark",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas",
+        "Accesorios"
+      ],
+      "collections": [
+        "Tulas & Morrales"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro"
+      ],
+      "tags": "ALEMANIA GUAYERA LOCAL MARK MALETINES MEDELLIN MN-002 MUNCHEN NEGRO NUEVOS ST TULA",
+      "created_at": "2026-05-04T11:34:32-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/7414.png?v=1777912413"
       ],
@@ -2927,7 +4593,21 @@
     {
       "id": 7721897295966,
       "title": "UD-500 Bayern Múnich Local 2027",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [
+        "Rojo"
+      ],
+      "tags": "BAYERN BAYERN MUNCHEN BOGOTA CAMISETAS CAMISETAS-1-1 L M MEDELLIN MUNCHEN ROJO S TOT TOT – TELA ORIGINAL UD UD-500",
+      "created_at": "2026-08-03T09:49:22-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/BAYERNMUNICH2027CAMISA1.1.png?v=1785782852"
       ],
@@ -2957,7 +4637,24 @@
     {
       "id": 7635125796958,
       "title": "CR-916 Canillera Mercurial Nike Grande",
-      "category": "Canilleras",
+      "category": "Medias y Protección",
+      "categories": [
+        "Medias y Protección"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Canilleras"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Blanco",
+        "Azul",
+        "Rojo",
+        "Amarillo"
+      ],
+      "tags": "22613.636363636364 AZUL BOGOTA CANILLERA CANILLERA MERCURIAL NIKE CANILLERAS CR CR-916 GRANDE GRANDE AZUL LOCAL MARK MEDELLIN MERCURIAL NEGRO NIKE",
+      "created_at": "2026-04-29T18:02:49-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/8226.png?v=1777904672",
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CR-916BLANCONEGRO.png?v=1777585710",
@@ -2987,7 +4684,21 @@
     {
       "id": 7633744658526,
       "title": "CR-067 Pantalon de Licra IMP",
-      "category": "Licras",
+      "category": "Pantalonetas",
+      "categories": [
+        "Pantalonetas"
+      ],
+      "collections": [
+        "Ropa Deportiva"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Verde",
+        "Naranja"
+      ],
+      "tags": "2XL 3XL articulosdeportivosb.com CR-067 LICRA IMP NEGRO LICRAS NUEVOS OCULTOS PANTALON PROMO PROMO 25K NARANJA PROMO_25K_NARANJA ROPA ROPA CROWER IMP S",
+      "created_at": "2026-04-27T15:54:51-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CR-067-CR-068NEGROVERDE.png?v=1777930248",
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CR-067-CR-068NEGRO.png?v=1777930248"
@@ -3003,7 +4714,23 @@
     {
       "id": 7731896942686,
       "title": "UD-521 TLB Barcelona Concepto II 2027",
-      "category": "UNIFORME TELA LISA BORDADO",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke",
+        "Promociones",
+        "Promoción Verde"
+      ],
+      "lineas": [],
+      "colors": [
+        "Rojo",
+        "Verde"
+      ],
+      "tags": "BARCELONA BOGOTA L M MEDELLIN PROMO 22K VERDE ROJO TLB TLB – TELA LISA BORDADO UD UD-521 UNIFORME DUKE UNIFORME TELA LISA BORDADO XL",
+      "created_at": "2026-08-10T18:45:29-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-521BARCELONACONCEPTO2027_30eae7fd-e76e-4b10-8b55-f7008b03d546.png?v=1794260692"
       ],
@@ -3028,7 +4755,23 @@
     {
       "id": 7631961784414,
       "title": "CRU-072 TR Uniforme Personalizable Azul",
-      "category": "UNIFORME PERSONALIZABLE TELA ROMBO",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Uniformes Personalizados",
+        "Promoción Verde"
+      ],
+      "lineas": [],
+      "colors": [
+        "Azul",
+        "Verde"
+      ],
+      "tags": "AZUL BOGOTA CRU CRU-072 MEDELLIN PERSONALIZABLE PROMO 22K VERDE S TR TR – TELA ROMBO UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE UNIFORME PERSONALIZABLE TELA ROMBO",
+      "created_at": "2026-04-24T11:41:31-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/PERSONALIZABLECRU-072.png?v=1777571487"
       ],
@@ -3043,7 +4786,22 @@
     {
       "id": 7631961718878,
       "title": "CRU-071 TR Uniforme Personalizable Salmon",
-      "category": "UNIFORME PERSONALIZABLE TELA ROMBO",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Uniformes Personalizados",
+        "Promoción Verde"
+      ],
+      "lineas": [],
+      "colors": [
+        "Verde"
+      ],
+      "tags": "BOGOTA CRU CRU-071 MEDELLIN PERSONALIZABLE PROMO 22K VERDE PROMOCIONES S SALMON TR TR – TELA ROMBO UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE UNIFORME PERSONALIZABLE TELA ROMBO",
+      "created_at": "2026-04-24T11:41:29-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/PERSONALIZABLECRU-071.png?v=1777571488"
       ],
@@ -3058,7 +4816,20 @@
     {
       "id": 7631502639198,
       "title": "UD-456 TRB Pantaloneta Chapecoense",
-      "category": "PANTALONETAS",
+      "category": "Pantalonetas",
+      "categories": [
+        "Pantalonetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke"
+      ],
+      "lineas": [],
+      "colors": [
+        "Blanco"
+      ],
+      "tags": "BLANCO BOGOTA CHAPECOENSE L M MEDELLIN PANTALONETA PANTALONETAS PROMOCIONES S TRB TRB – TELA ROMBO BORDADO UD UD-456 UNIFORME DUKE",
+      "created_at": "2026-04-23T21:29:31-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-456CHAPECOENSE2026PANTALONETAVERDE.png?v=1778014201"
       ],
@@ -3088,7 +4859,20 @@
     {
       "id": 15443812548702,
       "title": "UD-616 TOT River Plate 125 Años",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [
+        "Blanco"
+      ],
+      "tags": "AÑOS BLANCO BOGOTA CAMISETAS-1-1 L M MEDELLIN PLATE RIVER RIVER PLATE S TOT TOT – TELA ORIGINAL UD UD-616",
+      "created_at": "2026-10-15T12:48:07-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-616RIVERPLATE125ANOS.png?v=1792105010"
       ],
@@ -3118,7 +4902,25 @@
     {
       "id": 7631134916702,
       "title": "UD-355 TRB Inter de Milán Local 2026 Niño",
-      "category": "Uniforme Duke",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes",
+        "Camisetas"
+      ],
+      "collections": [
+        "Uniformes Duke",
+        "Promociones",
+        "Promoción Azul",
+        "Uniformes Niño"
+      ],
+      "lineas": [
+        "Niño / Infantil"
+      ],
+      "colors": [
+        "Azul"
+      ],
+      "tags": "AZUL INTER MEDELLIN NUEVOS PROMO 15K AZUL TRB UD-355 UNIFORME UNIFORME DUKE UNIFORME NIÑO BORDADO Uniformes Niño",
+      "created_at": "2026-04-23T09:00:46-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-355INTERDEMILAN2026.png?v=1776953731"
       ],
@@ -3148,7 +4950,22 @@
     {
       "id": 7631134851166,
       "title": "CRU-063-2 TR Uniforme Personalizable",
-      "category": "Uniforme Crower",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Promociones",
+        "Promoción Roja",
+        "Uniformes Personalizados"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Rojo"
+      ],
+      "tags": "CRU-063 CRU-063-2 L M MEDELLIN NEGRO NUEVOS OCULTOS PERSONALIZABLE PROMO 20K ROJO S TR UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE",
+      "created_at": "2026-04-23T09:00:45-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-063-2_bee20c19-ad86-4d9d-8343-2942fa3287fd.png?v=1793392318"
       ],
@@ -3168,7 +4985,20 @@
     {
       "id": 7631072231518,
       "title": "CRN-003 Balon Trionda Colombia #5",
-      "category": "Local Mark",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas",
+        "Balones"
+      ],
+      "collections": [
+        "Balones"
+      ],
+      "lineas": [],
+      "colors": [
+        "Amarillo"
+      ],
+      "tags": "#2 #5 AMARILLO BALON BALONES MARK CRN-003 LOCAL MARK MEDELLIN MUNDIAL NUEVOS ST TRICOLOR TRIONDA",
+      "created_at": "2026-04-23T06:52:18-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17728333781773_994756.jpg?v=1776952845"
       ],
@@ -3183,7 +5013,24 @@
     {
       "id": 7631072198750,
       "title": "CR-917 Canillera Mercurial Nike Pequeño",
-      "category": "Canilleras",
+      "category": "Medias y Protección",
+      "categories": [
+        "Medias y Protección"
+      ],
+      "collections": [
+        "Canilleras"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Blanco",
+        "Rojo",
+        "Verde",
+        "Amarillo",
+        "Naranja"
+      ],
+      "tags": "AMARILLO BLANCO CANILLERA CANILLERAS CR-917 LOCAL MARK MEDELLIN MERCURIAL NARANJA NEGRO NIKE NUEVOS PEQUEÑO PORTACANILLERAS ROJO",
+      "created_at": "2026-04-23T06:52:17-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17764400675273_907197.jpg?v=1776952844",
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17764396866929_710514.jpg?v=1776952844",
@@ -3221,7 +5068,22 @@
     {
       "id": 7631072002142,
       "title": "CR-068 Pantalon Termico IMP 506",
-      "category": "Ropa Crower Imp",
+      "category": "Pantalonetas",
+      "categories": [
+        "Pantalonetas"
+      ],
+      "collections": [
+        "Ropa Deportiva"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Verde",
+        "Gris",
+        "Naranja"
+      ],
+      "tags": "2XL 3XL CR-068 GRIS IMP L LICRAS MEDELLIN NEGRO NUEVOS OCULTOS PANTALON PROMO 25K NARANJA ROPA ROPA CROWER IMP",
+      "created_at": "2026-04-23T06:52:10-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CR-067-CR-068NEGROGRIS.png?v=1777930306",
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CR-067-CR-068NEGROVERDE.png?v=1777930248",
@@ -3243,7 +5105,21 @@
     {
       "id": 7630712733790,
       "title": "UD-444 TRB Chapecoense Local 2026",
-      "category": "UNIFORME TELA ROMBO BORDADO",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes",
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke"
+      ],
+      "lineas": [],
+      "colors": [
+        "Verde"
+      ],
+      "tags": "BOGOTA CHAPECOENSE MEDELLIN S TRB TRB – TELA ROMBO BORDADO UD UD-444 UNIFORME DUKE UNIFORME TELA ROMBO BORDADO VERDE",
+      "created_at": "2026-04-22T10:02:00-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-444CHAPECOENSE2026.png?v=1776873465"
       ],
@@ -3258,7 +5134,22 @@
     {
       "id": 7629508870238,
       "title": "UD-410 TRB Racing Local 2026",
-      "category": "Uniforme Tela Rombo Bordado",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes",
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke"
+      ],
+      "lineas": [],
+      "colors": [
+        "Blanco",
+        "Naranja"
+      ],
+      "tags": "BOGOTA DUKE NUEVOS PROMO 25K NARANJA S TRB RACING BLANCO UD-410 UNIFORME UNIFORME DUKE UNIFORME TELA ROMBO BORDADO UNIFORMES",
+      "created_at": "2026-04-20T09:17:24-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-410_RACING_2026.png?v=1777567302"
       ],
@@ -3273,7 +5164,22 @@
     {
       "id": 7629508706398,
       "title": "UD-405 TRB Benfica Local 2026",
-      "category": "Uniforme Tela Rombo Bordado",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes",
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke"
+      ],
+      "lineas": [],
+      "colors": [
+        "Rojo",
+        "Naranja"
+      ],
+      "tags": "BOGOTA DUKE L NUEVOS PROMO 25K NARANJA TRB BENFICA ROJO UD-405 UNIFORME UNIFORME DUKE UNIFORME TELA ROMBO BORDADO UNIFORMES",
+      "created_at": "2026-04-20T09:17:17-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-405_BENFICA_2026.png?v=1777567300"
       ],
@@ -3288,7 +5194,24 @@
     {
       "id": 7631071936606,
       "title": "CR-061 Media Profesional Adidas",
-      "category": "Local Mark",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas",
+        "Medias y Protección"
+      ],
+      "collections": [
+        "Ropa Deportiva",
+        "Medias"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Blanco",
+        "Azul",
+        "Rojo"
+      ],
+      "tags": "10-12 ADIDAS AZUL AZUL OSCURO BLANCO CR-061 LOCAL MARK MEDELLIN MEDIA MEDIAS NEGRO NUEVOS PROFESIONAL PROMOCIONES ROJO",
+      "created_at": "2026-04-23T06:52:07-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17733554851546_397219_fd356df6-a90f-461c-b649-14f489c78557.jpg?v=1776952833",
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17732674189307_101920.jpg?v=1776952832",
@@ -3339,7 +5262,21 @@
     {
       "id": 7629508542558,
       "title": "UD-400 TRB Manchester City III 2026",
-      "category": "Uniforme Tela Rombo Bordado",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke"
+      ],
+      "lineas": [],
+      "colors": [
+        "Gris",
+        "Naranja"
+      ],
+      "tags": "BOGOTA DUKE MANCHESTER CITY GRIS NUEVOS PROMO 25K NARANJA S TRB UD-400 UNIFORME UNIFORME DUKE UNIFORME TELA ROMBO BORDADO UNIFORMES",
+      "created_at": "2026-04-20T09:17:08-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-400_MANCHESTER_CITY_III_2_2026.png?v=1777567304"
       ],
@@ -3354,7 +5291,22 @@
     {
       "id": 7629507952734,
       "title": "UD-384 TRB Racing Local 2026",
-      "category": "Uniforme Tela Rombo Bordado",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes",
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke"
+      ],
+      "lineas": [],
+      "colors": [
+        "Blanco",
+        "Naranja"
+      ],
+      "tags": "BOGOTA DUKE L M NUEVOS PROMO 25K NARANJA S TRB RACING BLANCO UD-384 UNIFORME UNIFORME DUKE UNIFORME TELA ROMBO BORDADO UNIFORMES XL",
+      "created_at": "2026-04-20T09:16:34-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-410_RACING_2026.png?v=1777567302"
       ],
@@ -3369,7 +5321,22 @@
     {
       "id": 7629507657822,
       "title": "UD-375 TRB Inter de Miami III 2026",
-      "category": "Uniforme Tela Rombo Bordado",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke"
+      ],
+      "lineas": [],
+      "colors": [
+        "Azul",
+        "Celeste",
+        "Naranja"
+      ],
+      "tags": "BOGOTA DUKE M MIAMI AZUL CELESTE NUEVOS OCULTOS PROMO 25K NARANJA TRB UD-375 UNIFORME UNIFORME DUKE UNIFORME TELA ROMBO BORDADO UNIFORMES XL",
+      "created_at": "2026-04-20T09:16:20-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-375_INTER_DE_MIAMI_III_2026.png?v=1777567297"
       ],
@@ -3384,7 +5351,26 @@
     {
       "id": 7629507493982,
       "title": "UD-370 TRB Gremio 2000 RETRO",
-      "category": "Uniforme Tela Rombo Bordado",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke",
+        "Promociones",
+        "Promoción Roja"
+      ],
+      "lineas": [
+        "Retro"
+      ],
+      "colors": [
+        "Azul",
+        "Celeste",
+        "Rojo"
+      ],
+      "tags": "BOGOTA DUKE GREMIO AZUL CELESTE L M NUEVOS OCULTOS PROMO 20K ROJO S TRB UD-370 UNIFORME UNIFORME DUKE UNIFORME TELA ROMBO BORDADO UNIFORMES",
+      "created_at": "2026-04-20T09:16:12-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-370_GREMIO_2000.png?v=1777567298"
       ],
@@ -3399,7 +5385,20 @@
     {
       "id": 7761075798110,
       "title": "UD-547 TOT Real Madrid Entrenamiento 2027",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [
+        "Verde"
+      ],
+      "tags": "BOGOTA CAMISETAS CAMISETAS-1-1 L M MADRID MEDELLIN REAL REAL MADRID S TOB TOB – TELA ORIGINAL BORDADO UD UD-547 VERDE MILITAR",
+      "created_at": "2026-09-07T19:25:43-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/REALMADRIDENTRENAMIENTO2027TIPOPLAYER.png?v=1788899441"
       ],
@@ -3429,7 +5428,24 @@
     {
       "id": 7629507330142,
       "title": "UD-365 TRB Racing Local 2026",
-      "category": "Uniforme Tela Rombo Bordado",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes",
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke",
+        "Promociones",
+        "Promoción Roja"
+      ],
+      "lineas": [],
+      "colors": [
+        "Blanco",
+        "Rojo"
+      ],
+      "tags": "BOGOTA DUKE L NUEVOS OCULTOS PROMO PROMO 20K ROJO PROMO_20K_ROJO S TRB RACING BLANCO UD-365 UNIFORME UNIFORME DUKE UNIFORME TELA ROMBO BORDADO UNIFORMES",
+      "created_at": "2026-04-20T09:16:05-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-365_RACING_2026.png?v=1777567301"
       ],
@@ -3444,7 +5460,24 @@
     {
       "id": 7631071903838,
       "title": "CR-060 Media Profesional Nike",
-      "category": "Local Mark",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas",
+        "Medias y Protección"
+      ],
+      "collections": [
+        "Ropa Deportiva",
+        "Medias"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Blanco",
+        "Azul",
+        "Rojo"
+      ],
+      "tags": "10-12 AZUL AZUL OSCURO BLANCO CR-060 LOCAL MARK MEDELLIN MEDIA MEDIAS NEGRO NIKE NUEVOS OCULTOS PROFESIONAL PROMOCIONES",
+      "created_at": "2026-04-23T06:52:05-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17726605460361_374373.jpg?v=1776952830",
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17726605645405_395699.jpg?v=1776952830",
@@ -3495,7 +5528,20 @@
     {
       "id": 7723788533854,
       "title": "UD-503 TOT Millonarios Local 2027",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [
+        "Azul"
+      ],
+      "tags": "AZUL BOGOTA CAMISETAS CAMISETAS-1-1 L M MEDELLIN MILLONARIOS S TOT TOT – TELA ORIGINAL UD UD-503 XL",
+      "created_at": "2026-08-04T19:31:23-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-503CAMISAMILLONARIOS2027CAMISA1.1_d1082516-aa57-4a19-973c-6b03f7b8250e.png?v=1785963560"
       ],
@@ -3530,7 +5576,22 @@
     {
       "id": 7629502480478,
       "title": "UD-317 TGB Arsenal Local 2026",
-      "category": "Uniforme Tela Galleta Bordado TG",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes",
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke"
+      ],
+      "lineas": [],
+      "colors": [
+        "Rojo",
+        "Naranja"
+      ],
+      "tags": "BOGOTA DUKE NUEVOS PROMO 25K NARANJA S TGB ARSENAL ROJO UD-317 UNIFORME UNIFORME DUKE UNIFORME TELA GALLETA BORDADO UNIFORMES",
+      "created_at": "2026-04-20T09:15:02-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-317_ARSENAL_2026.png?v=1777567300"
       ],
@@ -3545,7 +5606,26 @@
     {
       "id": 7629485768798,
       "title": "UD-232 TLB Celtic 1996 RETRO",
-      "category": "Uniforme Tela Lisa Bordado",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke",
+        "Promociones",
+        "Promoción Roja",
+        "Retros"
+      ],
+      "lineas": [
+        "Retro"
+      ],
+      "colors": [
+        "Rojo",
+        "Verde"
+      ],
+      "tags": "BOGOTA CELTIC DUKE L NUEVOS OCULTOS PROMO PROMO 20K ROJO PROMO_20K_ROJO RETRO S TLB UD-232 UNIFORME UNIFORME DUKE",
+      "created_at": "2026-04-20T09:13:38-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-232_CELTIC_FC_1997.png?v=1777567294"
       ],
@@ -3560,7 +5640,26 @@
     {
       "id": 7629485441118,
       "title": "UD-231 TLB Celtic 1994 RETRO",
-      "category": "Uniforme Tela Lisa Bordado",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke",
+        "Promociones",
+        "Promoción Roja",
+        "Retros"
+      ],
+      "lineas": [
+        "Retro"
+      ],
+      "colors": [
+        "Negro",
+        "Rojo"
+      ],
+      "tags": "BOGOTA CELTIC DUKE NEGRO NUEVOS PROMO PROMO 20K ROJO PROMO_20K_ROJO RETRO S TLB UD-231 UNIFORME UNIFORME DUKE UNIFORME TELA LISA BORDADO",
+      "created_at": "2026-04-20T09:13:37-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-231_CELTIC_FC_1996.png?v=1777567300"
       ],
@@ -3575,7 +5674,20 @@
     {
       "id": 15443812483166,
       "title": "UD-615 TOT PSG Dior",
-      "category": "CAMISETAS",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Camisas 1.1"
+      ],
+      "lineas": [],
+      "colors": [
+        "Azul"
+      ],
+      "tags": "AZUL OSCURO BOGOTA CAMISETAS CAMISETAS-1-1 GERMAIN L M MEDELLIN PARIS PARIS SAINT GERMAIN S SAINT TOT TOT – TELA ORIGINAL UD",
+      "created_at": "2026-10-15T12:48:05-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-615PSGDIOR.png?v=1792104981"
       ],
@@ -3605,7 +5717,26 @@
     {
       "id": 7629483966558,
       "title": "UD-224 TLB Corinthians 2008 RETRO",
-      "category": "Uniforme Tela Lisa Bordado",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke",
+        "Promociones",
+        "Promoción Roja",
+        "Retros"
+      ],
+      "lineas": [
+        "Retro"
+      ],
+      "colors": [
+        "Negro",
+        "Rojo"
+      ],
+      "tags": "BOGOTA CORINTHIANS DUKE NEGRO NUEVOS PROMO PROMO 20K ROJO PROMO_20K_ROJO RETRO S TLB UD-224 UNIFORME UNIFORME DUKE UNIFORME TELA LISA BORDADO",
+      "created_at": "2026-04-20T09:13:30-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-_224_CORINTHIANS_2012.png?v=1777569927"
       ],
@@ -3620,7 +5751,25 @@
     {
       "id": 7629466402910,
       "title": "UD-007 TGB Juventus Concepto 2026",
-      "category": "Uniforme Dama Tela Galleta Bordado",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke",
+        "Promociones",
+        "Promoción Roja"
+      ],
+      "lineas": [
+        "Dama / Mujer"
+      ],
+      "colors": [
+        "Negro",
+        "Rojo"
+      ],
+      "tags": "BOGOTA DUKE JUVENTUS NEGRO NUEVOS PROMO PROMO 20K ROJO PROMO_20K_ROJO TGB UD-007 UNIFORME UNIFORME DAMA TELA GALLETA BORDADO UNIFORME DUKE UNIFORMES XL",
+      "created_at": "2026-04-20T09:12:10-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/JUVENTUSCONCEPTO2025.png?v=1788972718"
       ],
@@ -3635,7 +5784,21 @@
     {
       "id": 7629451395166,
       "title": "LM-009 Chaqueta de Colombia Reflectiva",
-      "category": "Ropa de Ejercicio",
+      "category": "Chaquetas y Buzos",
+      "categories": [
+        "Chaquetas y Buzos"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Ropa Deportiva",
+        "Selecciones"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro"
+      ],
+      "tags": "BOGOTA CHAQUETA COLOMBIA LM-009 LOCAL MARK M NUEVOS REFLECTIVA NEGRO ROPA ROPA DE EJERCICIO SELECCIONES",
+      "created_at": "2026-04-20T09:10:55-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/LM-009NEGROREFLECTIVO.png?v=1780666683"
       ],
@@ -3650,7 +5813,22 @@
     {
       "id": 7629450215518,
       "title": "LM-005 Chaqueta de Colombia Rojo Linea Azul",
-      "category": "Ropa de Ejercicio",
+      "category": "Chaquetas y Buzos",
+      "categories": [
+        "Chaquetas y Buzos"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Ropa Deportiva",
+        "Selecciones"
+      ],
+      "lineas": [],
+      "colors": [
+        "Azul",
+        "Rojo"
+      ],
+      "tags": "BOGOTA CHAQUETA COLOMBIA L LM-005 LOCAL MARK NUEVOS ROJO LINEA AZUL ROPA ROPA DE EJERCICIO SELECCIONES",
+      "created_at": "2026-04-20T09:10:50-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/LM-005ROJOAZUL.png?v=1780666760"
       ],
@@ -3665,7 +5843,22 @@
     {
       "id": 7629449822302,
       "title": "LM-004 Chaqueta de Colombia Negro Linea Azul",
-      "category": "Ropa de Ejercicio",
+      "category": "Chaquetas y Buzos",
+      "categories": [
+        "Chaquetas y Buzos"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Ropa Deportiva",
+        "Selecciones"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Azul"
+      ],
+      "tags": "BOGOTA CHAQUETA COLOMBIA LM-004 LOCAL MARK NEGRO LINEA AZUL NUEVOS ROPA ROPA DE EJERCICIO S SELECCIONES",
+      "created_at": "2026-04-20T09:10:48-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/LM-004NEGROAZUL.png?v=1777930491"
       ],
@@ -3680,7 +5873,21 @@
     {
       "id": 7629449101406,
       "title": "LM-002 Chaqueta de Colombia Azul Linea",
-      "category": "Ropa de Ejercicio",
+      "category": "Chaquetas y Buzos",
+      "categories": [
+        "Chaquetas y Buzos"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Ropa Deportiva",
+        "Selecciones"
+      ],
+      "lineas": [],
+      "colors": [
+        "Azul"
+      ],
+      "tags": "AZUL LINEA AZUL BOGOTA CHAQUETA COLOMBIA L LM-002 LOCAL MARK M NUEVOS ROPA ROPA DE EJERCICIO SELECCIONES XL",
+      "created_at": "2026-04-20T09:10:45-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17730691585804_899678.jpg?v=1776694248"
       ],
@@ -3705,7 +5912,23 @@
     {
       "id": 7629427015774,
       "title": "CR-919 Canillera Mercurial Nike Pequeño",
-      "category": "Canilleras",
+      "category": "Medias y Protección",
+      "categories": [
+        "Medias y Protección"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Canilleras"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Blanco",
+        "Azul",
+        "Naranja"
+      ],
+      "tags": "AZUL BLANCO BOGOTA CANILLERA CANILLERAS CON CR-919 LOCAL MARK MERCURIAL NARANJA NEGRO NIKE NUEVOS PEQUENO PORTACANILLERAS",
+      "created_at": "2026-04-20T09:08:57-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CR-919BLANCONARANJA_13f7e462-8d40-4f25-b990-2d1834cb00f4.png?v=1780087147",
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CR-919BLANCO_4be80e12-3060-4edf-aed0-af9512a31d7e.png?v=1780087146",
@@ -3739,7 +5962,22 @@
     {
       "id": 7629423935582,
       "title": "CR-360 Chaqueta de Millonarios",
-      "category": "Ropa de Ejercicio",
+      "category": "Chaquetas y Buzos",
+      "categories": [
+        "Chaquetas y Buzos"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Ropa Deportiva"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Blanco",
+        "Azul"
+      ],
+      "tags": "BOGOTA CHAQUETA CR-360 DE MILLONARIOS AZUL DE MILLONARIOS BLANCO DE MILLONARIOS NEGRO LOCAL MARK M NUEVOS ROPA ROPA DE EJERCICIO",
+      "created_at": "2026-04-20T09:08:43-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17730728597758_470843.jpg?v=1776694126"
       ],
@@ -3779,7 +6017,22 @@
     {
       "id": 7629423050846,
       "title": "CR-240 Balon Nike Total 90 #5",
-      "category": "Balones Mark",
+      "category": "Balones",
+      "categories": [
+        "Balones"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Balones"
+      ],
+      "lineas": [],
+      "colors": [
+        "Azul",
+        "Rojo",
+        "Amarillo"
+      ],
+      "tags": "#5 AMARILLO AZUL BALON BALONES BALONES MARK BOGOTA CR-240 EDICION LOCAL MARK NUEVOS ROJO ST TOTAL",
+      "created_at": "2026-04-20T09:08:39-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17653753585983_756499.jpg?v=1776694122",
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CR-240AZUL.png?v=1788819486",
@@ -3806,7 +6059,22 @@
     {
       "id": 7629422198878,
       "title": "CR-215 Media Tobillera Nike",
-      "category": "Medias",
+      "category": "Medias y Protección",
+      "categories": [
+        "Medias y Protección"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Ropa Deportiva",
+        "Medias"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Blanco"
+      ],
+      "tags": "10-12 BLANCO BOGOTA CR-215 LOCAL MARK MEDIA MEDIAS NEGRO NIKE NUEVOS PROMOCIONES TOBILLERA",
+      "created_at": "2026-04-20T09:08:35-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17727213570622_747687.jpg?v=1776694117",
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CR-215NEGRA_ccde735a-c99c-441f-925d-afe27d6033aa.png?v=1790005543"
@@ -3827,7 +6095,18 @@
     {
       "id": 7629421183070,
       "title": "CR-174 Canillera Rimo Panal Marcas",
-      "category": "Canilleras TOT",
+      "category": "Medias y Protección",
+      "categories": [
+        "Medias y Protección"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Canilleras"
+      ],
+      "lineas": [],
+      "colors": [],
+      "tags": "BOGOTA BRANDS CANILLERA CANILLERAS CR-174 GRANDE LOCAL MARK MARCAS VARIOS NUEVOS PANAL PORTACANILLERAS PROMOCIONES RIMO",
+      "created_at": "2026-04-20T09:08:30-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CR-174.png?v=1777586792"
       ],
@@ -3842,7 +6121,18 @@
     {
       "id": 7629420953694,
       "title": "CR-170 Canillera Orio J Mark Varios Promo",
-      "category": "Canilleras TOT",
+      "category": "Medias y Protección",
+      "categories": [
+        "Medias y Protección"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Canilleras"
+      ],
+      "lineas": [],
+      "colors": [],
+      "tags": "BOGOTA CANILLERA CANILLERAS CM CR-170 J LOCAL MARK MARK NUEVOS ORIO PORTACANILLERAS PROMOCIONES VARIOS PROMO",
+      "created_at": "2026-04-20T09:08:29-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17730931457828_616050.jpg?v=1776694111"
       ],
@@ -3857,7 +6147,18 @@
     {
       "id": 7629420560478,
       "title": "CR-167 Canillera Mini Marcas",
-      "category": "Canilleras TOT",
+      "category": "Medias y Protección",
+      "categories": [
+        "Medias y Protección"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Canilleras"
+      ],
+      "lineas": [],
+      "colors": [],
+      "tags": "10*7CM BOGOTA CANILLERA CANILLERAS CR-167 LOCAL MARK MARCAS VARIOS MINI NUEVOS PORTACANILLERAS PROMOCIONES",
+      "created_at": "2026-04-20T09:08:28-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CR-167.png?v=1777586763"
       ],
@@ -3872,7 +6173,20 @@
     {
       "id": 7629419020382,
       "title": "CR-108 Balon Adidas Tango #5",
-      "category": "Balones Mark",
+      "category": "Balones",
+      "categories": [
+        "Balones"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Balones"
+      ],
+      "lineas": [],
+      "colors": [
+        "Blanco"
+      ],
+      "tags": "#5 ADIDAS BALON BALONES BALONES MARK BLANCO BOGOTA CR-108 LOCAL MARK NUEVOS ST TANGO",
+      "created_at": "2026-04-20T09:08:20-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CR-108_96d59c05-6901-434d-9906-b28c55bfebad.png?v=1789493164"
       ],
@@ -3887,7 +6201,21 @@
     {
       "id": 7629418725470,
       "title": "CR-105 Maletin de Marcas",
-      "category": "Maletines TRT",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas",
+        "Accesorios"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Tulas & Morrales"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro"
+      ],
+      "tags": "BOGOTA CR-105 DE LOCAL MARK MALETIN MALETINES MARCAS MORRAL NEGRO NUEVOS ST TULA",
+      "created_at": "2026-04-20T09:08:18-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CR-105.png?v=1778163180"
       ],
@@ -3902,7 +6230,18 @@
     {
       "id": 7629418266718,
       "title": "CR-079 Sudadera Marcas",
-      "category": "Ropa de Ejercicio",
+      "category": "Chaquetas y Buzos",
+      "categories": [
+        "Chaquetas y Buzos"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Ropa Deportiva"
+      ],
+      "lineas": [],
+      "colors": [],
+      "tags": "BOGOTA CR-079 LOCAL MARK NUEVOS ROPA ROPA DE EJERCICIO SUDADERA MARCAS VARIOS",
+      "created_at": "2026-04-20T09:08:07-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17665914541725_786087.jpg?v=1776694090"
       ],
@@ -3927,7 +6266,23 @@
     {
       "id": 7629417709662,
       "title": "CRUF-019 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Uniformes Personalizados",
+        "Promoción Azul"
+      ],
+      "lineas": [],
+      "colors": [
+        "Blanco",
+        "Azul"
+      ],
+      "tags": "BOGOTA CROWER CRUF-019 NUEVOS PERSONALIZABLE PERSONALIZABLE BLANCO PROMO PROMO 15K AZUL PROMO_15K_AZUL S TR UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE UNIFORME PERSONALIZABLE TELA ROMBO",
+      "created_at": "2026-04-20T09:01:32-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRUF-019_3dcc309a-b9e9-4d67-b30d-d9fb76499e14.png?v=1793392336"
       ],
@@ -3942,7 +6297,22 @@
     {
       "id": 7629417676894,
       "title": "CRUF-018 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Uniformes Personalizados",
+        "Promoción Azul"
+      ],
+      "lineas": [],
+      "colors": [
+        "Azul"
+      ],
+      "tags": "BOGOTA CROWER CRUF-018 NUEVOS PERSONALIZABLE PERSONALIZABLE AZUL REY PROMO PROMO 15K AZUL PROMO_15K_AZUL S TR UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE UNIFORME PERSONALIZABLE TELA ROMBO",
+      "created_at": "2026-04-20T09:01:30-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRUF-018_5794753f-2c38-4b4e-aad9-8bee75cee428.png?v=1793392353"
       ],
@@ -3957,7 +6327,23 @@
     {
       "id": 7629417644126,
       "title": "CRUF-017 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Uniformes Personalizados",
+        "Promoción Azul"
+      ],
+      "lineas": [],
+      "colors": [
+        "Blanco",
+        "Azul"
+      ],
+      "tags": "BOGOTA CROWER CRUF-017 L NUEVOS PERSONALIZABLE PERSONALIZABLE BLANCO PROMO PROMO 15K AZUL PROMO_15K_AZUL TR UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE UNIFORME PERSONALIZABLE TELA ROMBO",
+      "created_at": "2026-04-20T09:01:29-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRUF-017_1d8511e7-6968-4bd7-800c-9d42b6caea5d.png?v=1793392378"
       ],
@@ -3972,7 +6358,23 @@
     {
       "id": 7629417447518,
       "title": "CRUF-008 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Uniformes Personalizados",
+        "Promoción Azul"
+      ],
+      "lineas": [],
+      "colors": [
+        "Blanco",
+        "Azul"
+      ],
+      "tags": "BOGOTA CROWER CRUF-008 NUEVOS PERSONALIZABLE PERSONALIZABLE BLANCO PROMO PROMO 15K AZUL PROMO_15K_AZUL S TR UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE UNIFORME PERSONALIZABLE TELA ROMBO",
+      "created_at": "2026-04-20T09:01:18-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRUF-008_6b3bdb91-aa7f-4ed7-84b3-9b07438cac1f.png?v=1793392547"
       ],
@@ -3987,7 +6389,22 @@
     {
       "id": 7629417414750,
       "title": "CRUF-006 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Uniformes Personalizados",
+        "Promoción Azul"
+      ],
+      "lineas": [],
+      "colors": [
+        "Azul"
+      ],
+      "tags": "BOGOTA CROWER CRUF-006 L NUEVOS PERSONALIZABLE PERSONALIZABLE AZUL REY PROMO PROMO 15K AZUL PROMO_15K_AZUL TR UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE UNIFORME PERSONALIZABLE TELA ROMBO",
+      "created_at": "2026-04-20T09:01:17-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRUF-006_1b085f4b-d9bf-4d4a-8dcb-66830e9a5e53.png?v=1793392572"
       ],
@@ -4002,7 +6419,22 @@
     {
       "id": 7629417316446,
       "title": "CRUF-004 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Uniformes Personalizados",
+        "Promoción Azul"
+      ],
+      "lineas": [],
+      "colors": [
+        "Azul"
+      ],
+      "tags": "BOGOTA CROWER CRUF-004 L M NUEVOS PERSONALIZABLE PERSONALIZABLE AZUL REY PROMO PROMO 15K AZUL PROMO_15K_AZUL S TR UNIFORME UNIFORME CROWER",
+      "created_at": "2026-04-20T09:01:14-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRUF-004_3adb18a6-918b-48bf-bf77-989d39cb59a1.png?v=1793392598"
       ],
@@ -4027,7 +6459,23 @@
     {
       "id": 7629417283678,
       "title": "CRUF-003 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Uniformes Personalizados",
+        "Promoción Azul"
+      ],
+      "lineas": [],
+      "colors": [
+        "Blanco",
+        "Azul"
+      ],
+      "tags": "BOGOTA CROWER CRUF-003 M NUEVOS PERSONALIZABLE PERSONALIZABLE BLANCO PROMO PROMO 15K AZUL PROMO_15K_AZUL TR UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE UNIFORME PERSONALIZABLE TELA ROMBO",
+      "created_at": "2026-04-20T09:01:12-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRUF-003_c5255ec4-cee8-4035-9a8a-19cf7516b796.png?v=1793392670"
       ],
@@ -4042,7 +6490,22 @@
     {
       "id": 7629417021534,
       "title": "CRU-078 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Uniformes Personalizados",
+        "Promoción Azul"
+      ],
+      "lineas": [],
+      "colors": [
+        "Azul"
+      ],
+      "tags": "BOGOTA CROWER CRU-078 NUEVOS PERSONALIZABLE PERSONALIZABLE AZUL PROMO 15K AZUL TR UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE UNIFORME PERSONALIZABLE TELA ROMBO UNIFORMES XL",
+      "created_at": "2026-04-20T09:00:59-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/PERSONALIZABLECRU-078_34298521-8f32-48ec-a432-26a57582223b.png?v=1777573012"
       ],
@@ -4057,7 +6520,22 @@
     {
       "id": 7629416988766,
       "title": "CRU-077 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Uniformes Personalizados",
+        "Promoción Verde"
+      ],
+      "lineas": [],
+      "colors": [
+        "Verde"
+      ],
+      "tags": "BOGOTA CROWER CRU-077 NUEVOS PERSONALIZABLE PROMO 22K VERDE S TR UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE UNIFORME PERSONALIZABLE TELA ROMBO UNIFORMES VERDE LIMON",
+      "created_at": "2026-04-20T09:00:57-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/PERSONALIZABLECRU-077_d3caa978-a2ca-4bcf-a192-0979b0aa7a77.png?v=1777573041"
       ],
@@ -4072,7 +6550,23 @@
     {
       "id": 7629416923230,
       "title": "CRU-070 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Uniformes Personalizados",
+        "Promoción Verde"
+      ],
+      "lineas": [],
+      "colors": [
+        "Verde",
+        "Gris"
+      ],
+      "tags": "BOGOTA CROWER CRU-070 GRIS OSCURO M NUEVOS PERSONALIZABLE PROMO 22K VERDE TR UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE UNIFORME PERSONALIZABLE TELA ROMBO UNIFORMES",
+      "created_at": "2026-04-20T09:00:53-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/PERSONALIZABLECRU-070_bfe107c3-e556-4023-97ee-37e94933e7db.png?v=1777571488"
       ],
@@ -4087,7 +6581,23 @@
     {
       "id": 7629416890462,
       "title": "CRU-069 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Uniformes Personalizados",
+        "Promoción Verde"
+      ],
+      "lineas": [],
+      "colors": [
+        "Blanco",
+        "Verde"
+      ],
+      "tags": "BOGOTA CROWER CRU-069 NUEVOS PERSONALIZABLE PERSONALIZABLE BLANCO PROMO 22K VERDE S TR UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE UNIFORME PERSONALIZABLE TELA ROMBO UNIFORMES",
+      "created_at": "2026-04-20T09:00:51-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/PERSONALIZABLECRU-069.png?v=1777571488"
       ],
@@ -4102,7 +6612,23 @@
     {
       "id": 7629416726622,
       "title": "CRU-065 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Promociones",
+        "Promoción Roja",
+        "Uniformes Personalizados"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Azul",
+        "Rojo"
+      ],
+      "tags": "articulosdeportivosb.com CROWER CRU-065 L M NUEVOS OCULTOS PERSONALIZABLE PERSONALIZABLE AZUL PERSONALIZABLE NEGRO PROMO PROMO 20K ROJO PROMO_20K_ROJO S TR",
+      "created_at": "2026-04-20T09:00:44-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-065_1f8b77a2-6991-46b0-90cf-ecd33dbae1ba.png?v=1793392776"
       ],
@@ -4117,7 +6643,23 @@
     {
       "id": 7629416693854,
       "title": "CRU-064 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Promociones",
+        "Uniformes Personalizados",
+        "Promoción Azul"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Azul",
+        "Rojo"
+      ],
+      "tags": "articulosdeportivosb.com CROWER CRU-064 L M NUEVOS OCULTOS PERSONALIZABLE PERSONALIZABLE NEGRO PERSONALIZABLE ROJO PROMO PROMO 15K AZUL PROMO_20K_ROJO S TR",
+      "created_at": "2026-04-20T09:00:42-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-064_0ef3cead-01da-4c7b-8ca3-c3368ce07a6f.png?v=1793392802"
       ],
@@ -4137,7 +6679,23 @@
     {
       "id": 7629416628318,
       "title": "CRU-062 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Uniformes Personalizados",
+        "Promoción Azul"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Azul"
+      ],
+      "tags": "BOGOTA CROWER CRU-062 M NUEVOS OCULTOS PERSONALIZABLE PERSONALIZABLE NEGRO PROMO PROMO 15K AZUL PROMO_20K_ROJO TR UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE",
+      "created_at": "2026-04-20T09:00:40-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-062_4a4e9205-c168-4699-b42d-561d9c39d686.png?v=1793392837"
       ],
@@ -4162,7 +6720,23 @@
     {
       "id": 7629416595550,
       "title": "CRU-061 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Promoción Roja",
+        "Uniformes Personalizados"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Rojo"
+      ],
+      "tags": "BOGOTA CROWER CRU-061 NUEVOS PERSONALIZABLE PERSONALIZABLE NEGRO PROMO PROMO 20K ROJO PROMO_20K_ROJO TR UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE UNIFORME PERSONALIZABLE TELA ROMBO UNIFORMES",
+      "created_at": "2026-04-20T09:00:38-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-061_1c181c1d-28a5-4d2e-8ea3-5d2aa156a452.png?v=1793392890"
       ],
@@ -4182,7 +6756,23 @@
     {
       "id": 7629416562782,
       "title": "CRU-060 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Uniformes Personalizados",
+        "Promoción Azul"
+      ],
+      "lineas": [],
+      "colors": [
+        "Blanco",
+        "Azul"
+      ],
+      "tags": "BOGOTA CROWER CRU-060 NUEVOS OCULTOS PERSONALIZABLE PERSONALIZABLE BLANCO PROMO PROMO 15K AZUL PROMO_20K_ROJO S TR UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE",
+      "created_at": "2026-04-20T09:00:37-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-060_0c26cd2f-24e0-42e2-b81e-6cbd1d3f7d96.png?v=1793392910"
       ],
@@ -4207,7 +6797,23 @@
     {
       "id": 7629416497246,
       "title": "CRU-059 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Promoción Roja",
+        "Uniformes Personalizados"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Rojo"
+      ],
+      "tags": "BOGOTA CROWER CRU-059 NUEVOS OCULTOS PERSONALIZABLE PERSONALIZABLE NEGRO PROMO PROMO 20K ROJO PROMO_20K_ROJO S TR UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE",
+      "created_at": "2026-04-20T09:00:35-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-059_474d3ccd-7e62-456c-8352-c74132678ee3.png?v=1793392946"
       ],
@@ -4227,7 +6833,23 @@
     {
       "id": 7629416431710,
       "title": "CRU-057 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Uniformes Personalizados",
+        "Promoción Azul"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Azul"
+      ],
+      "tags": "BOGOTA CROWER CRU-057 NUEVOS PERSONALIZABLE PERSONALIZABLE NEGRO PROMO PROMO 15K AZUL PROMO_20K_ROJO S TR UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE UNIFORME PERSONALIZABLE TELA ROMBO",
+      "created_at": "2026-04-20T09:00:32-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-057_a6cd45b1-36a8-48d4-a442-d8a7c99c2179.png?v=1793392967"
       ],
@@ -4252,7 +6874,23 @@
     {
       "id": 7629416398942,
       "title": "CRU-056 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Promoción Roja",
+        "Uniformes Personalizados"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Rojo"
+      ],
+      "tags": "BOGOTA CROWER CRU-056 NUEVOS PERSONALIZABLE PERSONALIZABLE NEGRO PROMO PROMO 20K ROJO PROMO_20K_ROJO S TR UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE UNIFORME PERSONALIZABLE TELA ROMBO",
+      "created_at": "2026-04-20T09:00:30-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-056_1560baef-d2cc-43a9-b410-62921b924d43.png?v=1793392991"
       ],
@@ -4282,7 +6920,23 @@
     {
       "id": 7629416366174,
       "title": "CRU-055 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Uniformes Personalizados",
+        "Promoción Azul"
+      ],
+      "lineas": [],
+      "colors": [
+        "Azul",
+        "Gris"
+      ],
+      "tags": "BOGOTA CROWER CRU-055 L NUEVOS OCULTOS PERSONALIZABLE PERSONALIZABLE GRIS PROMO PROMO 15K AZUL PROMO_20K_ROJO TR UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE",
+      "created_at": "2026-04-20T09:00:29-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-055_7854ef36-aa2a-457d-a8fd-57cee8bd20c0.png?v=1793393023"
       ],
@@ -4302,7 +6956,23 @@
     {
       "id": 7629416333406,
       "title": "CRU-054 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Promoción Roja",
+        "Uniformes Personalizados"
+      ],
+      "lineas": [],
+      "colors": [
+        "Rojo",
+        "Gris"
+      ],
+      "tags": "BOGOTA CROWER CRU-054 L M NUEVOS OCULTOS PERSONALIZABLE PERSONALIZABLE GRIS PROMO PROMO 20K ROJO PROMO_20K_ROJO S TR UNIFORME",
+      "created_at": "2026-04-20T09:00:27-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-054_c7784a9a-6a32-4d47-a54b-abf5eec9712f.png?v=1793393043"
       ],
@@ -4327,7 +6997,22 @@
     {
       "id": 7629416300638,
       "title": "CRU-053 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Uniformes Personalizados",
+        "Promoción Azul"
+      ],
+      "lineas": [],
+      "colors": [
+        "Azul"
+      ],
+      "tags": "BOGOTA CROWER CRU-053 NUEVOS PERSONALIZABLE PERSONALIZABLE AZUL PROMO PROMO 15K AZUL PROMO_20K_ROJO TR UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE UNIFORME PERSONALIZABLE TELA ROMBO UNIFORMES",
+      "created_at": "2026-04-20T09:00:25-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-053_f5b38b3b-59fc-4a19-8f66-fd40a70bfcf7.png?v=1793393063"
       ],
@@ -4347,7 +7032,23 @@
     {
       "id": 7629416267870,
       "title": "CRU-052 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Promoción Roja",
+        "Uniformes Personalizados"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Rojo"
+      ],
+      "tags": "BOGOTA CROWER CRU-052 L M NUEVOS OCULTOS PERSONALIZABLE PERSONALIZABLE NEGRO PROMO PROMO 20K ROJO PROMO_20K_ROJO S TR UNIFORME",
+      "created_at": "2026-04-20T09:00:23-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-052_ac557ea8-5d98-4f56-a237-60e50cac22d1.png?v=1793393082"
       ],
@@ -4382,7 +7083,23 @@
     {
       "id": 7629416235102,
       "title": "CRU-051 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Uniformes Personalizados",
+        "Promoción Azul"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Azul"
+      ],
+      "tags": "BOGOTA CROWER CRU-051 L NUEVOS OCULTOS PERSONALIZABLE PERSONALIZABLE NEGRO PROMO PROMO 15K AZUL PROMO_20K_ROJO S TR UNIFORME UNIFORME CROWER",
+      "created_at": "2026-04-20T09:00:22-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-051_bd13e6e1-481f-4ac0-89e7-8a973a019c2b.png?v=1793393101"
       ],
@@ -4407,7 +7124,23 @@
     {
       "id": 7629416169566,
       "title": "CRU-049 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Uniformes Personalizados",
+        "Promoción Azul"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Azul"
+      ],
+      "tags": "BOGOTA CROWER CRU-049 L M NUEVOS OCULTOS PERSONALIZABLE PERSONALIZABLE NEGRO PROMO PROMO 15K AZUL PROMO_20K_ROJO TR UNIFORME UNIFORME CROWER",
+      "created_at": "2026-04-20T09:00:18-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-049_bbb563fb-1c3b-407b-ad88-8440f4eb9635.png?v=1793393123"
       ],
@@ -4432,7 +7165,23 @@
     {
       "id": 7629416136798,
       "title": "CRU-048 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Uniformes Personalizados",
+        "Promoción Azul"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Azul"
+      ],
+      "tags": "BOGOTA CROWER CRU-048 L NUEVOS OCULTOS PERSONALIZABLE PERSONALIZABLE NEGRO PROMO PROMO 15K AZUL PROMO_20K_ROJO TR UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE",
+      "created_at": "2026-04-20T09:00:16-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-048_43f200a6-0a24-44cf-bdc0-d9f33bda1fe2.png?v=1796934904"
       ],
@@ -4452,7 +7201,23 @@
     {
       "id": 7629416104030,
       "title": "CRU-047 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Promoción Roja",
+        "Uniformes Personalizados"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Rojo"
+      ],
+      "tags": "BOGOTA CROWER CRU-047 L M NUEVOS OCULTOS PERSONALIZABLE PERSONALIZABLE NEGRO PROMO PROMO 20K ROJO PROMO_20K_ROJO TR UNIFORME UNIFORME CROWER",
+      "created_at": "2026-04-20T09:00:15-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-047_789cae03-4c2f-46be-9ebf-4d417ec1579c.png?v=1793393176"
       ],
@@ -4467,7 +7232,22 @@
     {
       "id": 7629416071262,
       "title": "CRU-046 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Uniformes Personalizados",
+        "Promoción Azul"
+      ],
+      "lineas": [],
+      "colors": [
+        "Azul"
+      ],
+      "tags": "BOGOTA CROWER CRU-046 NUEVOS PERSONALIZABLE PERSONALIZABLE AZUL PROMO PROMO 15K AZUL PROMO_20K_ROJO TR UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE UNIFORME PERSONALIZABLE TELA ROMBO UNIFORMES",
+      "created_at": "2026-04-20T09:00:13-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-046_cd65f9f4-484e-4180-98fe-a7b500729c35.png?v=1793393199"
       ],
@@ -4492,7 +7272,23 @@
     {
       "id": 7629416038494,
       "title": "CRU-045 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Promoción Roja",
+        "Uniformes Personalizados"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Rojo"
+      ],
+      "tags": "BOGOTA CROWER CRU-045 M NUEVOS OCULTOS PERSONALIZABLE PERSONALIZABLE NEGRO PROMO PROMO 20K ROJO PROMO_20K_ROJO S TR UNIFORME UNIFORME CROWER",
+      "created_at": "2026-04-20T09:00:11-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-045_5bf1cc57-b2f2-499c-aee7-11695af108b9.png?v=1793393225"
       ],
@@ -4507,7 +7303,23 @@
     {
       "id": 7629416005726,
       "title": "CRU-044 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Promoción Roja",
+        "Uniformes Personalizados"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Rojo"
+      ],
+      "tags": "BOGOTA CROWER CRU-044 NUEVOS PERSONALIZABLE PERSONALIZABLE NEGRO PROMO PROMO 20K ROJO PROMO_20K_ROJO TR UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE UNIFORME PERSONALIZABLE TELA ROMBO UNIFORMES",
+      "created_at": "2026-04-20T09:00:10-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-044_04e2bebd-f5e9-4b93-9b30-1c4673e59492.png?v=1793393245"
       ],
@@ -4527,7 +7339,23 @@
     {
       "id": 7629415972958,
       "title": "CRU-043 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Uniformes Personalizados",
+        "Promoción Azul"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Azul"
+      ],
+      "tags": "BOGOTA CROWER CRU-043 NUEVOS PERSONALIZABLE PERSONALIZABLE NEGRO PROMO PROMO 15K AZUL PROMO_20K_ROJO TR UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE UNIFORME PERSONALIZABLE TELA ROMBO UNIFORMES",
+      "created_at": "2026-04-20T09:00:08-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-043_b31778ed-e453-41ce-aed4-ddae373acef0.png?v=1793393263"
       ],
@@ -4547,7 +7375,23 @@
     {
       "id": 7629415940190,
       "title": "CRU-042 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Promoción Roja",
+        "Uniformes Personalizados"
+      ],
+      "lineas": [],
+      "colors": [
+        "Blanco",
+        "Rojo"
+      ],
+      "tags": "BOGOTA CROWER CRU-042 L NUEVOS OCULTOS PERSONALIZABLE PERSONALIZABLE BLANCO PROMO PROMO 20K ROJO PROMO_20K_ROJO S TR UNIFORME UNIFORME CROWER",
+      "created_at": "2026-04-20T09:00:06-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-042_dc6527c3-55c9-420a-a14a-76f3ead83800.png?v=1793393294"
       ],
@@ -4572,7 +7416,23 @@
     {
       "id": 7629415907422,
       "title": "CRU-041 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Uniformes Personalizados",
+        "Promoción Azul"
+      ],
+      "lineas": [],
+      "colors": [
+        "Blanco",
+        "Azul"
+      ],
+      "tags": "BOGOTA CROWER CRU-041 L NUEVOS OCULTOS PERSONALIZABLE PERSONALIZABLE BLANCO PROMO PROMO 15K AZUL PROMO_20K_ROJO TR UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE",
+      "created_at": "2026-04-20T09:00:05-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-041_7f37ad77-3630-44fa-bb67-b8e68b0f0003.png?v=1793393335"
       ],
@@ -4597,7 +7457,23 @@
     {
       "id": 7629415874654,
       "title": "CRU-040 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Uniformes Personalizados",
+        "Promoción Azul"
+      ],
+      "lineas": [],
+      "colors": [
+        "Blanco",
+        "Azul"
+      ],
+      "tags": "BOGOTA CROWER CRU-040 L NUEVOS OCULTOS PERSONALIZABLE PERSONALIZABLE BLANCO PROMO PROMO 15K AZUL PROMO_20K_ROJO TR UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE",
+      "created_at": "2026-04-20T09:00:03-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-040_cfe7ddd0-fe20-41d1-ad40-9e330c04a38d.png?v=1793393348"
       ],
@@ -4627,7 +7503,23 @@
     {
       "id": 7629415841886,
       "title": "CRU-039 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Promoción Roja",
+        "Uniformes Personalizados"
+      ],
+      "lineas": [],
+      "colors": [
+        "Blanco",
+        "Rojo"
+      ],
+      "tags": "BOGOTA CROWER CRU-039 L NUEVOS PERSONALIZABLE PERSONALIZABLE BLANCO PROMO PROMO 20K ROJO PROMO_20K_ROJO TR UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE UNIFORME PERSONALIZABLE TELA ROMBO",
+      "created_at": "2026-04-20T09:00:01-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-039_8365a3fe-7fbe-40a4-8425-d3e1ee9d251d.png?v=1793393360"
       ],
@@ -4652,7 +7544,23 @@
     {
       "id": 7629415809118,
       "title": "CRU-038 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Promoción Roja",
+        "Uniformes Personalizados"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Rojo"
+      ],
+      "tags": "BOGOTA CROWER CRU-038 L M NUEVOS OCULTOS PERSONALIZABLE PERSONALIZABLE NEGRO PROMO PROMO 20K ROJO PROMO_20K_ROJO TR UNIFORME UNIFORME CROWER",
+      "created_at": "2026-04-20T09:00:00-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-038_ce3ead04-2ffc-46ef-8530-8e869d31fb61.png?v=1793393372"
       ],
@@ -4667,7 +7575,23 @@
     {
       "id": 7629415776350,
       "title": "CRU-037 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Uniformes Personalizados",
+        "Promoción Azul"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Azul"
+      ],
+      "tags": "BOGOTA CROWER CRU-037 NUEVOS OCULTOS PERSONALIZABLE PERSONALIZABLE NEGRO PROMO PROMO 15K AZUL PROMO_20K_ROJO S TR UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE",
+      "created_at": "2026-04-20T08:59:58-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-037_1e48ae90-f5f4-48b1-ab4b-006c545f215b.png?v=1793393385"
       ],
@@ -4687,7 +7611,23 @@
     {
       "id": 7629415743582,
       "title": "CRU-036 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Uniformes Personalizados",
+        "Promoción Azul"
+      ],
+      "lineas": [],
+      "colors": [
+        "Blanco",
+        "Azul"
+      ],
+      "tags": "BOGOTA CROWER CRU-036 NUEVOS PERSONALIZABLE PERSONALIZABLE BLANCO PROMO PROMO 15K AZUL PROMO_20K_ROJO TR UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE UNIFORME PERSONALIZABLE TELA ROMBO UNIFORMES",
+      "created_at": "2026-04-20T08:59:57-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-036_0895a140-d435-4514-ab26-711e54bad558.png?v=1793393501"
       ],
@@ -4712,7 +7652,23 @@
     {
       "id": 7629415710814,
       "title": "CRU-035 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Uniformes Personalizados",
+        "Promoción Azul"
+      ],
+      "lineas": [],
+      "colors": [
+        "Blanco",
+        "Azul"
+      ],
+      "tags": "BOGOTA CROWER CRU-035 NUEVOS OCULTOS PERSONALIZABLE PERSONALIZABLE BLANCO PROMO PROMO 15K AZUL PROMO_20K_ROJO S TR UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE",
+      "created_at": "2026-04-20T08:59:55-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-035_45dcfa82-cd79-4203-8531-5de68dd52dec.png?v=1793393514"
       ],
@@ -4737,7 +7693,23 @@
     {
       "id": 7629415678046,
       "title": "CRU-034 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Uniformes Personalizados",
+        "Promoción Azul"
+      ],
+      "lineas": [],
+      "colors": [
+        "Blanco",
+        "Azul"
+      ],
+      "tags": "BOGOTA CROWER CRU-034 L M NUEVOS PERSONALIZABLE PERSONALIZABLE BLANCO PROMO PROMO 15K AZUL PROMO_20K_ROJO S TR UNIFORME UNIFORME CROWER",
+      "created_at": "2026-04-20T08:59:53-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-034_2600a232-39da-476c-887d-c70cfebb2852.png?v=1793393534"
       ],
@@ -4757,7 +7729,23 @@
     {
       "id": 7629415645278,
       "title": "CRU-033 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Uniformes Personalizados",
+        "Promoción Azul"
+      ],
+      "lineas": [],
+      "colors": [
+        "Blanco",
+        "Azul"
+      ],
+      "tags": "BOGOTA CROWER CRU-033 M NUEVOS OCULTOS PERSONALIZABLE PERSONALIZABLE BLANCO PROMO PROMO 15K AZUL PROMO_20K_ROJO TR UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE",
+      "created_at": "2026-04-20T08:59:51-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-033_5f4d2214-51bd-4070-807b-d744604e1e9d.png?v=1793393574"
       ],
@@ -4782,7 +7770,23 @@
     {
       "id": 7629415612510,
       "title": "CRU-032 TR Uniforme Personalizable",
-      "category": "Uniforme Personalizable Tela Rombo",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Promociones",
+        "Promoción Roja",
+        "Uniformes Personalizados"
+      ],
+      "lineas": [],
+      "colors": [
+        "Blanco",
+        "Rojo"
+      ],
+      "tags": "BOGOTA CROWER CRU-032 M NUEVOS PERSONALIZABLE PERSONALIZABLE BLANCO PROMO PROMO 20K ROJO PROMO_20K_ROJO S TR UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE",
+      "created_at": "2026-04-20T08:59:49-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-032_66557620-f24b-434b-9b0d-703c3023bcea.png?v=1793393587"
       ],
@@ -4807,7 +7811,21 @@
     {
       "id": 7580262269022,
       "title": "CRN-001 Balon Trionda Argentina #5",
-      "category": "Balones Mark",
+      "category": "Balones",
+      "categories": [
+        "Balones"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Selecciones",
+        "Balones"
+      ],
+      "lineas": [],
+      "colors": [
+        "Blanco"
+      ],
+      "tags": "ARGENTINA BALON BALONES BALONES MARK BLANCO BOGOTA CRN-001 LOCAL MARK NUEVOS SELECCIONES ST TRIONDA",
+      "created_at": "2026-03-02T08:49:52-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17721284857340_382180.jpg?v=1776694144"
       ],
@@ -4822,7 +7840,21 @@
     {
       "id": 7580262236254,
       "title": "CRN-002 Balon Trionda Alemania #5",
-      "category": "Balones Mark",
+      "category": "Balones",
+      "categories": [
+        "Balones"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Selecciones",
+        "Balones"
+      ],
+      "lineas": [],
+      "colors": [
+        "Blanco"
+      ],
+      "tags": "ALEMANIA BALON BALONES BALONES MARK BLANCO BOGOTA CRN-002 LOCAL MARK NUEVOS SELECCIONES ST TRIONDA",
+      "created_at": "2026-03-02T08:49:51-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17721279968174_747625.jpg?v=1776694145"
       ],
@@ -4837,7 +7869,21 @@
     {
       "id": 7738135609438,
       "title": "RD-039 Sudadera Nike",
-      "category": "Ropa de Ejercicio",
+      "category": "Chaquetas y Buzos",
+      "categories": [
+        "Chaquetas y Buzos"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Ropa Deportiva"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Gris"
+      ],
+      "tags": "760 [S] BOGOTA M M [S] MEDELLIN NEGRO NIKE RD RD-039 ROPA ROPA DE EJERCICIO ROPA DUKE SUDADERA SUDADERA NIKE",
+      "created_at": "2026-08-17T09:08:42-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-039NEGRO.png?v=1787775825",
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-039GRISOSCURO.png?v=1787775825",
@@ -4874,7 +7920,20 @@
     {
       "id": 7738135642206,
       "title": "RD-040 Sudadera Nike",
-      "category": "Ropa de Ejercicio",
+      "category": "Chaquetas y Buzos",
+      "categories": [
+        "Chaquetas y Buzos"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Ropa Deportiva"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro"
+      ],
+      "tags": "801 [S] BOGOTA M M [S] MEDELLIN NEGRO NIKE RD RD-040 ROPA ROPA DE EJERCICIO ROPA DUKE SUDADERA SUDADERA NIKE",
+      "created_at": "2026-08-17T09:08:45-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-040BEIGE_18fbf9ae-d12d-4788-b4d9-96be0fbe1d5b.png?v=1787869418",
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-040NEGRO_d846f7cb-7062-40cd-983f-e9fbbaa37049.png?v=1787869418",
@@ -4892,7 +7951,20 @@
     {
       "id": 7664603168862,
       "title": "RD-025 Esqueleto Adidas",
-      "category": "Ropa de Ejercicio",
+      "category": "Camisetas",
+      "categories": [
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Ropa Deportiva"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro"
+      ],
+      "tags": "855 TR M ADIDAS BOGOTA ESQUELETO ESQUELETO ADIDAS MEDELLIN NEGRO RD RD-025 ROPA ROPA DE EJERCICIO ROPA DUKE",
+      "created_at": "2026-06-03T12:48:12-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-025BLANCO.png?v=1780613530",
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-025BLANCO2.png?v=1780613531",
