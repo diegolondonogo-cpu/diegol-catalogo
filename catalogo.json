@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T17:25:04.267Z",
-  "total": 208,
+  "updated_at": "2026-12-14T18:52:30.440Z",
+  "total": 207,
   "collections": [
     "Balones",
     "Camisas 1.1",
@@ -2622,34 +2622,6 @@
           "label": "16.5*9.5 CM",
           "talla": "16.5*9.5 CM",
           "color": null
-        }
-      ]
-    },
-    {
-      "id": 9056811057246,
-      "title": "UD-568 TOT PSG Visitante 2027",
-      "category": "Camisetas",
-      "categories": [
-        "Camisetas"
-      ],
-      "collections": [
-        "Los Mejores Uniformes B",
-        "Camisas 1.1"
-      ],
-      "lineas": [],
-      "colors": [
-        "Blanco"
-      ],
-      "tags": "BLANCO BOGOTA CAMISETAS CAMISETAS-1-1 GERMAIN L M MEDELLIN PARIS PARIS SAINT GERMAIN S SAINT TOT TOT – TELA ORIGINAL UD",
-      "created_at": "2026-09-25T09:17:56-05:00",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-568PSGII2027TIPOPLAYER.png?v=1790348106"
-      ],
-      "variants": [
-        {
-          "label": "M / BLANCO",
-          "talla": "M",
-          "color": "BLANCO"
         }
       ]
     },
