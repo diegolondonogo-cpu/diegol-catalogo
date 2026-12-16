@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T14:40:03.573Z",
-  "total": 205,
+  "updated_at": "2026-12-16T16:09:47.324Z",
+  "total": 206,
   "collections": [
     "Balones",
     "Camisas 1.1",
@@ -20,6 +20,32 @@
     "Uniformes Personalizados"
   ],
   "products": [
+    {
+      "id": 7629428523102,
+      "title": "CRN-004 Balon Trionda Mundial #5",
+      "category": "Balones",
+      "categories": [
+        "Balones"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Balones"
+      ],
+      "lineas": [],
+      "colors": [],
+      "tags": "#5 BALON BALONES BALONES MARK BOGOTA CRN-004 LOCAL MARK MUNDIAL NUEVOS ST TRICOLOR TRIONDA",
+      "created_at": "2026-04-20T09:09:05-05:00",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/534281_4562_17612557173046.jpg?v=1776694147"
+      ],
+      "variants": [
+        {
+          "label": "TRICOLOR",
+          "talla": "TRICOLOR",
+          "color": null
+        }
+      ]
+    },
     {
       "id": 7629424427102,
       "title": "CR-361 Chaqueta de Nacional",
@@ -1226,7 +1252,7 @@
         "Rojo",
         "Naranja"
       ],
-      "tags": "BOGOTA L M MEDELLIN MILAN PROMO 25K NARANJA ROJO TGB TGB – TELA GALLETA BORDADO UD UD-629 UNIFORME DUKE UNIFORME TELA GALLETA BORDADO XL",
+      "tags": "BOGOTA L M MEDELLIN MILAN PROMO 25K NARANJA ROJO TGB TGB – TELA GALLETA BORDADO UD UD-629 UNIFORME DUKE UNIFORME TELA GALLETA BORDADO",
       "created_at": "2026-11-25T14:01:31-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-629MILANLOCAL2027.png?v=1795707837"
@@ -1240,11 +1266,6 @@
         {
           "label": "L / ROJO",
           "talla": "L",
-          "color": "ROJO"
-        },
-        {
-          "label": "XL / ROJO",
-          "talla": "XL",
           "color": "ROJO"
         }
       ]
@@ -5008,10 +5029,9 @@
       ],
       "lineas": [],
       "colors": [
-        "Verde",
-        "Naranja"
+        "Verde"
       ],
-      "tags": "BOGOTA CHAPECOENSE MEDELLIN PROMO 25K NARANJA S TRB TRB – TELA ROMBO BORDADO UD UD-444 UNIFORME DUKE UNIFORME TELA ROMBO BORDADO VERDE",
+      "tags": "BOGOTA CHAPECOENSE MEDELLIN S TRB TRB – TELA ROMBO BORDADO UD UD-444 UNIFORME DUKE UNIFORME TELA ROMBO BORDADO VERDE",
       "created_at": "2026-04-22T10:02:00-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-444CHAPECOENSE2026.png?v=1776873465"
