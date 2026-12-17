@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T19:33:25.696Z",
-  "total": 204,
+  "updated_at": "2026-12-17T20:26:09.331Z",
+  "total": 203,
   "collections": [
     "Balones",
     "Camisas 1.1",
@@ -1605,34 +1605,6 @@
           "label": "XL / MORADO",
           "talla": "XL",
           "color": "MORADO"
-        }
-      ]
-    },
-    {
-      "id": 9060431888478,
-      "title": "UD-570 TOT Boca Juniors III 2027",
-      "category": "Camisetas",
-      "categories": [
-        "Camisetas"
-      ],
-      "collections": [
-        "Los Mejores Uniformes B",
-        "Camisas 1.1"
-      ],
-      "lineas": [],
-      "colors": [
-        "Blanco"
-      ],
-      "tags": "BLANCO BOCA BOGOTA CAMISETAS CAMISETAS-1-1 MEDELLIN S TOT TOT – TELA ORIGINAL UD UD-570",
-      "created_at": "2026-09-28T15:59:52-05:00",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/BOCAJUNIORSIII2027TIPOPLAYER.png?v=1790635726"
-      ],
-      "variants": [
-        {
-          "label": "S / BLANCO",
-          "talla": "S",
-          "color": "BLANCO"
         }
       ]
     },
