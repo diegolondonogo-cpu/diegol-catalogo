@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T14:19:27.862Z",
+  "updated_at": "2026-12-17T16:02:24.347Z",
   "total": 204,
   "collections": [
     "Balones",
@@ -221,7 +221,6 @@
       "lineas": [],
       "colors": [
         "Negro",
-        "Blanco",
         "Beige"
       ],
       "tags": "326 [TR S] BEIGE BOGOTA CAMISETA CAMISETA NIKE M MEDELLIN NIKE RD RD-049 ROPA DE EJERCICIO ROPA DUKE",
@@ -233,11 +232,6 @@
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-049BEIGE.png?v=1796234325"
       ],
       "variants": [
-        {
-          "label": "2XL [L] / BLANCO",
-          "talla": "2XL [L]",
-          "color": "BLANCO"
-        },
         {
           "label": "XL [M] / NEGRO",
           "talla": "XL [M]",
@@ -269,8 +263,7 @@
         "Blanco",
         "Azul",
         "Celeste",
-        "Rosado",
-        "Morado"
+        "Rosado"
       ],
       "tags": "8811 [TR S] BLANCO BOGOTA CAMISETA CAMISETA DAMA NIKE DAMA M MEDELLIN NIKE RD RD-060 ROPA DE EJERCICIO ROPA DUKE",
       "created_at": "2026-08-17T09:09:23-05:00",
@@ -307,19 +300,9 @@
           "color": "NEGRO"
         },
         {
-          "label": "XL [L] / AZUL CELESTE",
-          "talla": "XL [L]",
-          "color": "AZUL CELESTE"
-        },
-        {
           "label": "2XL [XL] / AZUL CELESTE",
           "talla": "2XL [XL]",
           "color": "AZUL CELESTE"
-        },
-        {
-          "label": "XL [L] / LILA",
-          "talla": "XL [L]",
-          "color": "LILA"
         }
       ]
     },
@@ -543,11 +526,6 @@
         {
           "label": "XL [L] / VERDE MENTA",
           "talla": "XL [L]",
-          "color": "VERDE MENTA"
-        },
-        {
-          "label": "L [M] / VERDE MENTA",
-          "talla": "L [M]",
           "color": "VERDE MENTA"
         }
       ]
