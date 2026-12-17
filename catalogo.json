@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T20:26:09.331Z",
+  "updated_at": "2026-12-17T21:03:36.390Z",
   "total": 203,
   "collections": [
     "Balones",
@@ -199,11 +199,6 @@
           "label": "2XL [XL] / NEGRO",
           "talla": "2XL [XL]",
           "color": "NEGRO"
-        },
-        {
-          "label": "2XL [XL] / GRIS OSCURO",
-          "talla": "2XL [XL]",
-          "color": "GRIS OSCURO"
         }
       ]
     },
@@ -274,11 +269,6 @@
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-060AZULCELESTE.png?v=1796235335"
       ],
       "variants": [
-        {
-          "label": "L [M] / ROSADO",
-          "talla": "L [M]",
-          "color": "ROSADO"
-        },
         {
           "label": "L [M] / NEGRO",
           "talla": "L [M]",
