@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T15:59:43.425Z",
-  "total": 203,
+  "updated_at": "2026-12-18T16:32:29.509Z",
+  "total": 201,
   "collections": [
     "Balones",
     "Camisas 1.1",
@@ -2577,34 +2577,6 @@
       ]
     },
     {
-      "id": 9056810729566,
-      "title": "UD-564 TOT Real Madrid Louis Vuitton Verde",
-      "category": "Camisetas",
-      "categories": [
-        "Camisetas"
-      ],
-      "collections": [
-        "Los Mejores Uniformes B",
-        "Camisas 1.1"
-      ],
-      "lineas": [],
-      "colors": [
-        "Verde"
-      ],
-      "tags": "BOGOTA CAMISETAS CAMISETAS-1-1 L LV MADRID MEDELLIN REAL REAL MADRID TOT TOT – TELA ORIGINAL UD UD-564 VERDE OSCURO",
-      "created_at": "2026-09-25T09:17:49-05:00",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-564REALMADRIDLOUISVUITTONVERDETIPOPLAYER.png?v=1790348217"
-      ],
-      "variants": [
-        {
-          "label": "L / VERDE OSCURO",
-          "talla": "L",
-          "color": "VERDE OSCURO"
-        }
-      ]
-    },
-    {
       "id": 15468844482654,
       "title": "UD-621 TOT Arsenal Concepto Verde 2027",
       "category": "Camisetas",
@@ -3479,34 +3451,6 @@
           "label": "S / AMARILLO",
           "talla": "S",
           "color": "AMARILLO"
-        }
-      ]
-    },
-    {
-      "id": 7756047286366,
-      "title": "UD-532 TOT Barcelona Visitante 2027",
-      "category": "Camisetas",
-      "categories": [
-        "Camisetas"
-      ],
-      "collections": [
-        "Los Mejores Uniformes B",
-        "Camisas 1.1"
-      ],
-      "lineas": [],
-      "colors": [
-        "Negro"
-      ],
-      "tags": "BARCELONA BOGOTA CAMISETAS CAMISETAS-1-1 L MEDELLIN NEGRO TOT TOT – TELA ORIGINAL UD UD-532",
-      "created_at": "2026-09-01T12:39:01-05:00",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-532BARCELONA2027IICAMISA1.1.png?v=1788557812"
-      ],
-      "variants": [
-        {
-          "label": "L / NEGRO",
-          "talla": "L",
-          "color": "NEGRO"
         }
       ]
     },
