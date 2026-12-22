@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T23:57:00.634Z",
-  "total": 197,
+  "updated_at": "2026-12-22T01:52:25.105Z",
+  "total": 199,
   "collections": [
     "Balones",
     "Camisas 1.1",
@@ -20,6 +20,94 @@
     "Uniformes Personalizados"
   ],
   "products": [
+    {
+      "id": 15604440662110,
+      "title": "UD-646 TRB Bayern Múnich 2027 Edición Especial",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Naranja"
+      ],
+      "tags": "BAYERN BAYERN MUNCHEN BOGOTA L M MEDELLIN MUNCHEN NEGRO PROMO 25K NARANJA S TRB TRB – TELA ROMBO BORDADO UD UD-646 UNIFORME DUKE",
+      "created_at": "2026-12-19T08:33:28-05:00",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-646BAYERNMUNICH2027EDICIONESPECIAL.png?v=1797690068"
+      ],
+      "variants": [
+        {
+          "label": "S / NEGRO",
+          "talla": "S",
+          "color": "NEGRO"
+        },
+        {
+          "label": "M / NEGRO",
+          "talla": "M",
+          "color": "NEGRO"
+        },
+        {
+          "label": "L / NEGRO",
+          "talla": "L",
+          "color": "NEGRO"
+        },
+        {
+          "label": "XL / NEGRO",
+          "talla": "XL",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 15604440727646,
+      "title": "UD-647 TRB Flamengo 2027 III",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke"
+      ],
+      "lineas": [],
+      "colors": [
+        "Rojo",
+        "Naranja"
+      ],
+      "tags": "BOGOTA FLAMENGO L M MEDELLIN PROMO 25K NARANJA ROJO S TRB TRB – TELA ROMBO BORDADO UD UD-647 UNIFORME DUKE UNIFORME TELA ROMBO BORDADO XL",
+      "created_at": "2026-12-19T08:33:30-05:00",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-647FLAMENGO2027III.png?v=1797690068"
+      ],
+      "variants": [
+        {
+          "label": "S / ROJO",
+          "talla": "S",
+          "color": "ROJO"
+        },
+        {
+          "label": "M / ROJO",
+          "talla": "M",
+          "color": "ROJO"
+        },
+        {
+          "label": "L / ROJO",
+          "talla": "L",
+          "color": "ROJO"
+        },
+        {
+          "label": "XL / ROJO",
+          "talla": "XL",
+          "color": "ROJO"
+        }
+      ]
+    },
     {
       "id": 7629428523102,
       "title": "CRN-004 Balon Trionda Mundial #5",
@@ -4243,13 +4331,16 @@
       ],
       "collections": [
         "Los Mejores Uniformes B",
-        "Uniformes Duke"
+        "Uniformes Duke",
+        "Promociones",
+        "Promoción Verde"
       ],
       "lineas": [],
       "colors": [
-        "Negro"
+        "Negro",
+        "Rojo"
       ],
-      "tags": "BOGOTA L MEDELLIN NEGRO TLB TLB – TELA LISA BORDADO UD UD-467 UNIFORME DUKE UNIFORME TELA LISA BORDADO URUGUAY",
+      "tags": "BOGOTA L MEDELLIN NEGRO PROMO 20K ROJO TLB TLB – TELA LISA BORDADO UD UD-467 UNIFORME DUKE UNIFORME TELA LISA BORDADO URUGUAY",
       "created_at": "2026-05-29T13:12:40-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-467URUGUAYII2026.png?v=1780155719"
@@ -6114,8 +6205,8 @@
       ],
       "collections": [
         "Promociones",
-        "Promoción Roja",
-        "Uniformes Personalizados"
+        "Uniformes Personalizados",
+        "Promoción Azul"
       ],
       "lineas": [],
       "colors": [
