@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T15:36:43.148Z",
-  "total": 198,
+  "updated_at": "2026-12-22T16:37:45.831Z",
+  "total": 208,
   "collections": [
     "Balones",
     "Camisas 1.1",
@@ -20,6 +20,447 @@
     "Uniformes Personalizados"
   ],
   "products": [
+    {
+      "id": 15612437659742,
+      "title": "UD-657 TOB Barcelona 2027 Visitante",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes",
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke"
+      ],
+      "lineas": [],
+      "colors": [
+        "Morado"
+      ],
+      "tags": "BARCELONA BOGOTA L M MEDELLIN MORADO S TOB TOB – TELA ORIGINAL BORDADO UD UD-657 UNIFORME DUKE UNIFORME TELA ORIGINAL BORDADO XL",
+      "created_at": "2026-12-21T19:56:17-05:00",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-657BARCELONA2027VISITANTE.png?v=1797955757"
+      ],
+      "variants": [
+        {
+          "label": "S / MORADO",
+          "talla": "S",
+          "color": "MORADO"
+        },
+        {
+          "label": "M / MORADO",
+          "talla": "M",
+          "color": "MORADO"
+        },
+        {
+          "label": "L / MORADO",
+          "talla": "L",
+          "color": "MORADO"
+        },
+        {
+          "label": "XL / MORADO",
+          "talla": "XL",
+          "color": "MORADO"
+        }
+      ]
+    },
+    {
+      "id": 15612437594206,
+      "title": "UD-656 TOB Milán 2027 III",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro"
+      ],
+      "tags": "BOGOTA L M MEDELLIN MILAN NEGRO S TOB TOB – TELA ORIGINAL BORDADO UD UD-656 UNIFORME DUKE UNIFORME TELA ORIGINAL BORDADO XL",
+      "created_at": "2026-12-21T19:56:15-05:00",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-656MILAN2027TERCERA.png?v=1797955807"
+      ],
+      "variants": [
+        {
+          "label": "S / NEGRO",
+          "talla": "S",
+          "color": "NEGRO"
+        },
+        {
+          "label": "M / NEGRO",
+          "talla": "M",
+          "color": "NEGRO"
+        },
+        {
+          "label": "L / NEGRO",
+          "talla": "L",
+          "color": "NEGRO"
+        },
+        {
+          "label": "XL / NEGRO",
+          "talla": "XL",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 15612437528670,
+      "title": "UD-655 TOB Atlético de Madrid 2027 Visitante",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes",
+        "Camisetas"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro"
+      ],
+      "tags": "ATLETICO ATLETICO MADRID BOGOTA L M MADRID MEDELLIN NEGRO S TOB TOB – TELA ORIGINAL BORDADO UD UD-655 UNIFORME DUKE UNIFORME TELA ORIGINAL BORDADO",
+      "created_at": "2026-12-21T19:56:13-05:00",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-655ATLETICOMADRID2027VISITANTE.png?v=1797955821"
+      ],
+      "variants": [
+        {
+          "label": "S / NEGRO",
+          "talla": "S",
+          "color": "NEGRO"
+        },
+        {
+          "label": "M / NEGRO",
+          "talla": "M",
+          "color": "NEGRO"
+        },
+        {
+          "label": "L / NEGRO",
+          "talla": "L",
+          "color": "NEGRO"
+        },
+        {
+          "label": "XL / NEGRO",
+          "talla": "XL",
+          "color": "NEGRO"
+        }
+      ]
+    },
+    {
+      "id": 15612437463134,
+      "title": "UD-654 TRB Boca Juniors 2027 III",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke"
+      ],
+      "lineas": [],
+      "colors": [
+        "Blanco",
+        "Naranja"
+      ],
+      "tags": "BLANCO BOCA BOGOTA L M MEDELLIN PROMO 25K NARANJA S TRB TRB – TELA ROMBO BORDADO UD UD-654 UNIFORME DUKE UNIFORME TELA ROMBO BORDADO XL",
+      "created_at": "2026-12-21T19:56:12-05:00",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-654BOCAJUNIORS2027III.png?v=1797955865"
+      ],
+      "variants": [
+        {
+          "label": "S / BLANCO",
+          "talla": "S",
+          "color": "BLANCO"
+        },
+        {
+          "label": "M / BLANCO",
+          "talla": "M",
+          "color": "BLANCO"
+        },
+        {
+          "label": "L / BLANCO",
+          "talla": "L",
+          "color": "BLANCO"
+        },
+        {
+          "label": "XL / BLANCO",
+          "talla": "XL",
+          "color": "BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 15612437397598,
+      "title": "UD-653 TRB River Plate 2027 III",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke"
+      ],
+      "lineas": [],
+      "colors": [
+        "Rojo",
+        "Naranja"
+      ],
+      "tags": "BOGOTA L M MEDELLIN PLATE PROMO 25K NARANJA RIVER RIVER PLATE ROJO S TRB TRB – TELA ROMBO BORDADO UD UD-653 UNIFORME DUKE",
+      "created_at": "2026-12-21T19:56:11-05:00",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-653RIVERPLATE2027III.png?v=1797955882"
+      ],
+      "variants": [
+        {
+          "label": "S / ROJO",
+          "talla": "S",
+          "color": "ROJO"
+        },
+        {
+          "label": "M / ROJO",
+          "talla": "M",
+          "color": "ROJO"
+        },
+        {
+          "label": "L / ROJO",
+          "talla": "L",
+          "color": "ROJO"
+        },
+        {
+          "label": "XL / ROJO",
+          "talla": "XL",
+          "color": "ROJO"
+        }
+      ]
+    },
+    {
+      "id": 15612437332062,
+      "title": "UD-652 TRB Brasil 2002 RETRO",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke"
+      ],
+      "lineas": [
+        "Retro"
+      ],
+      "colors": [
+        "Amarillo",
+        "Naranja"
+      ],
+      "tags": "AMARILLO BOGOTA BRASIL M MEDELLIN PROMO 25K NARANJA S TRB TRB – TELA ROMBO BORDADO UD UD-652 UNIFORME DUKE UNIFORME TELA ROMBO BORDADO XL",
+      "created_at": "2026-12-21T19:56:09-05:00",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-652BRASIL2002.png?v=1797955921"
+      ],
+      "variants": [
+        {
+          "label": "S / AMARILLO",
+          "talla": "S",
+          "color": "AMARILLO"
+        },
+        {
+          "label": "M / AMARILLO",
+          "talla": "M",
+          "color": "AMARILLO"
+        },
+        {
+          "label": "L / AMARILLO",
+          "talla": "L",
+          "color": "AMARILLO"
+        },
+        {
+          "label": "XL / AMARILLO",
+          "talla": "XL",
+          "color": "AMARILLO"
+        }
+      ]
+    },
+    {
+      "id": 15612437266526,
+      "title": "UD-651 TRB Manchester United 2027 III",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke"
+      ],
+      "lineas": [],
+      "colors": [
+        "Blanco",
+        "Naranja"
+      ],
+      "tags": "BLANCO BOGOTA L M MANCHESTER MANCHESTER UNITED MEDELLIN PROMO 25K NARANJA S TRB TRB – TELA ROMBO BORDADO UD UD-651 UNIFORME DUKE UNIFORME TELA ROMBO BORDADO",
+      "created_at": "2026-12-21T19:56:07-05:00",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-651MANCHESTERUNITED2027III.png?v=1797955941"
+      ],
+      "variants": [
+        {
+          "label": "S / BLANCO",
+          "talla": "S",
+          "color": "BLANCO"
+        },
+        {
+          "label": "M / BLANCO",
+          "talla": "M",
+          "color": "BLANCO"
+        },
+        {
+          "label": "L / BLANCO",
+          "talla": "L",
+          "color": "BLANCO"
+        },
+        {
+          "label": "XL / BLANCO",
+          "talla": "XL",
+          "color": "BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 15612437200990,
+      "title": "UD-650 TRB Chelsea 2027 III",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke"
+      ],
+      "lineas": [],
+      "colors": [
+        "Blanco",
+        "Naranja"
+      ],
+      "tags": "BLANCO BOGOTA CHELSEA L M MEDELLIN PROMO 25K NARANJA S TRB TRB – TELA ROMBO BORDADO UD UD-650 UNIFORME DUKE UNIFORME TELA ROMBO BORDADO XL",
+      "created_at": "2026-12-21T19:56:06-05:00",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-650CHELSEA2027III.png?v=1797955973"
+      ],
+      "variants": [
+        {
+          "label": "S / BLANCO",
+          "talla": "S",
+          "color": "BLANCO"
+        },
+        {
+          "label": "M / BLANCO",
+          "talla": "M",
+          "color": "BLANCO"
+        },
+        {
+          "label": "L / BLANCO",
+          "talla": "L",
+          "color": "BLANCO"
+        },
+        {
+          "label": "XL / BLANCO",
+          "talla": "XL",
+          "color": "BLANCO"
+        }
+      ]
+    },
+    {
+      "id": 15612437102686,
+      "title": "UD-649 TRB Bayern Múnich 2027 Concepto",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke"
+      ],
+      "lineas": [],
+      "colors": [
+        "Azul",
+        "Naranja"
+      ],
+      "tags": "AZUL OSCURO BAYERN BAYERN MUNCHEN BOGOTA L M MEDELLIN MUNCHEN PROMO 25K NARANJA S TRB TRB – TELA ROMBO BORDADO UD UD-649 UNIFORME DUKE",
+      "created_at": "2026-12-21T19:56:04-05:00",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-649BAYERNMUNICH2027III.png?v=1797956006"
+      ],
+      "variants": [
+        {
+          "label": "S / AZUL OSCURO",
+          "talla": "S",
+          "color": "AZUL OSCURO"
+        },
+        {
+          "label": "M / AZUL OSCURO",
+          "talla": "M",
+          "color": "AZUL OSCURO"
+        },
+        {
+          "label": "L / AZUL OSCURO",
+          "talla": "L",
+          "color": "AZUL OSCURO"
+        },
+        {
+          "label": "XL / AZUL OSCURO",
+          "talla": "XL",
+          "color": "AZUL OSCURO"
+        }
+      ]
+    },
+    {
+      "id": 15612437037150,
+      "title": "UD-648 TRB Juventus 2027 III",
+      "category": "Uniformes",
+      "categories": [
+        "Uniformes"
+      ],
+      "collections": [
+        "Los Mejores Uniformes B",
+        "Uniformes Duke"
+      ],
+      "lineas": [],
+      "colors": [
+        "Negro",
+        "Naranja"
+      ],
+      "tags": "BOGOTA JUVENTUS L M MEDELLIN NEGRO PROMO 25K NARANJA S TRB TRB – TELA ROMBO BORDADO UD UD-648 UNIFORME DUKE UNIFORME TELA ROMBO BORDADO XL",
+      "created_at": "2026-12-21T19:56:02-05:00",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-648JUVENTUS2027III.png?v=1797956024"
+      ],
+      "variants": [
+        {
+          "label": "S / NEGRO",
+          "talla": "S",
+          "color": "NEGRO"
+        },
+        {
+          "label": "M / NEGRO",
+          "talla": "M",
+          "color": "NEGRO"
+        },
+        {
+          "label": "L / NEGRO",
+          "talla": "L",
+          "color": "NEGRO"
+        },
+        {
+          "label": "XL / NEGRO",
+          "talla": "XL",
+          "color": "NEGRO"
+        }
+      ]
+    },
     {
       "id": 15604440662110,
       "title": "UD-646 TRB Bayern Múnich 2027 Edición Especial",
@@ -6143,13 +6584,14 @@
         "Los Mejores Uniformes B",
         "Promociones",
         "Uniformes Personalizados",
-        "Promoción Verde"
+        "Promoción Azul"
       ],
       "lineas": [],
       "colors": [
+        "Azul",
         "Verde"
       ],
-      "tags": "BOGOTA CROWER CRU-077 NUEVOS PERSONALIZABLE PROMO 22K VERDE S TR UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE UNIFORME PERSONALIZABLE TELA ROMBO UNIFORMES VERDE LIMON",
+      "tags": "BOGOTA CROWER CRU-077 NUEVOS PERSONALIZABLE PROMO 15K AZUL S TR UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE UNIFORME PERSONALIZABLE TELA ROMBO UNIFORMES VERDE LIMON",
       "created_at": "2026-04-20T09:00:57-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/PERSONALIZABLECRU-077_d3caa978-a2ca-4bcf-a192-0979b0aa7a77.png?v=1777573041"
