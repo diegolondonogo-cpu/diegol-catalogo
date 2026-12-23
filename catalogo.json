@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T16:37:06.582Z",
-  "total": 208,
+  "updated_at": "2026-12-23T17:34:39.692Z",
+  "total": 207,
   "collections": [
     "Balones",
     "Camisas 1.1",
@@ -3480,34 +3480,6 @@
           "label": "XL / NEGRO",
           "talla": "XL",
           "color": "NEGRO"
-        }
-      ]
-    },
-    {
-      "id": 7771844542558,
-      "title": "CR-131 Balon de Entrenamiento Santa Fe #5",
-      "category": "Balones",
-      "categories": [
-        "Balones"
-      ],
-      "collections": [
-        "Los Mejores Uniformes B",
-        "Balones"
-      ],
-      "lineas": [],
-      "colors": [
-        "Blanco"
-      ],
-      "tags": "#5 BALON BALONES BLANCO BOGOTA CR-131 DE ENTRENAMIENTO FE NUEVOS SANTA ST UNIFORME",
-      "created_at": "2026-09-15T09:49:36-05:00",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CR-131SANTAFE.png?v=1789486427"
-      ],
-      "variants": [
-        {
-          "label": "ST",
-          "talla": "ST",
-          "color": null
         }
       ]
     },
