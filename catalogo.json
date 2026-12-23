@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T22:03:27.994Z",
+  "updated_at": "2026-12-23T23:02:01.927Z",
   "total": 207,
   "collections": [
     "Balones",
@@ -700,19 +700,9 @@
       ],
       "variants": [
         {
-          "label": "M [S] / GRIS OSCURO",
-          "talla": "M [S]",
-          "color": "GRIS OSCURO"
-        },
-        {
           "label": "L [M] / NEGRO",
           "talla": "L [M]",
           "color": "NEGRO"
-        },
-        {
-          "label": "L [M] / GRIS OSCURO",
-          "talla": "L [M]",
-          "color": "GRIS OSCURO"
         },
         {
           "label": "XL [L] / NEGRO",
@@ -839,8 +829,7 @@
       "lineas": [],
       "colors": [
         "Negro",
-        "Blanco",
-        "Azul"
+        "Blanco"
       ],
       "tags": "8029 [TR S] BLANCO BOGOTA CAMISETA CAMISETA NIKE M MEDELLIN NIKE RD RD-055 ROPA DE EJERCICIO ROPA DUKE",
       "created_at": "2026-08-17T09:09:13-05:00",
@@ -851,11 +840,6 @@
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-055BLANCO.png?v=1796234244"
       ],
       "variants": [
-        {
-          "label": "2XL [L] / AZUL",
-          "talla": "2XL [L]",
-          "color": "AZUL"
-        },
         {
           "label": "2XL [L] / NEGRO",
           "talla": "2XL [L]",
@@ -881,8 +865,7 @@
       ],
       "lineas": [],
       "colors": [
-        "Negro",
-        "Beige"
+        "Negro"
       ],
       "tags": "2508 [S] BOGOTA CON LICRA M M [S] MEDELLIN NEGRO NIKE PANTALONETA PANTALONETA CON LICRA NIKE RD RD-053 ROPA ROPA DE EJERCICIO",
       "created_at": "2026-08-17T09:09:09-05:00",
@@ -892,19 +875,9 @@
       ],
       "variants": [
         {
-          "label": "L [M] / NEGRO",
-          "talla": "L [M]",
-          "color": "NEGRO"
-        },
-        {
           "label": "XL [L] / NEGRO",
           "talla": "XL [L]",
           "color": "NEGRO"
-        },
-        {
-          "label": "2XL [XL] / BEIGE",
-          "talla": "2XL [XL]",
-          "color": "BEIGE"
         }
       ]
     },
@@ -1049,11 +1022,6 @@
       ],
       "variants": [
         {
-          "label": "M [S] / BLANCO",
-          "talla": "M [S]",
-          "color": "BLANCO"
-        },
-        {
           "label": "L [M] / BLANCO",
           "talla": "L [M]",
           "color": "BLANCO"
@@ -1072,11 +1040,6 @@
           "label": "2XL [XL] / BLANCO",
           "talla": "2XL [XL]",
           "color": "BLANCO"
-        },
-        {
-          "label": "2XL [XL] / NEGRO",
-          "talla": "2XL [XL]",
-          "color": "NEGRO"
         }
       ]
     },
@@ -1164,7 +1127,6 @@
       "lineas": [],
       "colors": [
         "Negro",
-        "Blanco",
         "Gris"
       ],
       "tags": "623 [TR XS] BOGOTA CAMISETA CAMISETA NIKE M MEDELLIN NEGRO NIKE RD RD-045 ROPA DE EJERCICIO ROPA DUKE",
@@ -1195,11 +1157,6 @@
           "label": "XL [M] / GRIS OSCURO",
           "talla": "XL [M]",
           "color": "GRIS OSCURO"
-        },
-        {
-          "label": "XL [M] / BLANCO",
-          "talla": "XL [M]",
-          "color": "BLANCO"
         },
         {
           "label": "2XL [L] / NEGRO",
@@ -3886,7 +3843,6 @@
       "lineas": [],
       "colors": [
         "Negro",
-        "Verde",
         "Gris"
       ],
       "tags": "229 [S] BOGOTA CON LARGA LICRA M M [S] MEDELLIN NEGRO NIKE PANTALONETA PANTALONETA CON LICRA LARGA NIKE RD RD-062 ROPA",
@@ -3901,16 +3857,6 @@
           "label": "M [S] / GRIS OSCURO",
           "talla": "M [S]",
           "color": "GRIS OSCURO"
-        },
-        {
-          "label": "M [S] / NEGRO",
-          "talla": "M [S]",
-          "color": "NEGRO"
-        },
-        {
-          "label": "L [M] / VERDE OSCURO",
-          "talla": "L [M]",
-          "color": "VERDE OSCURO"
         },
         {
           "label": "L [M] / GRIS OSCURO",
@@ -3992,11 +3938,6 @@
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-034NEGRO.png?v=1787938957"
       ],
       "variants": [
-        {
-          "label": "M [S] / AZUL CELESTE",
-          "talla": "M [S]",
-          "color": "AZUL CELESTE"
-        },
         {
           "label": "L [M] / AZUL CELESTE",
           "talla": "L [M]",
@@ -4709,13 +4650,16 @@
       ],
       "collections": [
         "Los Mejores Uniformes B",
-        "Uniformes Duke"
+        "Uniformes Duke",
+        "Promociones",
+        "Promoción Roja"
       ],
       "lineas": [],
       "colors": [
-        "Negro"
+        "Negro",
+        "Rojo"
       ],
-      "tags": "BOGOTA L MEDELLIN NEGRO TLB TLB – TELA LISA BORDADO UD UD-467 UNIFORME DUKE UNIFORME TELA LISA BORDADO URUGUAY",
+      "tags": "BOGOTA L MEDELLIN NEGRO PROMO 20K ROJO TLB TLB – TELA LISA BORDADO UD UD-467 UNIFORME DUKE UNIFORME TELA LISA BORDADO URUGUAY",
       "created_at": "2026-05-29T13:12:40-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-467URUGUAYII2026.png?v=1780155719"
@@ -6516,13 +6460,14 @@
         "Los Mejores Uniformes B",
         "Promociones",
         "Uniformes Personalizados",
-        "Promoción Verde"
+        "Promoción Azul"
       ],
       "lineas": [],
       "colors": [
+        "Azul",
         "Verde"
       ],
-      "tags": "BOGOTA CROWER CRU-077 NUEVOS PERSONALIZABLE PROMO 22K VERDE S TR UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE UNIFORME PERSONALIZABLE TELA ROMBO UNIFORMES VERDE LIMON",
+      "tags": "BOGOTA CROWER CRU-077 NUEVOS PERSONALIZABLE PROMO 15K AZUL S TR UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE UNIFORME PERSONALIZABLE TELA ROMBO UNIFORMES VERDE LIMON",
       "created_at": "2026-04-20T09:00:57-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/PERSONALIZABLECRU-077_d3caa978-a2ca-4bcf-a192-0979b0aa7a77.png?v=1777573041"
