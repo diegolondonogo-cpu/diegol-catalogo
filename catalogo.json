@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T12:38:53.184Z",
-  "total": 207,
+  "updated_at": "2026-12-24T15:36:58.774Z",
+  "total": 206,
   "collections": [
     "Balones",
     "Camisas 1.1",
@@ -2189,34 +2189,6 @@
           "label": "XL / GRIS",
           "talla": "XL",
           "color": "GRIS"
-        }
-      ]
-    },
-    {
-      "id": 15444098056286,
-      "title": "CRN-027 Balon Cuadrado #5",
-      "category": "Balones",
-      "categories": [
-        "Balones"
-      ],
-      "collections": [
-        "Los Mejores Uniformes B",
-        "Balones"
-      ],
-      "lineas": [],
-      "colors": [
-        "Azul"
-      ],
-      "tags": "#5 AZUL BALON BALON CUADRADO BALONES BOGOTA CRN CRN-027 CUADRADO LOCAL MARK MEDELLIN ST",
-      "created_at": "2026-10-15T15:44:54-05:00",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRN-27CUADRADO.png?v=1792105231"
-      ],
-      "variants": [
-        {
-          "label": "ST / AZUL",
-          "talla": "ST",
-          "color": "AZUL"
         }
       ]
     },
@@ -5965,7 +5937,7 @@
         "Rojo",
         "Amarillo"
       ],
-      "tags": "#5 AMARILLO AZUL BALON BALONES BALONES MARK BOGOTA CR-240 EDICION LOCAL MARK NUEVOS ROJO ST TOTAL",
+      "tags": "#5 AMARILLO AZUL BALON BALONES BALONES MARK BOGOTA CR-240 EDICION LOCAL MARK NUEVOS ROJO TOTAL",
       "created_at": "2026-04-20T09:08:39-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/4562_17653753585983_756499.jpg?v=1776694122",
@@ -5973,11 +5945,6 @@
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CR-240ROJO.png?v=1788819486"
       ],
       "variants": [
-        {
-          "label": "ST / AMARILLO",
-          "talla": "ST",
-          "color": "AMARILLO"
-        },
         {
           "label": "ST / AZUL",
           "talla": "ST",
