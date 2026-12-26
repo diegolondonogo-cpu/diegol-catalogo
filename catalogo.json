@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T14:57:38.843Z",
+  "updated_at": "2026-12-26T15:25:28.989Z",
   "total": 205,
   "collections": [
     "Balones",
@@ -774,8 +774,6 @@
       "colors": [
         "Negro",
         "Blanco",
-        "Azul",
-        "Celeste",
         "Rosado"
       ],
       "tags": "8811 [TR S] BLANCO BOGOTA CAMISETA CAMISETA DAMA NIKE DAMA M MEDELLIN NIKE RD RD-060 ROPA DE EJERCICIO ROPA DUKE",
@@ -806,11 +804,6 @@
           "label": "2XL [XL] / NEGRO",
           "talla": "2XL [XL]",
           "color": "NEGRO"
-        },
-        {
-          "label": "2XL [XL] / AZUL CELESTE",
-          "talla": "2XL [XL]",
-          "color": "AZUL CELESTE"
         }
       ]
     },
