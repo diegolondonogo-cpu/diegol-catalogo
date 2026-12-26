@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T15:25:28.989Z",
-  "total": 205,
+  "updated_at": "2026-12-26T15:57:11.781Z",
+  "total": 199,
   "collections": [
     "Balones",
     "Camisas 1.1",
@@ -712,11 +712,6 @@
           "label": "XL [L] / GRIS OSCURO",
           "talla": "XL [L]",
           "color": "GRIS OSCURO"
-        },
-        {
-          "label": "2XL [XL] / NEGRO",
-          "talla": "2XL [XL]",
-          "color": "NEGRO"
         }
       ]
     },
@@ -773,8 +768,7 @@
       ],
       "colors": [
         "Negro",
-        "Blanco",
-        "Rosado"
+        "Blanco"
       ],
       "tags": "8811 [TR S] BLANCO BOGOTA CAMISETA CAMISETA DAMA NIKE DAMA M MEDELLIN NIKE RD RD-060 ROPA DE EJERCICIO ROPA DUKE",
       "created_at": "2026-08-17T09:09:23-05:00",
@@ -791,11 +785,6 @@
           "color": "NEGRO"
         },
         {
-          "label": "XL [L] / ROSADO",
-          "talla": "XL [L]",
-          "color": "ROSADO"
-        },
-        {
           "label": "XL [L] / NEGRO",
           "talla": "XL [L]",
           "color": "NEGRO"
@@ -804,118 +793,6 @@
           "label": "2XL [XL] / NEGRO",
           "talla": "2XL [XL]",
           "color": "NEGRO"
-        }
-      ]
-    },
-    {
-      "id": 7738137149534,
-      "title": "RD-055 Camiseta Nike",
-      "category": "Camisetas",
-      "categories": [
-        "Camisetas"
-      ],
-      "collections": [
-        "Los Mejores Uniformes B",
-        "Ropa Deportiva"
-      ],
-      "lineas": [],
-      "colors": [
-        "Negro",
-        "Blanco"
-      ],
-      "tags": "8029 [TR S] BLANCO BOGOTA CAMISETA CAMISETA NIKE M MEDELLIN NIKE RD RD-055 ROPA DE EJERCICIO ROPA DUKE",
-      "created_at": "2026-08-17T09:09:13-05:00",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-055AZUL.png?v=1787672719",
-        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-055NEGRO.png?v=1787672719",
-        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-055GRIS.png?v=1796234244",
-        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-055BLANCO.png?v=1796234244"
-      ],
-      "variants": [
-        {
-          "label": "2XL [L] / NEGRO",
-          "talla": "2XL [L]",
-          "color": "NEGRO"
-        },
-        {
-          "label": "3XL [XL] / NEGRO",
-          "talla": "3XL [XL]",
-          "color": "NEGRO"
-        }
-      ]
-    },
-    {
-      "id": 7738137083998,
-      "title": "RD-053 Pantaloneta con Licra Nike",
-      "category": "Pantalonetas",
-      "categories": [
-        "Pantalonetas"
-      ],
-      "collections": [
-        "Los Mejores Uniformes B",
-        "Ropa Deportiva"
-      ],
-      "lineas": [],
-      "colors": [
-        "Negro"
-      ],
-      "tags": "2508 [S] BOGOTA CON LICRA M M [S] MEDELLIN NEGRO NIKE PANTALONETA PANTALONETA CON LICRA NIKE RD RD-053 ROPA ROPA DE EJERCICIO",
-      "created_at": "2026-08-17T09:09:09-05:00",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-053BEIGE.png?v=1787672838",
-        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-053NEGRO.png?v=1787672838"
-      ],
-      "variants": [
-        {
-          "label": "XL [L] / NEGRO",
-          "talla": "XL [L]",
-          "color": "NEGRO"
-        }
-      ]
-    },
-    {
-      "id": 7738135674974,
-      "title": "RD-041 Sudadera Adidas",
-      "category": "Chaquetas y Buzos",
-      "categories": [
-        "Chaquetas y Buzos"
-      ],
-      "collections": [
-        "Los Mejores Uniformes B",
-        "Ropa Deportiva"
-      ],
-      "lineas": [],
-      "colors": [
-        "Negro",
-        "Gris"
-      ],
-      "tags": "805 [S] ADIDAS BOGOTA M M [S] MEDELLIN NEGRO RD RD-041 ROPA ROPA DE EJERCICIO ROPA DUKE SUDADERA SUDADERA ADIDAS",
-      "created_at": "2026-08-17T09:08:47-05:00",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-041NEGRO.png?v=1787775187",
-        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-041GRISOSCURO.png?v=1787775187",
-        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-041GRISCLARO.png?v=1787775187"
-      ],
-      "variants": [
-        {
-          "label": "L [M] / NEGRO",
-          "talla": "L [M]",
-          "color": "NEGRO"
-        },
-        {
-          "label": "XL [L] / NEGRO",
-          "talla": "XL [L]",
-          "color": "NEGRO"
-        },
-        {
-          "label": "L [M] / GRIS OSCURO",
-          "talla": "L [M]",
-          "color": "GRIS OSCURO"
-        },
-        {
-          "label": "XL [L] / GRIS CLARO",
-          "talla": "XL [L]",
-          "color": "GRIS CLARO"
         }
       ]
     },
@@ -1092,11 +969,6 @@
           "label": "XL [L] / NEGRO",
           "talla": "XL [L]",
           "color": "NEGRO"
-        },
-        {
-          "label": "2XL [XL] / LILA",
-          "talla": "2XL [XL]",
-          "color": "LILA"
         },
         {
           "label": "2XL [XL] / NEGRO",
@@ -3905,67 +3777,6 @@
       ]
     },
     {
-      "id": 7738135412830,
-      "title": "RD-033 Pantaloneta Nike",
-      "category": "Pantalonetas",
-      "categories": [
-        "Pantalonetas"
-      ],
-      "collections": [
-        "Los Mejores Uniformes B",
-        "Ropa Deportiva"
-      ],
-      "lineas": [],
-      "colors": [
-        "Negro",
-        "Gris"
-      ],
-      "tags": "1 [TR S] BOGOTA M M [S] MEDELLIN NEGRO NIKE PANTALONETA PANTALONETA NIKE RD RD-033 ROPA ROPA DE EJERCICIO ROPA DUKE",
-      "created_at": "2026-08-17T09:08:29-05:00",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-033AZUL.png?v=1787938880",
-        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-033GRIS.png?v=1787938880",
-        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-033NEGRO.png?v=1787938880"
-      ],
-      "variants": [
-        {
-          "label": "L [M] / GRIS OSCURO",
-          "talla": "L [M]",
-          "color": "GRIS OSCURO"
-        }
-      ]
-    },
-    {
-      "id": 7738135380062,
-      "title": "RD-032 Pantaloneta Under Armour",
-      "category": "Pantalonetas",
-      "categories": [
-        "Pantalonetas"
-      ],
-      "collections": [
-        "Los Mejores Uniformes B",
-        "Ropa Deportiva"
-      ],
-      "lineas": [],
-      "colors": [
-        "Negro",
-        "Gris"
-      ],
-      "tags": "2 [TR S] ARMOUR BOGOTA M M [S] MEDELLIN NEGRO PANTALONETA PANTALONETA UNDER ARMOUR RD RD-032 ROPA ROPA DE EJERCICIO ROPA DUKE UNDER",
-      "created_at": "2026-08-17T09:08:28-05:00",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-032NEGRO.png?v=1787849986",
-        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-032GRISCLARO.png?v=1787849987"
-      ],
-      "variants": [
-        {
-          "label": "XL [L] / GRIS OSCURO",
-          "talla": "XL [L]",
-          "color": "GRIS OSCURO"
-        }
-      ]
-    },
-    {
       "id": 7732812513374,
       "title": "UD-514 TRB Fluminense Local 2027",
       "category": "Uniformes",
@@ -4441,45 +4252,9 @@
           "color": "NEGRO"
         },
         {
-          "label": "XL / GRIS",
-          "talla": "XL",
-          "color": "GRIS"
-        },
-        {
           "label": "2XL / GRIS",
           "talla": "2XL",
           "color": "GRIS"
-        }
-      ]
-    },
-    {
-      "id": 7664603234398,
-      "title": "RD-027 Camiseta Adidas",
-      "category": "Camisetas",
-      "categories": [
-        "Camisetas"
-      ],
-      "collections": [
-        "Los Mejores Uniformes B",
-        "Ropa Deportiva"
-      ],
-      "lineas": [],
-      "colors": [
-        "Negro"
-      ],
-      "tags": "857 TR M ADIDAS BOGOTA CAMISETA CAMISETA ADIDAS MEDELLIN NEGRO RD RD-027 ROPA ROPA DE EJERCICIO ROPA DUKE",
-      "created_at": "2026-06-03T12:48:16-05:00",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-027BEIGE_b913e074-be5b-454a-9c64-e5a8e4711960.png?v=1780690292",
-        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-027VERDEMILITAR.png?v=1780613431",
-        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-027NEGRO.png?v=1780613431",
-        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-027_NEGRO.png?v=1782341060"
-      ],
-      "variants": [
-        {
-          "label": "2XL / NEGRO",
-          "talla": "2XL",
-          "color": "NEGRO"
         }
       ]
     },
@@ -6999,15 +6774,15 @@
       "collections": [
         "Los Mejores Uniformes B",
         "Promociones",
-        "Promoción Roja",
-        "Uniformes Personalizados"
+        "Uniformes Personalizados",
+        "Promoción Azul"
       ],
       "lineas": [],
       "colors": [
         "Negro",
-        "Rojo"
+        "Azul"
       ],
-      "tags": "BOGOTA CROWER CRU-048 L NUEVOS OCULTOS PERSONALIZABLE PERSONALIZABLE NEGRO PROMO PROMO 20K ROJO PROMO_20K_ROJO TR UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE",
+      "tags": "BOGOTA CROWER CRU-048 L NUEVOS OCULTOS PERSONALIZABLE PERSONALIZABLE NEGRO PROMO PROMO 15K AZUL PROMO_20K_ROJO TR UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE",
       "created_at": "2026-04-20T09:00:16-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-048_43f200a6-0a24-44cf-bdc0-d9f33bda1fe2.png?v=1796934904"
