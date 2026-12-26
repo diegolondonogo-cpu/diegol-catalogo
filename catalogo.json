@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T15:57:11.781Z",
+  "updated_at": "2026-12-26T17:00:22.239Z",
   "total": 199,
   "collections": [
     "Balones",
@@ -741,11 +741,6 @@
       ],
       "variants": [
         {
-          "label": "XL [M] / NEGRO",
-          "talla": "XL [M]",
-          "color": "NEGRO"
-        },
-        {
           "label": "2XL [L] / NEGRO",
           "talla": "2XL [L]",
           "color": "NEGRO"
@@ -787,11 +782,6 @@
         {
           "label": "XL [L] / NEGRO",
           "talla": "XL [L]",
-          "color": "NEGRO"
-        },
-        {
-          "label": "2XL [XL] / NEGRO",
-          "talla": "2XL [XL]",
           "color": "NEGRO"
         }
       ]
