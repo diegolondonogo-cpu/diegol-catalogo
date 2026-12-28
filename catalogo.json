@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T14:43:46.648Z",
-  "total": 199,
+  "updated_at": "2026-12-28T15:38:26.242Z",
+  "total": 198,
   "collections": [
     "Balones",
     "Camisas 1.1",
@@ -4529,42 +4529,6 @@
           "label": "3XL / NEGRO/VERDE",
           "talla": "3XL",
           "color": "NEGRO/VERDE"
-        }
-      ]
-    },
-    {
-      "id": 7731896942686,
-      "title": "UD-521 TLB Barcelona Concepto II 2027",
-      "category": "Uniformes",
-      "categories": [
-        "Uniformes"
-      ],
-      "collections": [
-        "Los Mejores Uniformes B",
-        "Uniformes Duke",
-        "Promociones",
-        "Promoción Verde"
-      ],
-      "lineas": [],
-      "colors": [
-        "Rojo",
-        "Verde"
-      ],
-      "tags": "BARCELONA BOGOTA L M MEDELLIN PROMO 22K VERDE ROJO TLB TLB – TELA LISA BORDADO UD UD-521 UNIFORME DUKE UNIFORME TELA LISA BORDADO",
-      "created_at": "2026-08-10T18:45:29-05:00",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-521BARCELONACONCEPTO2027_30eae7fd-e76e-4b10-8b55-f7008b03d546.png?v=1794260692"
-      ],
-      "variants": [
-        {
-          "label": "M / ROJO",
-          "talla": "M",
-          "color": "ROJO"
-        },
-        {
-          "label": "L / ROJO",
-          "talla": "L",
-          "color": "ROJO"
         }
       ]
     },
