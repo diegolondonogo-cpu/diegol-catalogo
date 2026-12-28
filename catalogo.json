@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T22:01:56.528Z",
+  "updated_at": "2026-12-28T23:04:51.218Z",
   "total": 197,
   "collections": [
     "Balones",
@@ -2132,7 +2132,7 @@
       "colors": [
         "Amarillo"
       ],
-      "tags": "AMARILLO BOGOTA CAMISETAS CAMISETAS-1-1 JAMAICA L M MEDELLIN S TOT TOT – TELA ORIGINAL UD UD-588 XL",
+      "tags": "AMARILLO BOGOTA CAMISETAS CAMISETAS-1-1 JAMAICA L M MEDELLIN S TOT TOT – TELA ORIGINAL UD UD-588",
       "created_at": "2026-09-29T17:05:32-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/UD-588JAMAICA2026TIPOPLAYER.png?v=1790778007"
@@ -2151,11 +2151,6 @@
         {
           "label": "L / AMARILLO",
           "talla": "L",
-          "color": "AMARILLO"
-        },
-        {
-          "label": "XL / AMARILLO",
-          "talla": "XL",
           "color": "AMARILLO"
         }
       ]
