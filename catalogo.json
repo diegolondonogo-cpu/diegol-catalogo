@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T16:39:28.387Z",
-  "total": 198,
+  "updated_at": "2026-12-28T19:38:18.244Z",
+  "total": 197,
   "collections": [
     "Balones",
     "Camisas 1.1",
@@ -4057,32 +4057,6 @@
       ]
     },
     {
-      "id": 7719998947422,
-      "title": "CR-242 Balon de Entrenamiento Nacional #5",
-      "category": "Balones",
-      "categories": [
-        "Balones"
-      ],
-      "collections": [
-        "Los Mejores Uniformes B",
-        "Balones"
-      ],
-      "lineas": [],
-      "colors": [],
-      "tags": "BALONES BOGOTA ST",
-      "created_at": "2026-07-31T14:51:37-05:00",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CR-242NACIONAL.png?v=1788878487"
-      ],
-      "variants": [
-        {
-          "label": "ST",
-          "talla": "ST",
-          "color": null
-        }
-      ]
-    },
-    {
       "id": 7719994785886,
       "title": "CRN-005 Balon Trionda Portugal #5",
       "category": "Balones",
@@ -6493,15 +6467,15 @@
       "collections": [
         "Los Mejores Uniformes B",
         "Promociones",
-        "Promoción Roja",
-        "Uniformes Personalizados"
+        "Uniformes Personalizados",
+        "Promoción Azul"
       ],
       "lineas": [],
       "colors": [
-        "Rojo",
+        "Azul",
         "Gris"
       ],
-      "tags": "BOGOTA CROWER CRU-055 L NUEVOS OCULTOS PERSONALIZABLE PERSONALIZABLE GRIS PROMO PROMO 20K ROJO PROMO_20K_ROJO TR UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE",
+      "tags": "BOGOTA CROWER CRU-055 L NUEVOS OCULTOS PERSONALIZABLE PERSONALIZABLE GRIS PROMO PROMO 15K AZUL PROMO_20K_ROJO TR UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE",
       "created_at": "2026-04-20T09:00:29-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/CRU-055_7854ef36-aa2a-457d-a8fd-57cee8bd20c0.png?v=1793393023"
