@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T22:58:18.577Z",
-  "total": 197,
+  "updated_at": "2026-12-29T23:28:17.928Z",
+  "total": 195,
   "collections": [
     "Balones",
     "Camisas 1.1",
@@ -743,45 +743,6 @@
         {
           "label": "2XL [L] / NEGRO",
           "talla": "2XL [L]",
-          "color": "NEGRO"
-        }
-      ]
-    },
-    {
-      "id": 7738137935966,
-      "title": "RD-060 Camiseta Nike de Dama",
-      "category": "Camisetas",
-      "categories": [
-        "Camisetas"
-      ],
-      "collections": [
-        "Los Mejores Uniformes B",
-        "Ropa Deportiva"
-      ],
-      "lineas": [
-        "Dama / Mujer"
-      ],
-      "colors": [
-        "Negro",
-        "Blanco"
-      ],
-      "tags": "8811 [TR S] BLANCO BOGOTA CAMISETA CAMISETA DAMA NIKE DAMA M MEDELLIN NIKE RD RD-060 ROPA DE EJERCICIO ROPA DUKE",
-      "created_at": "2026-08-17T09:09:23-05:00",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-060ROSADO.png?v=1787672539",
-        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-060NEGRO.png?v=1787672539",
-        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-060LILA.png?v=1796235110",
-        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-060AZULCELESTE.png?v=1796235335"
-      ],
-      "variants": [
-        {
-          "label": "L [M] / NEGRO",
-          "talla": "L [M]",
-          "color": "NEGRO"
-        },
-        {
-          "label": "XL [L] / NEGRO",
-          "talla": "XL [L]",
           "color": "NEGRO"
         }
       ]
@@ -3715,38 +3676,6 @@
       ]
     },
     {
-      "id": 7738135445598,
-      "title": "RD-034 Pantaloneta Nike",
-      "category": "Pantalonetas",
-      "categories": [
-        "Pantalonetas"
-      ],
-      "collections": [
-        "Los Mejores Uniformes B",
-        "Ropa Deportiva"
-      ],
-      "lineas": [],
-      "colors": [
-        "Negro",
-        "Azul",
-        "Celeste"
-      ],
-      "tags": "1103 [TR S] BOGOTA M M [S] MEDELLIN NEGRO NIKE PANTALONETA PANTALONETA NIKE RD RD-034 ROPA ROPA DE EJERCICIO ROPA DUKE",
-      "created_at": "2026-08-17T09:08:31-05:00",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-034AZULCELESTE.png?v=1787938957",
-        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-034GRISOSCURO.png?v=1787938956",
-        "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/RD-034NEGRO.png?v=1787938957"
-      ],
-      "variants": [
-        {
-          "label": "L [M] / AZUL CELESTE",
-          "talla": "L [M]",
-          "color": "AZUL CELESTE"
-        }
-      ]
-    },
-    {
       "id": 7732812513374,
       "title": "UD-514 TRB Fluminense Local 2027",
       "category": "Uniformes",
@@ -6091,9 +6020,10 @@
       ],
       "lineas": [],
       "colors": [
+        "Azul",
         "Verde"
       ],
-      "tags": "BOGOTA CROWER CRU-077 NUEVOS PERSONALIZABLE PROMO 22K VERDE S TR UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE UNIFORME PERSONALIZABLE TELA ROMBO UNIFORMES VERDE LIMON",
+      "tags": "BOGOTA CROWER CRU-077 NUEVOS PERSONALIZABLE PROMO 15K AZUL S TR UNIFORME UNIFORME CROWER UNIFORME PERSONALIZABLE UNIFORME PERSONALIZABLE TELA ROMBO UNIFORMES VERDE LIMON",
       "created_at": "2026-04-20T09:00:57-05:00",
       "images": [
         "https://cdn.shopify.com/s/files/1/0608/6947/6446/files/PERSONALIZABLECRU-077_d3caa978-a2ca-4bcf-a192-0979b0aa7a77.png?v=1777573041"
